@@ -6,9 +6,9 @@ Tiers are cumulative: **seed** is the essentials, **ark** adds the full working 
 
 | Tier | Items | Known size | Items without a published size |
 |---|---|---|---|
-| seed | 401 | 23.7 GB | 44 |
-| ark | 660 | 492.5 GB | 88 |
-| eden | 852 | 1.8 TB | 107 |
+| seed | 402 | 24.1 GB | 44 |
+| ark | 661 | 492.8 GB | 88 |
+| eden | 853 | 1.8 TB | 107 |
 
 Sizes count English content for Linux x64 plus Android apps. Other languages and platforms add to it.
 
@@ -469,6 +469,7 @@ Sizes count English content for Linux x64 plus Android apps. Other languages and
 
 | Item | Id | Tier | Version | Size | License |
 |---|---|---|---|---|---|
+| Firstlight (starts any PC straight into Genesis from a USB stick) | `firstlight` | seed | 2026-11-29 | 379.2 MB | MIT |
 | Ubuntu Server LTS | `ubuntu_server` | seed | 26.04.1 | 2.9 GB |  |
 | Alpine Linux (standard) | `alpine` | seed | 3.24.4 | 370.1 MB |  |
 | GParted Live (partition rescue) | `gparted_live` | seed | 1.8.1-3 | 649.1 MB |  |
