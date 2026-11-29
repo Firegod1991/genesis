@@ -2,6 +2,16 @@
 
 Genesis separates two things: knowing what the newest version of something is, and having it on your drive.
 
+## Genesis itself
+
+A copy of Genesis from the downloads page keeps itself up to date. Every release puts `genesis-files.json` on the releases page beside the downloads: the size and SHA 256 of every file of the program. When the box is online, the dashboard compares that list with the copy it runs from, and the home page says when an update is ready.
+
+On **Get more**, **Update Genesis** brings down only the files that changed, from GitHub at exactly the commit the release was built from. Each one is checked against the list before anything is replaced, so an update cut off half way leaves Genesis as it was. Files the release no longer has are taken away, but only ones an earlier list named: nothing a person put beside the program is touched, and neither are the vault and the Python a Windows download carries. A copy is never taken back to an older release. Then the dashboard starts again with the new version, and the page comes back by itself.
+
+The same card offers newer versions of the books, maps and programs the drive carries. **Bring the newer versions** brings them the way Get more brings anything, each file checked as it lands.
+
+Only someone at the box itself can start an update; a phone on the hotspot sees it come down. `genesis update` does the same from a terminal, and `genesis update --check` says what it would bring and changes nothing. A git clone updates with git. On a Firstlight stick, `/update` in the console does both. A copy whose folder has no `genesis-files.json` came from before updates did: download it one last time, and from then on it updates itself.
+
 ## The catalog
 
 `catalog/packs/*.json` is written by people. Each line names a thing to track and where its newest version can be discovered. It never contains a version number.
@@ -43,7 +53,7 @@ genesis timer        # installs a systemd timer: monthly, with a random delay, c
 genesis update       # the same thing, right now
 ```
 
-`genesis update` pulls the newest catalog with git, fetches whatever changed for the tier, languages and packs you chose, verifies it, removes the superseded files, pulls newer service images and restarts the library so new books show up. With no connection it leaves everything exactly as it is.
+`genesis update` brings the newest Genesis first (only the files that changed, or git pull in a clone), which carries the newest catalog, then fetches whatever changed for the tier, languages and packs you chose, verifies it, removes the superseded files, pulls newer service images and restarts the library so new books show up. With no connection it leaves everything exactly as it is.
 
 A drive can carry items its tier does not include: `genesis fetch --tier ark --also planet_basemap` adds the whole planet map to an ark drive. The choice is remembered, so every later `genesis update` keeps that item current too.
 

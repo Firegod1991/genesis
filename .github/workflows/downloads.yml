@@ -3,7 +3,8 @@ name: Downloads
 # Builds the three downloads on the releases page, one for Windows with Python inside, one for a Mac and one for
 # Linux and the Raspberry Pi. Each is unpacked and started on its own kind of machine the way a person does,
 # with nothing but what the download carries, before the release named "downloads" is replaced with them.
-# The links in the README always give the newest:
+# Beside them goes genesis-files.json, every file of the program with its checksum, which a copy reads to update itself
+# file by file. The links in the README always give the newest:
 #   https://github.com/Firegod1991/genesis/releases/latest/download/Genesis-Windows.zip
 
 on:
@@ -33,6 +34,7 @@ jobs:
             dist/Genesis-Mac.zip
             dist/Genesis-Linux.tar.gz
             dist/SHA256SUMS
+            dist/genesis-files.json
 
   try:
     name: "Unpacked and started: ${{ matrix.name }}"
@@ -89,6 +91,7 @@ jobs:
           call genesis.cmd --version || exit /b 1
           call genesis.cmd fetch --yes --id kiwix_tools --id zimgit-water_en --id basic_fishing --id epa_emergency_water_disinfection --id bible_eng-kjv || exit /b 1
           call genesis.cmd ready || exit /b 1
+          call genesis.cmd update --check || exit /b 1
           call "Start Genesis.cmd" --no-browser < nul || exit /b 1
           python\python.exe tools\start_check.py --books 1 --manuals 1 --bibles 1 || exit /b 1
           curl -sf http://127.0.0.1:8080/api/phone || exit /b 1
@@ -99,6 +102,7 @@ jobs:
           cd "$RUNNER_TEMP/Genesis"
           sh bin/genesis fetch --yes --id kiwix_tools --id zimgit-water_en --id basic_fishing --id epa_emergency_water_disinfection --id bible_eng-kjv
           sh bin/genesis ready
+          sh bin/genesis update --check
           if [ "$RUNNER_OS" = macOS ]; then ./"Start Genesis.command" --no-browser < /dev/null; else sh bin/genesis-desktop start --no-browser < /dev/null; fi
           python3 tools/start_check.py --books 1 --manuals 1 --bibles 1
           curl -sf http://127.0.0.1:8080/manifest.webmanifest | grep -q standalone
@@ -132,14 +136,14 @@ jobs:
 
           The first start asks what to bring down: the starter, the starter with the assistant, the seed tier or nothing yet.
           Phones on the same network open Genesis by pointing the camera at the code on its home page.
-          Each download is checked against SHA256SUMS.
+          Each download is checked against SHA256SUMS. A copy from here updates itself from Get more, bringing down only the files that changed, listed with their checksums in genesis-files.json.
           NOTES
           git tag -f downloads "$GITHUB_SHA"
           git push -f origin refs/tags/downloads
           if gh release view downloads >/dev/null 2>&1; then
-            gh release upload downloads dist/Genesis-Windows.zip dist/Genesis-Mac.zip dist/Genesis-Linux.tar.gz dist/SHA256SUMS --clobber
+            gh release upload downloads dist/Genesis-Windows.zip dist/Genesis-Mac.zip dist/Genesis-Linux.tar.gz dist/SHA256SUMS dist/genesis-files.json --clobber
             gh release edit downloads --title "Genesis downloads" --notes-file notes.md --latest
           else
-            gh release create downloads dist/Genesis-Windows.zip dist/Genesis-Mac.zip dist/Genesis-Linux.tar.gz dist/SHA256SUMS \
+            gh release create downloads dist/Genesis-Windows.zip dist/Genesis-Mac.zip dist/Genesis-Linux.tar.gz dist/SHA256SUMS dist/genesis-files.json \
               --title "Genesis downloads" --notes-file notes.md --latest
           fi
