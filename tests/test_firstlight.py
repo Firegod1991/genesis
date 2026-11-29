@@ -223,6 +223,24 @@ class ReadingCloser(unittest.TestCase):
         self.assertIn("## 2. Boil it: the surest way", text)
         self.assertNotIn("var x", text)
 
+    def test_a_table_is_read_a_row_at_a_time_with_its_column_names(self):
+        page = ("<h2>3. Or bleach</h2><table><thead><tr><th>Water</th><th>Bleach of 6%</th><th>Bleach of 8.25%</th></tr></thead>"
+                "<tbody><tr><td>1 quart or 1 liter</td><td>2 drops</td><td>2 drops</td></tr>"
+                "<tr><td>1 gallon</td><td>8 drops</td><td>6 drops</td></tr></tbody></table><p>Stir and wait 30 minutes before you drink it.</p>")
+        _, text = reading.html_text(page)
+        self.assertIn("1 gallon: Bleach of 6% 8 drops; Bleach of 8.25% 6 drops", text.splitlines())
+        passages = library.chunks(text)
+        self.assertIn("3. Or bleach: 1 quart or 1 liter: Bleach of 6% 2 drops; Bleach of 8.25% 2 drops", passages,
+                      "a row stays whole, under its heading, never run into the next one")
+
+    def test_under_an_answer_that_gives_an_amount_the_source_lines_are_shown_as_written(self):
+        excerpts = [{"title": "Water", "text": "3. Or bleach: 1 quart or 1 liter: Bleach of 6% 2 drops; Bleach of 8.25% 2 drops\n"
+                     "3. Or bleach: 1 gallon: Bleach of 6% 8 drops; Bleach of 8.25% 6 drops\nBoil it for one minute."}]
+        lines = [line for _, line in console.as_written("Add 2 drops per gallon and wait.", excerpts)]
+        self.assertEqual(len(lines), 2)
+        self.assertTrue(lines[1].endswith("1 gallon: Bleach of 6% 8 drops; Bleach of 8.25% 6 drops"))
+        self.assertEqual(console.as_written("Boil it for one minute.", excerpts), [], "no amount, nothing to set beside it")
+
     def test_every_passage_carries_the_heading_it_sits_under(self):
         passages = library.chunks(reading.html_text(GUIDE)[1])
         self.assertIn("2. Boil it: the surest way: Bring it to a rolling boil for one minute. Let it cool covered.", passages)
@@ -256,7 +274,9 @@ class ReadingCloser(unittest.TestCase):
 # ---------------------------------------------------------------- the console against a dashboard
 
 class Dashboard(BaseHTTPRequestHandler):
-    asked = []
+    asked, posted = [], []
+    update = [{"kind": "files", "available": False, "can": True, "time": 100}]
+    get_more = {"can": True, "options": {"updates": {"items": 0, "to_get": 0}}, "status": {"running": False}}
 
     def log_message(self, *args):
         pass
@@ -283,10 +303,18 @@ class Dashboard(BaseHTTPRequestHandler):
             return self._send([{"id": "kiwix", "public": 8081}])
         if self.path == "/documents/water/water.html":
             return self._send(GUIDE.encode(), "text/html")
+        if self.path.startswith("/api/update"):
+            return self._send(Dashboard.update.pop(0) if len(Dashboard.update) > 1 else Dashboard.update[0])
+        if self.path.startswith("/api/get"):
+            return self._send(Dashboard.get_more)
         return self._send({"error": "unknown"}, status=404)
 
     def do_POST(self):
-        Dashboard.asked.append(json.loads(self.rfile.read(int(self.headers["Content-Length"]))))
+        body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+        if self.path in ("/api/update/start", "/api/get/start"):
+            Dashboard.posted.append((self.path, body))
+            return self._send({"job": True, "running": True})
+        Dashboard.asked.append(body)
         self.send_response(200)
         self.send_header("Content-Type", "application/x-ndjson")
         self.end_headers()
@@ -313,6 +341,7 @@ class TheConsole(unittest.TestCase):
         patcher.start()
         self.addCleanup(patcher.stop)
         Dashboard.asked.clear()
+        Dashboard.posted.clear()
 
     def test_a_question_is_answered_from_the_passages_inside_the_guide_with_its_source(self):
         screen = Screen()
@@ -330,6 +359,7 @@ class TheConsole(unittest.TestCase):
         asked = sent["messages"][-1]["content"]
         self.assertTrue(asked.startswith("Excerpts from the library on this box:\n[Water: find it"))
         self.assertIn("rolling boil for one minute", asked)
+        self.assertIn(console.EXACT, asked)
         self.assertTrue(asked.endswith("Question: how do I make water safe to drink"))
         self.assertEqual(c.messages[-2], {"role": "user", "content": "how do I make water safe to drink"})
         self.assertEqual(c.messages[-1]["role"], "assistant")
@@ -358,6 +388,37 @@ class TheConsole(unittest.TestCase):
             c.handle("/phone")
         self.assertIn("http://10.42.0.1:8080/", screen.text())
         self.assertIn("▀", screen.text())
+
+    def test_update_says_so_when_everything_is_the_newest(self):
+        screen = Screen()
+        c = console.Console(term=screen)
+        c.g = api.Genesis(self.url)
+        c.cmd_update("")
+        self.assertIn("Genesis is up to date.", screen.text())
+        self.assertIn("Everything on the drive is the newest version the catalog knows.", screen.text())
+        self.assertEqual(Dashboard.posted, [])
+
+    def test_update_brings_the_new_genesis_then_asks_about_the_drive(self):
+        Dashboard.update = [{"kind": "files", "available": True, "can": True, "files": 3, "bytes": 4000, "running_commit": "a"},
+                            {"kind": "files", "job": {"job": True, "running": True}, "running_commit": "a"},
+                            {"kind": "files", "job": {"job": True, "running": False,
+                                                      "result": {"code": 0, "changed": True, "files": 3, "to": "b"}},
+                             "running_commit": "b"}]
+        Dashboard.get_more = {"can": True, "options": {"updates": {"items": 2, "to_get": 9e9}}, "status": {"running": False}}
+        self.addCleanup(setattr, Dashboard, "update", [{"kind": "files", "available": False, "can": True, "time": 100}])
+        self.addCleanup(setattr, Dashboard, "get_more", {"can": True, "options": {"updates": {"items": 0, "to_get": 0}},
+                                                        "status": {"running": False}})
+        screen = Screen(keys="n\n")
+        c = console.Console(term=screen)
+        c.g = api.Genesis(self.url)
+        with mock.patch.object(console.time, "sleep"):
+            c.cmd_update("")
+        out = screen.text()
+        self.assertIn("A newer Genesis is out: 3 files to bring", out)
+        self.assertIn("Genesis brought up to date: 3 files came down.", out)
+        self.assertIn("Newer versions of 2 things on the drive, 9.0 GB", out)
+        self.assertIn("Left as they are.", out)
+        self.assertEqual([path for path, _ in Dashboard.posted], ["/api/update/start"], "the drive's things only when asked")
 
     def test_nothing_answering_is_said_plainly(self):
         screen = Screen()
