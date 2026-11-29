@@ -150,8 +150,8 @@
    "files": [
     {
      "filename": "firstlight-amd64.iso",
-     "sha256": "1275056b5c14a9d53fb5ae313921b38e81b096a2bfe419b182c0680835a8e5d3",
-     "size": 379213824,
+     "sha256": "cb6c9ab1d0d10677963f40938a7c6a65d82ba2349e31dca6c9a172dedf24f13d",
+     "size": 379226112,
      "url": "https://github.com/Firegod1991/genesis/releases/download/downloads/firstlight-amd64.iso"
     }
    ],
