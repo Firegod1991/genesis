@@ -145,11 +145,26 @@
    "version": "45"
   },
   "firstlight": {
-   "error": "no asset in Firegod1991/genesis downloads matched ['^firstlight-amd64\\\\.iso$']; assets: ['Genesis-Linux.tar.gz', 'Genesis-Mac.zip', 'Genesis-Windows.zip', 'SHA256SUMS']",
+   "date": "2026-11-29",
+   "dest": "isos",
+   "files": [
+    {
+     "filename": "firstlight-amd64.iso",
+     "sha256": "1275056b5c14a9d53fb5ae313921b38e81b096a2bfe419b182c0680835a8e5d3",
+     "size": 379213824,
+     "url": "https://github.com/Firegod1991/genesis/releases/download/downloads/firstlight-amd64.iso"
+    }
+   ],
    "kind": "iso",
-   "status": "error",
+   "license": "MIT",
+   "note": "Write it to a USB stick, or let genesis bootstick put it first on a Ventoy stick. Any 64 bit PC, old BIOS or UEFI, Secure Boot on or off, starts from it straight into Genesis, and the drive is found by itself.",
+   "tags": [
+    "usb",
+    "os"
+   ],
    "tier": "seed",
-   "title": "Firstlight (starts any PC straight into Genesis from a USB stick)"
+   "title": "Firstlight (starts any PC straight into Genesis from a USB stick)",
+   "version": "2026-11-29"
   },
   "gparted_live": {
    "date": "2026-04-04",
