@@ -14,6 +14,7 @@ here=$(cd "$(dirname "$0")" && pwd)
 src=$(cd "$here/.." && pwd)
 suite=trixie
 mirror=http://deb.debian.org/debian
+named_mirror=""
 work=/var/tmp/firstlight-build
 out="$src/dist"
 base=""
@@ -24,7 +25,7 @@ usage() { sed -n '2,10p' "$0"; }
 while [ $# -gt 0 ]; do
   case "$1" in
     --suite) suite=$2; shift 2 ;;
-    --mirror) mirror=$2; shift 2 ;;
+    --mirror) mirror=$2; named_mirror=$2; shift 2 ;;
     --work) work=$2; shift 2 ;;
     --out) out=$2; shift 2 ;;
     --base) base=$2; shift 2 ;;        # a finished debootstrap to start from, to build again quickly
@@ -70,8 +71,10 @@ mkdir -p "$work" "$out"
 if [ -n "$base" ]; then
   cp -a "$base" "$rootfs"
 else
+  # With no mirror named, debootstrap checks Debian's signature on what it brings with this machine's Debian
+  # keyring, and on a machine with none it brings the same files over HTTPS instead of plain HTTP.
   debootstrap --variant=minbase --arch=amd64 --components=main,contrib,non-free,non-free-firmware \
-    "$suite" "$rootfs" "$mirror"
+    "$suite" "$rootfs" ${named_mirror:+"$named_mirror"}
 fi
 for m in proc sys dev dev/pts run; do mkdir -p "$rootfs/$m"; done
 mount -t proc proc "$rootfs/proc"
