@@ -150,8 +150,8 @@
    "files": [
     {
      "filename": "firstlight-amd64.iso",
-     "sha256": "cb6c9ab1d0d10677963f40938a7c6a65d82ba2349e31dca6c9a172dedf24f13d",
-     "size": 379226112,
+     "sha256": "635c0cfe6dfdc32ffc0a2670cb42490fa1e83232b77f467036c8a16811c68ac9",
+     "size": 379230208,
      "url": "https://github.com/Firegod1991/genesis/releases/download/downloads/firstlight-amd64.iso"
     }
    ],
@@ -164,7 +164,7 @@
    ],
    "tier": "seed",
    "title": "Firstlight (starts any PC straight into Genesis from a USB stick)",
-   "version": "2026-11-29"
+   "version": "2026-11-29 (2)"
   },
   "gparted_live": {
    "date": "2026-04-04",
