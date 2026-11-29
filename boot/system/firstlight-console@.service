@@ -1,0 +1,25 @@
+[Unit]
+Description=Firstlight console on %I
+Documentation=https://github.com/Firegod1991/genesis/blob/main/docs/FIRSTLIGHT.md
+After=systemd-user-sessions.service firstlight.service
+Wants=firstlight.service
+Conflicts=getty@%i.service serial-getty@%i.service
+Before=getty.target
+IgnoreOnIsolate=yes
+ConditionPathExists=/dev/%I
+
+[Service]
+ExecStart=/usr/local/bin/firstlight console
+StandardInput=tty
+StandardOutput=tty
+StandardError=journal
+TTYPath=/dev/%I
+TTYReset=yes
+TTYVHangup=yes
+Environment=LANG=C.UTF-8 PYTHONUNBUFFERED=1
+UtmpIdentifier=%I
+Restart=always
+RestartSec=1
+
+[Install]
+WantedBy=multi-user.target
