@@ -66,4 +66,5 @@ def running():
 def hotspot_now():
     """The hotspot Genesis runs right now, as `genesis hotspot` wrote it down, or None."""
     from .util import read_json
-    return read_json(os.path.join(config.RUN, "genesis-%d" % os.getuid(), "hotspot.json"))
+    who = os.getuid() if hasattr(os, "getuid") else "box"  # as Genesis names its own folder there
+    return read_json(os.path.join(config.RUN, "genesis-%s" % who, "hotspot.json"))
