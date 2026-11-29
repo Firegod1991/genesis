@@ -24,7 +24,7 @@ jobs:
       - name: Catalog lint
         run: python3 -m genesis lint
       - name: Shell lint
-        run: shellcheck install.sh bin/genesis tools/monaco_vault.sh
+        run: shellcheck install.sh bin/genesis tools/monaco_vault.sh bin/firstlight boot/install.sh boot/pc.sh
       - name: Compose files are valid
         run: |
           docker compose -f compose.yaml --profile '*' config -q

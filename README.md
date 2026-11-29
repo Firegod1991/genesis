@@ -174,13 +174,28 @@ genesis stop
 
 The page it opens asks one question, *What do you need?*, and searches the manuals, the books and the pages inside the books. Behind it are shelves of manuals with their covers, the plant guides region by region under the rules that keep you alive, the library, the map, scripture, a notebook kept on the drive, and an assistant that runs on the box and reads the library before it answers. See [docs/OFFLINE.md](docs/OFFLINE.md).
 
+## Firstlight: any PC, straight into Genesis
+
+*And God said, Let there be light: and there was light.* Genesis 1:3
+
+Firstlight is a USB stick that starts a PC straight into Genesis. Nothing is installed on the PC and nothing on its own disk is touched. Switch the PC on with the stick in it: the Genesis drive is found by itself, the library, the maps and the assistant start from it, and a console on the screen asks what you need. Answers come from the books on the drive, with the book each one came from. Phones join its WiFi for the maps and the rest.
+
+| | |
+|---|---|
+| **Download** | [firstlight-amd64.iso](https://github.com/Firegod1991/genesis/releases/latest/download/firstlight-amd64.iso), about 400 MB, with its SHA 256 sum beside it |
+| **Write it** | Rufus in DD Image mode, balenaEtcher, Raspberry Pi Imager or `dd`. `sudo genesis bootstick` puts it first on a Ventoy stick |
+| **Starts** | Any 64 bit PC, old BIOS or UEFI, Secure Boot on or off, and virtual machines |
+| **On a Raspberry Pi 5** | `sudo sh genesis/boot/install.sh` makes the Pi start straight into the same console |
+
+Type a question, or `/find` to search with no assistant, `/read 2` to read a source on the screen, `/phone` for the QR codes that bring a phone in, `/night` for red light and `/off` to power off with the drive let go cleanly. Every change builds the image from scratch and starts it in a virtual PC with an old BIOS, with UEFI and with Secure Boot on, beside a Genesis drive, before it is published. See [docs/FIRSTLIGHT.md](docs/FIRSTLIGHT.md).
+
 ## Your own papers, and a way back in
 
 A drive like this needs two things a library does not give it.
 
 **A safe.** `genesis safe` keeps a family's own papers on the drive behind one passphrase: identity papers, deeds, medical records, pictures of what cannot be replaced. Locked, it is one encrypted 7-Zip file (AES 256, the names of the files hidden with the rest) that any computer with 7-Zip can open with the same passphrase. Open, it is an ordinary folder that lives in memory and never on a disk. `genesis ready` puts a **Genesis Safe** icon at the top of the drive: double click it to open the safe, and again to lock it. Nobody can recover a forgotten passphrase. See [docs/SAFE.md](docs/SAFE.md).
 
-**A boot stick.** The drive opens on Linux. For a computer whose own system is dead, or one that runs only Windows, `sudo genesis bootstick` turns a USB stick into one that starts any PC, with Ventoy and the live systems the drive already carries. Start the PC from the stick, plug in the drive, and Start Genesis runs as it does anywhere. `sudo genesis bootstick --pi` writes Raspberry Pi OS to a spare card and reads it back, for the day the card in the Pi wears out. Both refuse to touch anything but a stick or a card. See [docs/BOOTSTICK.md](docs/BOOTSTICK.md).
+**A boot stick.** The drive opens on Linux. For a computer whose own system is dead, or one that runs only Windows, `sudo genesis bootstick` turns a USB stick into one that starts any PC, with Ventoy and the live systems the drive already carries, Firstlight first. Start the PC from the stick and pick Firstlight: Genesis comes up from the drive by itself. Or pick a desktop, plug in the drive, and Start Genesis runs as it does anywhere. `sudo genesis bootstick --pi` writes Raspberry Pi OS to a spare card and reads it back, for the day the card in the Pi wears out. Both refuse to touch anything but a stick or a card. See [docs/BOOTSTICK.md](docs/BOOTSTICK.md).
 
 ## Find water, care, fuel and power with no network
 
@@ -342,6 +357,7 @@ Genesis is new. This is what has and has not been proven.
 * the published world data fetched and queried on a clean machine
 * a way on foot and by car along the real roads of Monaco, from the map cut out of the live planet build
 * downloads chosen on the Get more page, started, followed and stopped, and the box's own WiFi, with NetworkManager stood in for
+* Firstlight built from scratch and started in a virtual PC with an old BIOS, with UEFI and with Secure Boot on, beside a Genesis drive: the drive found, Genesis up from it, a question answered from the library with its sources, and a clean power off
 
 **Tested by hand:**
 
@@ -354,7 +370,7 @@ Genesis is new. This is what has and has not been proven.
 * the safe with the real 7-Zip on Linux and on Windows
 * the boot stick and the spare card on disk images: Ventoy installed by its own installer with a live system copied and compared, and Raspberry Pi OS written, read back and its boot files found in place
 
-**Not yet tested on real hardware:** the radio profiles with an actual SDR, the NVIDIA GPU path, a Raspberry Pi itself, the box's own WiFi (`genesis hotspot`) on a real WiFi card, and a boot stick or a spare card made on a physical stick or card and started on a real machine. The first report from a real Pi is welcome.
+**Not yet tested on real hardware:** the radio profiles with an actual SDR, the NVIDIA GPU path, a Raspberry Pi itself, the box's own WiFi (`genesis hotspot`) on a real WiFi card, Firstlight on a real PC, and a boot stick or a spare card made on a physical stick or card and started on a real machine. The first report from a real Pi is welcome.
 
 ## Read this before you rely on it
 

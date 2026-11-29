@@ -128,6 +128,7 @@ jobs:
           | Windows 10 or 11 | **Genesis-Windows.zip** | Unpack it, open the Genesis folder, double click **Start Genesis**. Python is inside: nothing to install. |
           | Mac, Apple silicon or Intel | **Genesis-Mac.zip** | Open the Genesis folder, right click **Start Genesis.command**, choose Open. |
           | Linux PC or Raspberry Pi | **Genesis-Linux.tar.gz** | Unpack it, open the Genesis folder, double click **Start Genesis**. |
+          | Any PC, from a USB stick | **firstlight-amd64.iso** | Write it to a stick and start the PC from it: Genesis comes up from the drive by itself. See docs/FIRSTLIGHT.md. |
 
           The first start asks what to bring down: the starter, the starter with the assistant, the seed tier or nothing yet.
           Phones on the same network open Genesis by pointing the camera at the code on its home page.

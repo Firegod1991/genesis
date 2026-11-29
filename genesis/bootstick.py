@@ -29,10 +29,10 @@ from .util import human, log
 SYS, MOUNTS = "/sys/block", "/proc/mounts"
 VENTOY = re.compile(r"^ventoy-[\w.]+-linux\.tar\.gz$")
 PI_OS = re.compile(r"raspios.*arm64(-lite)?\.img\.xz$")
-# The systems worth having on a stick, most useful first. The first one is a whole desktop with
-# Python on it, so Genesis starts from the drive as soon as that system is up.
-SYSTEMS = (r"^debian-live-.*amd64.*\.iso$", r"^clonezilla-live-.*amd64\.iso$", r"^gparted-live-.*amd64\.iso$",
-           r"^rescuezilla-.*\.iso$", r"^ubuntu-.*-desktop-amd64\.iso$", r"^linuxmint-.*\.iso$",
+# The systems worth having on a stick, most useful first. Firstlight starts a PC straight into Genesis from the
+# drive. Next is a whole desktop with Python on it, so Genesis starts from the drive as soon as that system is up.
+SYSTEMS = (r"^firstlight-amd64.*\.iso$", r"^debian-live-.*amd64.*\.iso$", r"^clonezilla-live-.*amd64\.iso$",
+           r"^gparted-live-.*amd64\.iso$", r"^rescuezilla-.*\.iso$", r"^ubuntu-.*-desktop-amd64\.iso$", r"^linuxmint-.*\.iso$",
            r"^tails-amd64-.*\.img$", r"^debian-.*-amd64-netinst\.iso$", r"^alpine-.*x86_64\.iso$",
            r"^archlinux-.*x86_64\.iso$", r"^proxmox-ve.*\.iso$", r"^ubuntu-.*-live-server-amd64\.iso$")
 SPARE = 64 * 1024 * 1024
@@ -44,8 +44,10 @@ It was made by Genesis with Ventoy. The systems on it are the files in this fold
 1. Plug the stick into the computer and switch it on.
 2. As it starts, press the key that opens its boot menu. On most machines that is F12, F10, F9, F2 or Esc.
 3. Pick the USB stick. A list of the systems on it appears.
-4. Pick the first one for a full desktop. It runs from the stick and changes nothing on the computer.
-5. Plug in the Genesis drive, open it in the file manager and double click Start Genesis.
+4. Pick firstlight to start straight into Genesis. Plug in the Genesis drive: it is found by itself, and
+   the screen asks what you need. Phones join its WiFi for the maps and the rest.
+5. Or pick Debian Live for a full desktop. It runs from the stick and changes nothing on the computer.
+   Plug in the Genesis drive, open it in the file manager and double click Start Genesis.
 
 If the stick does not show in the boot menu, look in the computer's setup screen for Secure Boot and
 switch it off, or enroll the Ventoy key when the stick offers to.

@@ -1,0 +1,19 @@
+[Unit]
+Description=Firstlight: find the Genesis drive and start Genesis from it
+Documentation=https://github.com/Firegod1991/genesis/blob/main/docs/FIRSTLIGHT.md
+# Stopped before the network and the disks go at power off, so the drive is let go cleanly first.
+After=local-fs.target systemd-udevd.service NetworkManager.service
+Wants=NetworkManager.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/firstlight up
+Environment=PYTHONUNBUFFERED=1 LANG=C.UTF-8
+# The service itself stops Genesis and unmounts the drive when told to stop; what is left after that is ended.
+KillMode=mixed
+TimeoutStopSec=60
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

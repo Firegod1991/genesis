@@ -1,0 +1,141 @@
+name: Firstlight
+
+# Builds Firstlight from scratch: the image that starts any PC straight into Genesis. Then starts it in a virtual
+# PC three ways, with an old BIOS, with UEFI and with Secure Boot on, each time as a USB stick beside a Genesis
+# drive on a second USB disk and with no network at all, and uses it the way a person does: the drive is found,
+# Genesis starts from it, a question is answered from the library with its sources, and the machine powers off
+# from the console. On main the image then goes onto the releases page beside the other downloads, and the catalog
+# learns its checksum so a Genesis drive can bring it down:
+#   https://github.com/Firegod1991/genesis/releases/latest/download/firstlight-amd64.iso
+
+on:
+  push:
+    branches: [main]
+    paths: ["firstlight/**", "boot/**", "genesis/**", "dashboard/**", "bin/**", "tools/firstlight_check.py",
+            ".github/workflows/firstlight.yml"]
+  pull_request:
+    paths: ["firstlight/**", "boot/**", "genesis/**", "dashboard/**", "bin/**", "tools/firstlight_check.py",
+            ".github/workflows/firstlight.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: firstlight-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build the image
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - name: Tools to build a system image
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq debootstrap squashfs-tools xorriso grub-pc-bin grub-common mtools dosfstools
+      - name: Build it
+        run: sudo bash boot/pc.sh --work "$RUNNER_TEMP/build" --out dist
+      - uses: actions/upload-artifact@v7
+        with:
+          name: firstlight
+          path: |
+            dist/firstlight-amd64.iso
+            dist/firstlight-amd64.iso.sha256
+          compression-level: 0
+
+  try:
+    name: Started and used in a virtual PC
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: firstlight
+          path: dist
+      - name: Room on the runner, KVM and QEMU
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          sudo apt-get update -qq && sudo apt-get install -y -qq qemu-system-x86 ovmf zstd
+      - name: A Genesis drive with water manuals, the Kiwix server, Ollama and a small model
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          drive="$RUNNER_TEMP/drive"
+          mkdir -p "$drive/genesis"
+          git archive HEAD | tar -xf - -C "$drive/genesis"
+          export GENESIS_VAULT="$drive/vault"
+          python3 -m genesis fetch --yes --keep-going --platform linux-x64 --id kiwix_tools --id ollama_runtime \
+            --id zimgit-water_en --id epa_emergency_water_disinfection --id water_sanitation_in_emergencies
+          python3 -c "import os; from genesis.fetch import Models; Models(os.environ['GENESIS_VAULT']).direct('qwen3:0.6b')"
+          python3 -m genesis ready
+          rm -f "$GENESIS_VAULT"/tools/ollama-*.tar.zst
+          python3 tools/firstlight_check.py --make-drive "$drive" --drive "$RUNNER_TEMP/drive.img"
+          rm -rf "$drive"
+      - name: An old BIOS
+        run: python3 tools/firstlight_check.py --iso dist/firstlight-amd64.iso --drive "$RUNNER_TEMP/drive.img" --transcript screen-bios.txt
+      - name: UEFI
+        run: python3 tools/firstlight_check.py --iso dist/firstlight-amd64.iso --drive "$RUNNER_TEMP/drive.img" --uefi --transcript screen-uefi.txt
+      - name: UEFI with Secure Boot on, as most PCs ship
+        run: python3 tools/firstlight_check.py --iso dist/firstlight-amd64.iso --drive "$RUNNER_TEMP/drive.img" --secure-boot --transcript screen-secure-boot.txt
+      - name: What the screen showed
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: firstlight-screens
+          path: screen-*.txt
+
+  publish:
+    name: Put it on the releases page
+    needs: try
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/download-artifact@v8
+        with:
+          name: firstlight
+          path: dist
+      - name: Beside the other downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # The Downloads workflow makes the release; on a first run it may still be on its way.
+          for _ in $(seq 1 60); do
+            gh release view downloads --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 && break
+            sleep 30
+          done
+          gh release upload downloads dist/firstlight-amd64.iso dist/firstlight-amd64.iso.sha256 --clobber --repo "$GITHUB_REPOSITORY"
+      - name: The catalog learns the new image, so genesis fetch and genesis update take it
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          # Every image is new, with a checksum of its own: the lock is brought up to date at once, not at the
+          # monthly refresh, or a drive would refuse the image as damaged until then.
+          python3 -m genesis refresh --pack isos
+          git config user.name "Firegod1991"
+          git config user.email "193648396+Firegod1991@users.noreply.github.com"
+          for _ in 1 2 3; do
+            if git fetch -q origin main; then
+              git reset -q FETCH_HEAD
+              git add catalog/lock/isos.json
+              if git diff --cached --quiet; then
+                echo "Nothing changed."
+                exit 0
+              fi
+              git commit -q -m "catalog: the new Firstlight image $(date -u +%Y-%m-%d)"
+              git push origin HEAD:main && exit 0
+            fi
+            sleep 10
+          done
+          exit 1
