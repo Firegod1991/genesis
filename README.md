@@ -321,6 +321,7 @@ The dashboard has a night vision mode that switches the whole screen to red ligh
 ## It stays current by itself
 
 * **On GitHub:** a workflow runs on the first of every month. It resolves the newest release of every item from the upstream source (Kiwix, eBible, GitHub releases, distribution checksum files, model and container registries), rewrites the lock files, regenerates the catalog page and publishes a dated release with what changed. A line that fails keeps its last known good version and is listed in [reports/latest.md](reports/latest.md).
+* **One click:** a copy from the downloads page says on its home page when a newer release is out, and **Update Genesis** on Get more brings down only the files that changed, each checked before anything is replaced, with the vault left as it is. The same card brings newer versions of the books and maps on the drive. Nothing to download again.
 * **On your box:** `genesis timer` installs a monthly timer. When there is a connection it pulls the new catalog, downloads what changed, verifies checksums and removes the versions it replaced. When there is no connection it does nothing and everything keeps working.
 * **Sealed:** `genesis seal` writes the container images, the code and a SHA 256 manifest of everything Genesis put on the drive into the vault, so the drive alone can rebuild the whole system on a new machine with no internet. `genesis verify` re checks the drive for bit rot any time.
 
@@ -358,6 +359,7 @@ Genesis is new. This is what has and has not been proven.
 * a way on foot and by car along the real roads of Monaco, from the map cut out of the live planet build
 * downloads chosen on the Get more page, started, followed and stopped, and the box's own WiFi, with NetworkManager stood in for
 * Firstlight built from scratch and started in a virtual PC with an old BIOS, with UEFI and with Secure Boot on, beside a Genesis drive: the drive found, Genesis up from it, a question answered from the library with its sources, and a clean power off
+* updates against a stand in for GitHub: an older copy brought up to date file by file, a file that comes down wrong changing nothing, never a step back to an older release, and the dashboard starting again with the new version
 
 **Tested by hand:**
 
