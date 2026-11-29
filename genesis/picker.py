@@ -75,8 +75,13 @@ def options(vault):
     ids, name = assistant_ids()
     helper = [w for w in every if w[1] in ids]
     return {"shelves": shelves, "starter": _cost(starter, state),
-            "assistant": dict(_cost(helper, state), name=name), "free": _free(vault),
-            "langs": cfg["langs"], "platforms": cfg["platforms"]}
+            "assistant": dict(_cost(helper, state), name=name), "updates": _cost(_on_the_drive(every, state), state),
+            "free": _free(vault), "langs": cfg["langs"], "platforms": cfg["platforms"]}
+
+
+def _on_the_drive(every, state):
+    """What the drive already carries: a newer version of any of it is an update."""
+    return [w for w in every if w[1] in state]
 
 
 def chosen(vault, choices):
@@ -89,10 +94,12 @@ def chosen(vault, choices):
             ids |= {i for _, i, _, _ in catalog.select(tier=catalog.STARTER, langs=cfg["langs"], platforms=cfg["platforms"])}
         elif c.get("set") == "assistant":
             ids |= set(assistant_ids()[0])
+        elif c.get("set") == "updates":
+            ids |= {i for _, i, _, _ in _on_the_drive(every, state)}
         elif c.get("pack") and c.get("tier") in catalog.TIERS:
             ids |= {i for p, i, e, _ in every if p == c["pack"] and catalog.tier_includes(c["tier"], e.get("tier", "eden"))}
         else:
-            raise ValueError("a choice is a pack and a tier, or the starter, or the assistant")
+            raise ValueError("a choice is a pack and a tier, or the starter, the assistant or the updates")
     return [w for w in every if w[1] in ids and state.get(w[1], {}).get("version") != w[2].get("version")]
 
 
