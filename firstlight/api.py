@@ -44,6 +44,22 @@ class Genesis:
             raise Unreachable("the dashboard did not answer with JSON (status %d)" % status)
         return data
 
+    def post(self, name, data=None, timeout=None):
+        """A POST to the dashboard's API, as its own buttons send one. Returns the JSON it answers."""
+        conn = self._conn(timeout)
+        try:
+            conn.request("POST", "/api/" + name, json.dumps(data or {}).encode("utf-8"), {"Content-Type": "application/json"})
+            r = conn.getresponse()
+            body = r.read(1024 * 1024)
+        except (OSError, http.client.HTTPException) as e:
+            raise Unreachable(str(e))
+        finally:
+            conn.close()
+        try:
+            return json.loads(body.decode("utf-8", "replace") or "null") or {}
+        except ValueError:
+            raise Unreachable("the dashboard did not answer with JSON (status %d)" % r.status)
+
     def up(self):
         try:
             status, body, _ = self.raw("/", timeout=3, limit=4096)

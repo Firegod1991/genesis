@@ -5,7 +5,7 @@ import shutil
 import subprocess
 import sys
 
-from .util import ROOT, log, read_json, write_json
+from .util import ROOT, human, log, read_json, write_json
 
 UNIT = """[Unit]
 Description=Genesis monthly update
@@ -70,11 +70,40 @@ def _timer(vault):
     return rc
 
 
+def _check(vault):
+    """What an update would bring, with nothing changed: the program, then the vault."""
+    from . import picker, selfupdate
+    u = selfupdate.check()
+    if u["kind"] == "git":
+        log("Genesis is a git clone here: `genesis update` runs git pull%s" % ("" if u.get("git") else ", once git is installed"))
+    elif u.get("error"):
+        log(u["error"])
+    elif u.get("available"):
+        log("a newer Genesis is out: %d files to bring, %s%s" % (u["files"], human(u["bytes"]),
+                                                               ", %d to take away" % u["removed"] if u["removed"] else ""))
+    else:
+        log("Genesis is up to date")
+    more = picker.options(vault)["updates"]
+    log("newer versions of %d thing%s in the vault: %s" % (more["items"], "" if more["items"] == 1 else "s", human(more["to_get"]))
+        if more["items"] else "everything in the vault is the newest version the catalog knows")
+    return 0
+
+
 def _update(args, vault, profiles):
-    """Newest catalog from GitHub, then whatever changed, then restart so Kiwix sees new books."""
-    if os.path.isdir(os.path.join(ROOT, ".git")) and shutil.which("git"):
-        rc = subprocess.call(["git", "-C", ROOT, "pull", "--ff-only", "--quiet"])
-        log("catalog is current" if rc == 0 else "could not reach GitHub: using the catalog already on disk")
+    """The newest Genesis, then whatever changed in the vault, then restart so Kiwix sees new books."""
+    if getattr(args, "check", False):
+        return _check(vault)
+    if not getattr(args, "no_program", False):
+        from . import selfupdate
+        try:
+            done = selfupdate.apply(say=log)
+        except OSError as e:
+            log("could not bring Genesis itself up to date: %s. Going on with the catalog already here." % e)
+            done = {}
+        if done.get("changed"):
+            # The vault comes next, and the new program should bring it, not the one already in memory.
+            return subprocess.call([sys.executable, "-m", "genesis", "update", "--no-program", "--vault", vault]
+                                   + list(args.profiles or []), cwd=ROOT)
     from .fetch import fetch
     args.tier = args.lang = args.platform = args.pack = args.id = args.tag = None
     args.yes, args.keep_going = True, True

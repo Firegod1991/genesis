@@ -28,6 +28,7 @@ COMMANDS = (
     ("/model", "n", "the assistants on the drive, and which one answers"),
     ("/new", "", "start a new conversation"),
     ("/drive", "", "what is on the Genesis drive"),
+    ("/update", "", "the newest Genesis, only what changed, and newer versions of what the drive carries"),
     ("/night", "", "night vision: red light that keeps your eyes used to the dark"),
     ("/clear", "", "a clean screen"),
     ("/shell", "", "a shell on this machine; exit comes back here"),
@@ -35,12 +36,34 @@ COMMANDS = (
     ("/restart", "", "start the machine again"),
     ("/help", "", "this list"),
 )
-ON_THE_BOX = {"/wifi", "/drive", "/shell", "/off", "/restart"}
+ON_THE_BOX = {"/wifi", "/drive", "/shell", "/off", "/restart", "/update"}
 MARK = {"ok": ("ok", "√", "+"), "warn": ("warn", "!", "!"), "error": ("err", "x", "x"),
         "info": ("dim", "•", "*")}
 PHASE = {"looking": "Looking for the Genesis drive", "starting": "Starting the library, the maps and the assistant",
          None: "Waiting for the boot service"}
 THINK = re.compile(r"<think>[\s\S]*?(</think>|$)")
+# Amounts a person measures out. A small model can move one from a row of a table to the next: under an answer
+# that gives one, the lines of the sources that hold that kind of amount are shown as they are written.
+AMOUNT = re.compile(r"(?i)\b\d+(?:[.,/]\d+)?\s*(drops?|teaspoons?|tsp|tablespoons?|tbsp|ml|milliliters?|millilitres?"
+                    r"|mg|milligrams?|grams?|tablets?|capsules?|cups?|ounces?|oz|pills?)\b")
+EXACT = ("Give every amount with its unit exactly as an excerpt gives it, and never move a number from one row of a "
+         "table to another: 2 drops a quart is not 2 drops a gallon.")
+
+
+def as_written(answer, excerpts, limit=6):
+    """The lines of the sources that hold the kinds of amount the answer gives, word for word."""
+    kinds = {m.group(1).lower().rstrip("s") for m in AMOUNT.finditer(answer)}
+    if not kinds:
+        return []
+    out, seen = [], set()
+    for e in excerpts:
+        for line in str(e.get("text") or "").split("\n"):
+            line = " ".join(line.split())
+            found = [m.group(1).lower().rstrip("s") for m in AMOUNT.finditer(line)]
+            if line and line not in seen and kinds & set(found):
+                seen.add(line)
+                out.append((str(e.get("book") or e.get("title") or ""), line))
+    return out[:limit]
 
 
 def unthink(text):
@@ -330,7 +353,7 @@ class Console:
             # conversation keeps only the question, so a follow up does not carry them along.
             lead = "Excerpts from the library on this box:\n" + "\n".join(
                 "[%s] %s" % (str(e.get("book") or e.get("title"))[:120], e["text"]) for e in excerpts)
-            sending = sending[:-1] + [{"role": "user", "content": "%s\n\nQuestion: %s" % (lead, q)}]
+            sending = sending[:-1] + [{"role": "user", "content": "%s\n\n%s\n\nQuestion: %s" % (lead, EXACT, q)}]
         flow, answer, shown, stats, began, first = T.Flow(self.t), "", 0, {}, time.monotonic(), None
         stopped, visible = False, ""
         spinner = T.Spinner(self.t, "Waking the assistant. Its first answer can take a minute")
@@ -374,6 +397,13 @@ class Console:
         if stopped:
             self.t.line(self.p("dim", "  (stopped)"))
         self.t.line()
+        written = as_written(visible, excerpts)
+        if written:
+            self.t.line("  " + self.p("warn", "Amounts as the source writes them") + self.p("dim", "  (go by these)"))
+            for book, line in written:
+                for row in T.wrap(line, min(self.t.cols, 100), 4):
+                    self.t.line(row)
+            self.t.line()
         if show_sources and used:
             self.sources = used
             self.t.line("  " + self.p("accent", "From the library") + self.p("dim", "  (/read and a number opens one)"))
@@ -636,6 +666,108 @@ class Console:
         self.say("%s. Genesis stops and the drive is let go first." % verb, "ok")
         subprocess.call(["systemctl", action])
         time.sleep(120)
+
+    def cmd_update(self, _):
+        """The newest Genesis, only the files that changed, then newer versions of what the drive carries."""
+        try:
+            with T.Spinner(self.t, "Looking for a newer Genesis"):
+                u = self.g.get("update", timeout=45) or {}
+        except api.Unreachable:
+            return self.say("Genesis is not running yet. Give it a moment, or see /drive.", "warn")
+        if u.get("kind") == "git" and not u.get("git"):
+            self.say("The Genesis on this drive is a git clone and this machine has no git: update it where git is, "
+                     "with git pull.", "dim")
+        elif u.get("error"):
+            return self.say("Updates need the internet, and GitHub did not answer. /wifi join gets this box online.", "warn")
+        elif u.get("available") or u.get("kind") == "git":
+            if not u.get("can"):
+                return self.say(u.get("why") or "This Genesis cannot be updated from here.", "warn")
+            if u.get("available"):
+                self.say("A newer Genesis is out: %d files to bring, %s. The vault stays as it is."
+                         % (u.get("files") or 0, human(u.get("bytes") or 0)), "info")
+            try:
+                started = self.g.post("update/start", timeout=20)
+            except api.Unreachable as e:
+                return self.say("The update did not start: %s" % e, "warn")
+            if started.get("error"):
+                return self.say(started["error"], "warn")
+            if not self._watch_program():
+                return None
+        else:
+            self.say("Genesis is up to date.", "ok")
+        self._vault_updates()
+
+    def _watch_program(self):
+        """Wait for the new Genesis to come down and the dashboard to start again with it."""
+        done, began = None, time.monotonic()
+        try:
+            with T.Spinner(self.t, "Bringing the new Genesis down, each file checked") as spin:
+                while time.monotonic() - began < 900:
+                    time.sleep(1.5)
+                    try:
+                        u = self.g.get("update", timeout=20) or {}
+                    except api.Unreachable:
+                        spin.say("Genesis is starting again with the new version")
+                        continue
+                    job = u.get("job") or {}
+                    done = done or (None if job.get("running") else job.get("result"))
+                    if done and (done.get("code") or not done.get("changed") or u.get("running_commit") == done.get("to")):
+                        break
+                    if done:
+                        spin.say("Genesis is starting again with the new version")
+        except KeyboardInterrupt:
+            self.say("Stopped watching. The update goes on by itself: /update again shows where it is.", "dim")
+            return False
+        if not done:
+            self.say("The update is taking long. /update again shows where it is.", "warn")
+            return False
+        if done.get("code"):
+            self.say("The update did not finish: %s. Genesis is as it was." % (done.get("error") or "see the log"), "warn")
+            return False
+        self.say("Genesis brought up to date: %d files came down." % (done.get("files") or 0) if done.get("changed")
+                 else "Genesis is up to date.", "ok")
+        return True
+
+    def _vault_updates(self):
+        """Newer versions of the books, maps and programs the drive carries: asked for, then watched."""
+        try:
+            g = self.g.get("get", timeout=45) or {}
+        except api.Unreachable:
+            return None
+        more = (g.get("options") or {}).get("updates") or {}
+        if not more.get("items"):
+            return self.say("Everything on the drive is the newest version the catalog knows.", "dim")
+        if not g.get("can"):
+            return self.say("Newer versions of %d thing%s wait, %s: %s" % (more["items"], "" if more["items"] == 1 else "s", human(more.get("to_get")),
+                                                                      g.get("why") or "they cannot come down from here"), "dim")
+        k = self.t.key(self.p("warn", "  Newer versions of %d thing%s on the drive, %s. Bring them now? y or n: "
+                              % (more["items"], "" if more["items"] == 1 else "s", human(more.get("to_get")))))
+        self.t.line(k if k.isprintable() else "")
+        if k.lower() != "y":
+            return self.say("Left as they are. Get more on the dashboard, or /update again, brings them later.", "dim")
+        try:
+            started = self.g.post("get/start", {"choices": [{"set": "updates"}]}, timeout=60)
+        except api.Unreachable as e:
+            return self.say("The download did not start: %s" % e, "warn")
+        if started.get("error"):
+            return self.say(started["error"], "warn")
+        try:
+            with T.Spinner(self.t, "Bringing the newer versions down") as spin:
+                while True:
+                    time.sleep(3)
+                    try:
+                        st = (self.g.get("get", timeout=30) or {}).get("status") or {}
+                    except api.Unreachable:
+                        continue
+                    spin.say("%d of %d, %s of %s" % (st.get("done", 0), st.get("items", 0), human(st.get("so_far", 0)),
+                                                       human(st.get("bytes", 0))))
+                    if not st.get("running"):
+                        break
+        except KeyboardInterrupt:
+            return self.say("Stopped watching. The download goes on by itself: /update shows it again.", "dim")
+        failed = (st.get("result") or {}).get("code")
+        self.say("Done: the newer versions are on the drive." if st.get("result") and not failed else
+                 "Done, with some that did not come down: /update again tries those once more.", "warn" if failed else "ok")
 
     def cmd_off(self, _):
         self._power("Powering off", "poweroff")

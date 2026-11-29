@@ -82,7 +82,7 @@ In a virtual machine (Proxmox, VirtualBox, QEMU, Hyper V), attach the image as a
 
 ## The console
 
-Type a question and press Enter. Genesis searches its manuals and books, Firstlight opens the best few and finds the paragraphs that hold the question's words, and the assistant answers from those, naming its sources. When a short pocket guide is written for exactly the question, the assistant reads all of it. A line that starts with a slash is a command:
+Type a question and press Enter. Genesis searches its manuals and books, Firstlight opens the best few and finds the paragraphs that hold the question's words, and the assistant answers from those, naming its sources. When a short pocket guide is written for exactly the question, the assistant reads all of it. Tables are read a row at a time with their column names, and under an answer that gives an amount, a dose of bleach or of a medicine, the lines of the source that hold it are shown as the source writes them: go by those. A line that starts with a slash is a command:
 
 | Command | Does |
 |---|---|
@@ -93,6 +93,7 @@ Type a question and press Enter. Genesis searches its manuals and books, Firstli
 | `/model` | The assistants on the drive, and which one answers. The smallest is the quickest |
 | `/new` | A new conversation |
 | `/drive` | What is on the drive, how full it is, and what Genesis started |
+| `/update` | With the box online: the newest Genesis for the drive, only the files that changed, then newer versions of what the drive carries if you say so |
 | `/night` | Night vision: everything in red, so reading in the dark costs you no night sight |
 | `/shell` | A shell on the machine. `exit` comes back |
 | `/off`, `/restart` | Power off or start again. Genesis stops and the drive is let go first |

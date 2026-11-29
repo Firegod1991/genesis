@@ -12,10 +12,15 @@ Writes three archives, each with one folder named Genesis inside:
 and a SHA256SUMS file. Each carries what `git ls-files` lists, less what only building Genesis needs, with
 the program files marked executable whatever system builds them. Python for Windows is the embeddable
 package from python.org, checked against the SHA 256 written here before it goes in.
+
+Each download also carries genesis-files.json, the size and SHA 256 of every file of the program, and the same
+list goes on the releases page beside them: a copy that has it updates itself from a newer release by bringing
+down only the files that changed (genesis/selfupdate.py).
 """
 
 import hashlib
 import io
+import json
 import os
 import subprocess
 import sys
@@ -25,6 +30,9 @@ import urllib.request
 import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+from genesis.selfupdate import MANIFEST, ONLY, manifest, packaged  # noqa: E402  (one list of the rules, for both)
+
 PYTHON = "3.14.10"
 PYTHON_URL = "https://www.python.org/ftp/python/%s/python-%s-embed-amd64.zip" % (PYTHON, PYTHON)
 PYTHON_SHA256 = "90905e64a840557d8c1bc4f5b74db3d7ee85e3ffb217611cac1c7813acea4159"
@@ -32,11 +40,6 @@ LEFT_OUT = (".github/", "reports/", "tests/", ".gitattributes", ".gitignore")
 EXECUTABLE = ("bin/genesis", "bin/genesis-desktop", "bin/firstlight", "boot/install.sh", "boot/pc.sh",
               "tools/firstlight_check.py", "install.sh", "dashboard/server.py",
               "Start Genesis.command", "Stop Genesis.command", "Start Genesis.desktop", "Stop Genesis.desktop")
-ONLY = {  # files that belong to one system's download
-    "windows": (".cmd",),
-    "mac": (".command",),
-    "linux": (".desktop", "install.sh", "bin/genesis-desktop"),
-}
 FIRST = {
     "windows": """Genesis for Windows
 
@@ -91,10 +94,13 @@ def wanted(path, system):
 
 def content(path):
     with open(os.path.join(ROOT, path), "rb") as f:
-        data = f.read()
-    if path.endswith(".cmd"):  # the Windows command processor wants its own line endings
-        data = data.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
-    return data
+        return packaged(path, f.read())
+
+
+def release_list(stamp):
+    """What every download carries and the releases page lists beside them: each file with its checksum."""
+    commit = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+    return manifest(ROOT, tracked(), EXECUTABLE, commit=commit or None, when=stamp)
 
 
 def python_for_windows(cache):
@@ -111,10 +117,12 @@ def python_for_windows(cache):
     return path
 
 
-def entries(system, cache):
+def entries(system, cache, listed=None):
     """(name inside the folder, bytes, executable) for one system's download."""
     out = [(p, content(p), p in EXECUTABLE) for p in tracked() if wanted(p, system)]
     out.append(("HOW TO START.txt", FIRST[system].replace("\n", "\r\n" if system == "windows" else "\n").encode(), False))
+    if listed:
+        out.append((MANIFEST, listed, False))
     if system == "windows":
         with zipfile.ZipFile(python_for_windows(cache)) as z:
             for info in z.infolist():
@@ -153,9 +161,12 @@ def main(argv):
     os.makedirs(out, exist_ok=True)
     stamp = int(subprocess.run(["git", "log", "-1", "--format=%ct"], cwd=ROOT, capture_output=True, text=True).stdout.strip() or time.time())
     cache = os.path.join(out, ".cache")
+    listed = json.dumps(release_list(stamp), indent=1, sort_keys=True).encode("utf-8")
+    with open(os.path.join(out, MANIFEST), "wb") as f:
+        f.write(listed)
     made = {}
     for system, name in (("windows", "Genesis-Windows.zip"), ("mac", "Genesis-Mac.zip"), ("linux", "Genesis-Linux.tar.gz")):
-        items = entries(system, cache)
+        items = entries(system, cache, listed)
         path = os.path.join(out, name)
         (write_tar if name.endswith(".tar.gz") else write_zip)(path, items, stamp)
         with open(path, "rb") as f:

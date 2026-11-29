@@ -33,7 +33,8 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, ROOT)
 
 from genesis import __version__, appicons, catalog, guides, hotspot, maps, phone, picker, pmtiles, poi, route, safe  # noqa: E402
-from genesis.util import memory, read_json, uptime  # noqa: E402
+from genesis import selfupdate  # noqa: E402
+from genesis.util import memory, read_json, uptime, write_json  # noqa: E402
 
 STATIC = os.path.join(HERE, "static")
 PORT = 8080  # the port this server answers on, set when it starts
@@ -60,7 +61,12 @@ MODELS = (("ocr", None), ("embed", None), ("coder", "writing code"), ("code", "w
 ASSISTANT = ("You are the Genesis assistant. You run on this box with no internet. Be practical, plain and brief. "
              "When excerpts from the library are given, answer from them and name the book each fact came from. "
              "If the library does not cover the question, say so, then answer from what you know and say that it is "
-             "from memory. Never guess about doses, wild plants or mushrooms: point to the manual instead.")
+             "from memory. Never guess about doses, wild plants or mushrooms: point to the manual instead. "
+             "Give every amount with its unit exactly as the excerpt gives it, and never move a number from one row "
+             "of a table to another: 2 drops a quart is not 2 drops a gallon.")
+# Which Genesis this server is, as it started: once the program on the drive is newer, it starts again with it.
+RUNNING = selfupdate.running(ROOT)
+RESTART = threading.Event()
 ANCIENT = ["hbo", "arc", "grc", "lat", "cop", "syc", "got", "chu", "gez"]
 mimetypes.add_type("application/vnd.android.package-archive", ".apk")
 mimetypes.add_type("application/octet-stream", ".pmtiles")
@@ -450,6 +456,39 @@ def downloads_allowed(handler):
     return True, ""
 
 
+def updates_allowed(handler):
+    """Only someone at the box itself brings a new Genesis, and only where Genesis runs from its own folder."""
+    if not BARE:
+        return False, "Here Genesis runs in Docker: update it at the box itself with genesis update."
+    if not os.access(ROOT, os.W_OK):
+        return False, "This user may not write to the Genesis folder, %s" % ROOT
+    if not _here(handler):
+        return False, "Update Genesis at the box itself. This page shows the update as it comes down."
+    return True, ""
+
+
+def restart_soon(server):
+    """Stop answering in a moment, so this server starts again with the program now on the drive."""
+    if not RESTART.is_set():
+        RESTART.set()
+        threading.Thread(target=lambda: (time.sleep(0.5), server.shutdown()), daemon=True).start()
+
+
+def update_view(handler):
+    """What the update card shows: this Genesis, the newest one, and an update under way."""
+    ok, why = updates_allowed(handler)
+    job = selfupdate.status(ROOT)
+    now = selfupdate.running(ROOT)
+    out = dict(cached("update", 3600, lambda: selfupdate.check(ROOT)), can=ok, why=why, job=job,
+               running_commit=RUNNING.get("commit"), on_disk=now.get("commit"))
+    # Brought up to date while this server ran: once nothing is coming down any more, start again with it.
+    if BARE and not job.get("running") and now.get("commit") != RUNNING.get("commit") \
+            and (job.get("result") or now["kind"] == "files"):
+        restart_soon(handler.server)
+        out["restarting"] = True
+    return out
+
+
 def map_list():
     found = maps.list_maps(VAULT)
     assets = os.path.isdir(os.path.join(VAULT, "maps", "assets", "fonts"))
@@ -547,6 +586,8 @@ class Handler(BaseHTTPRequestHandler):
             ok, why = downloads_allowed(self)
             return self._json({"can": ok, "why": why, "status": picker.status(VAULT),
                                "options": cached("get:%s" % VAULT, 20, lambda: picker.options(VAULT))})
+        if name == "update":
+            return self._json(update_view(self))
         if name == "get/cost":
             try:
                 choices = json.loads((q.get("choices") or ["[]"])[0])
@@ -732,6 +773,17 @@ class Handler(BaseHTTPRequestHandler):
                 return self._json({"error": "send JSON"}, 400)
             if path == "/api/ai/chat":
                 return self._chat(data)
+            if path == "/api/update/start":
+                ok, why = updates_allowed(self)
+                if not ok:
+                    return self._json({"error": why}, 403)
+                try:
+                    done = selfupdate.start(ROOT)
+                except ValueError as e:
+                    return self._json({"error": str(e)}, 409)
+                with _cache_lock:
+                    _cache.pop("update", None)
+                return self._json(done)
             if path in ("/api/get/start", "/api/get/stop"):
                 ok, why = downloads_allowed(self)
                 if not ok:
@@ -782,6 +834,29 @@ def main():
     try:
         server.serve_forever()
     except KeyboardInterrupt:
+        pass
+    if RESTART.is_set():
+        server.server_close()
+        again()
+
+
+def again():
+    """Start this server again, with the program as it is on the drive now."""
+    argv = [sys.executable] + sys.argv
+    print("Genesis was brought up to date: the dashboard starts again with the new version", flush=True)
+    if os.name != "nt":
+        os.execv(sys.executable, argv)  # the same process: what started it, and Stop Genesis, still find it
+    import subprocess
+    proc = subprocess.Popen(argv, stdin=subprocess.DEVNULL, stdout=sys.stdout, stderr=sys.stderr,
+                            creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+    try:  # Windows starts a new process: Stop Genesis has to know it
+        from genesis.box import _run_dir
+        path = os.path.join(_run_dir(), "box.json")
+        state = read_json(path, {})
+        if state.get("dashboard"):
+            state["dashboard"] = proc.pid
+            write_json(path, state)
+    except OSError:
         pass
 
 

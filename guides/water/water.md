@@ -26,11 +26,11 @@ Cloudy water stops every method below from working well. Let it settle, then pou
 
 ### 2. Boil it: the surest way
 
-Bring it to a **rolling boil for one minute.** Above 6,500 feet, boil it for **three minutes.** Let it cool covered. Pour it from one clean container to another a few times to bring back the taste.
+Bring it to a **rolling boil for one minute.** Above 5,000 feet, boil it for **three minutes.** Let it cool covered. Pour it from one clean container to another a few times to bring back the taste.
 
 ### 3. Or bleach
 
-Plain, **unscented** household bleach, the amounts the EPA gives, nothing with "splash free" or scent. Check the label for how strong it is.
+Plain, **unscented** household bleach, in the amounts the EPA and the CDC give. Never scented, color safe or splash free bleach, or bleach with added cleaners. Check the label for how strong it is.
 
 | Water | Bleach of 6% | Bleach of 8.25% |
 |---|---|---|
@@ -41,21 +41,21 @@ Plain, **unscented** household bleach, the amounts the EPA gives, nothing with "
 | 8 gallons | 2/3 teaspoon | 1/2 teaspoon |
 
 * **Double the dose** if the water is cloudy, colored or very cold.
-* Stir and **wait 30 minutes.** It should smell faintly of chlorine. If it does not, add the same dose again and wait 15 minutes more.
-* Bleach loses strength with age. A bottle older than about a year may not be strong enough: use more, or boil instead.
-* Bleach does not reliably kill **Cryptosporidium,** a germ common in streams. Boiling does.
+* Stir and **wait 30 minutes.** It should smell faintly of chlorine. If it does not, add the same dose again and wait 15 minutes more. If it still does not, do not drink it: find other water.
+* Bleach loses strength with age. Use a bottle kept at room temperature for less than a year. An older one may not be strong enough: boil instead.
+* Bleach, chlorine tablets and iodine do not kill **Cryptosporidium,** a germ common in streams. Boiling does, and so do chlorine dioxide tablets used exactly as the label says.
 
 ### 4. Or tablets
 
-Chlorine dioxide or iodine tablets from an outdoor store. Follow the label exactly, including the waiting time, which can be four hours in cold water. Iodine is not for pregnant women, people with thyroid trouble, or use for weeks on end.
+Chlorine dioxide or iodine tablets from an outdoor store. Follow the label exactly, including the waiting time, which can be four hours in cold water. Iodine is not for pregnant women, people with thyroid trouble or anyone allergic to iodine, and nobody should drink it for more than a few weeks.
 
 ### 5. Or a filter
 
-A filter for camping removes bacteria and parasites. Most do **not** remove viruses. Where people or sewage are upstream, filter, then add bleach or a tablet as well.
+A filter for camping takes out parasites, and bacteria too when its absolute pore size is 0.3 micron or smaller: the box says. Portable filters do **not** take out viruses. Where people or sewage are upstream, filter, then add bleach or a tablet as well.
 
 ### 6. Or the sun, when nothing else is left
 
-Fill clear plastic bottles, two liters or smaller, with clear water. Lay them on their side in full sun for **six hours,** or **two days** if the sky is cloudy. It does not work with cloudy water, glass, or colored bottles.
+Fill clear plastic bottles, two liters or smaller, with clear water. Lay them on their side in full sun for **six hours,** or **two days** if the sky is cloudy. Colored bottles do not work, and some glass keeps out the light that does the work. It does not work with cloudy water.
 
 ## Never drink
 
