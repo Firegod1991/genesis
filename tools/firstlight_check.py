@@ -132,7 +132,7 @@ def main():
         at = m.wait_for(r"Let there be light", args.timeout)
         print("console on the screen after %.0f s" % (time.monotonic() - began), flush=True)
         if args.drive:
-            at = m.wait_for(r"Found [^\n]*: \d+ books", args.timeout, at)
+            at = m.wait_for(r"Found [^\n]*: \d+ books?\b", args.timeout, at)
         else:
             at = m.wait_for(r"the Genesis this stick carries starts", args.timeout, at)
         at = m.wait_for(r"(Ready|Up) [\d.]+ s after|Genesis is up", args.timeout, at)
