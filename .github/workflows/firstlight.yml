@@ -4,7 +4,8 @@ name: Firstlight
 # PC three ways, with an old BIOS, with UEFI and with Secure Boot on, each time as a USB stick beside a Genesis
 # drive on a second USB disk and with no network at all, and uses it the way a person does: the drive is found,
 # Genesis starts from it, a question is answered from the library with its sources, and the machine powers off
-# from the console. On main the image then goes onto the releases page beside the other downloads:
+# from the console. On main the image then goes onto the releases page beside the other downloads, and the catalog
+# learns its checksum so a Genesis drive can bring it down:
 #   https://github.com/Firegod1991/genesis/releases/latest/download/firstlight-amd64.iso
 
 on:
@@ -98,6 +99,9 @@ jobs:
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
       - uses: actions/download-artifact@v8
         with:
           name: firstlight
@@ -112,3 +116,26 @@ jobs:
             sleep 30
           done
           gh release upload downloads dist/firstlight-amd64.iso dist/firstlight-amd64.iso.sha256 --clobber --repo "$GITHUB_REPOSITORY"
+      - name: The catalog learns the new image, so genesis fetch and genesis update take it
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          # Every image is new, with a checksum of its own: the lock is brought up to date at once, not at the
+          # monthly refresh, or a drive would refuse the image as damaged until then.
+          python3 -m genesis refresh --pack isos
+          git config user.name "Firegod1991"
+          git config user.email "193648396+Firegod1991@users.noreply.github.com"
+          for _ in 1 2 3; do
+            if git fetch -q origin main; then
+              git reset -q FETCH_HEAD
+              git add catalog/lock/isos.json
+              if git diff --cached --quiet; then
+                echo "Nothing changed."
+                exit 0
+              fi
+              git commit -q -m "catalog: the new Firstlight image $(date -u +%Y-%m-%d)"
+              git push origin HEAD:main && exit 0
+            fi
+            sleep 10
+          done
+          exit 1

@@ -4,6 +4,9 @@
  "kind": "iso",
  "dest": "isos",
  "items": [
+  {"id": "firstlight", "title": "Firstlight (starts any PC straight into Genesis from a USB stick)", "tier": "seed", "license": "MIT", "tags": ["usb", "os"],
+   "note": "Write it to a USB stick, or let genesis bootstick put it first on a Ventoy stick. Any 64 bit PC, old BIOS or UEFI, Secure Boot on or off, starts from it straight into Genesis, and the drive is found by itself.",
+   "source": {"type": "github", "repo": "Firegod1991/genesis", "asset": "^firstlight-amd64\\.iso$"}},
   {"id": "ubuntu_server", "title": "Ubuntu Server LTS", "tier": "seed", "note": "The recommended base for a Genesis box.",
    "source": {"type": "ubuntu", "pattern": "^ubuntu-[\\d.]+-live-server-amd64\\.iso$"}},
   {"id": "alpine", "title": "Alpine Linux (standard)", "tier": "seed",
