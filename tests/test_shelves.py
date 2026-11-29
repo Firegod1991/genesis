@@ -6,6 +6,7 @@ import shutil
 import sys
 import tempfile
 import threading
+import time
 import unittest
 import urllib.error
 import urllib.request
@@ -52,7 +53,7 @@ class Reader(Quiet):
 
 class Models(Quiet):
     """Stands in for Ollama."""
-    asked = []
+    asked, sent = [], 0
 
     def do_GET(self):
         self.answer(json.dumps({"models": [{"name": n, "size": s} for n, s in (
@@ -60,7 +61,24 @@ class Models(Quiet):
 
     def do_POST(self):
         Models.asked.append(json.loads(self.rfile.read(int(self.headers["Content-Length"]))))
-        self.answer(b'{"message": {"content": "Boil it "}}\n{"message": {"content": "for one minute."}}\n{"done": true}\n', "application/x-ndjson")
+        model = Models.asked[-1]["model"]
+        if model.startswith("looping"):  # a small model saying one line over and over, as one did on a real run
+            self.send_response(200)
+            self.send_header("Content-Type", "application/x-ndjson")
+            self.end_headers()
+            Models.sent = 0
+            try:
+                for _ in range(2000):
+                    self.wfile.write(b'{"message": {"content": "Use a filter.\\n"}}\n')
+                    self.wfile.flush()
+                    Models.sent += 1
+                    time.sleep(0.005)
+            except (BrokenPipeError, ConnectionResetError):
+                pass
+            return
+        done = b'{"done": true, "done_reason": "length"}' if model.startswith("long") else b'{"done": true}'
+        self.answer(b'{"message": {"content": "Boil it "}}\n{"message": {"content": "for one minute."}}\n' + done + b"\n",
+                    "application/x-ndjson")
 
 
 def serve(handler):
@@ -175,6 +193,39 @@ class ShelfTests(unittest.TestCase):
         with mock.patch.object(self.server, "OLLAMA", [("127.0.0.1", 1)]):
             self.assertEqual(self.call("/api/ai/chat", {"model": "x", "messages": []})[0], 503)
             self.assertEqual(self.get("/api/ai/models"), {"running": False, "models": []})
+
+    def chat(self, model):
+        status, body = self.call("/api/ai/chat", {"model": model, "messages": [{"role": "user", "content": "water?"}]})
+        parts = [json.loads(line) for line in body.decode().splitlines() if line]
+        return status, parts, "".join(p.get("message", {}).get("content", "") for p in parts)
+
+    def test_an_answer_that_says_the_same_thing_over_and_over_is_stopped(self):
+        status, parts, said = self.chat("looping:0.6b")
+        self.assertEqual((status, parts[-1].get("done"), parts[-1].get("done_reason")), (200, True, "repeating"))
+        self.assertLess(said.count("Use a filter."), 10, "stopped within a few lines, not left to run")
+        self.assertTrue(said.endswith(self.server.REPEATING))
+        self.assertEqual(Models.asked[-1]["options"], {"num_predict": self.server.ANSWER_TOKENS})
+        time.sleep(0.2)
+        sent = Models.sent
+        time.sleep(0.5)
+        self.assertEqual(Models.sent, sent, "hanging up stopped the model")
+
+    def test_an_answer_cut_short_says_so_and_the_reasoning_model_has_more_room(self):
+        status, parts, said = self.chat("long:1b")
+        self.assertEqual((status, said), (200, "Boil it for one minute." + self.server.CUT_SHORT))
+        self.assertEqual(parts[-1], {"done": True, "done_reason": "length"})
+        self.chat("deepseek-r1:8b")
+        self.assertEqual(Models.asked[-1]["options"], {"num_predict": self.server.REASONING_TOKENS})
+
+    def test_what_counts_as_saying_the_same_thing_over_and_over(self):
+        repeating = self.server.repeating
+        self.assertTrue(repeating("Boil it for one minute.\n" + "Use a filter.\n" * 7))
+        self.assertTrue(repeating("Use a filter. " * 8))
+        self.assertTrue(repeating("".join("%d. Use a filter.\n" % i for i in range(1, 9))))
+        self.assertFalse(repeating("".join("Day %d\n" % i for i in range(1, 12))), "lines that differ in a number")
+        self.assertFalse(repeating("}\n" * 20 + "done\n"), "code closing its blocks")
+        self.assertFalse(repeating("Boil it. Let it cool. Pour it. Boil it. Let it cool. Pour it. Done."))
+        self.assertFalse(repeating("Use a filter.\n" * 5 + "Use a fil"), "five times, and the sixth still arriving")
 
     def test_started_from_the_drive_no_name_is_ever_looked_up(self):
         asked = []
