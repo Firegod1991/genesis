@@ -175,11 +175,14 @@ def build_parser():
     p.set_defaults(fn=cmd_maps)
 
     for name, text in (("up", "start services"), ("down", "stop services"), ("ps", "list services"),
-                       ("update", "pull the newest catalog, then fetch updates and restart"),
+                       ("update", "the newest Genesis, only the files that changed, then newer versions of what is in the vault"),
                        ("timer", "install the monthly update timer")):
         p = sub.add_parser(name, help=text)
         p.add_argument("profiles", nargs="*", help="compose profiles, default: core")
         p.add_argument("--vault")
+        if name == "update":
+            p.add_argument("--check", action="store_true", help="say what an update would bring, and change nothing")
+            p.add_argument("--no-program", action="store_true", help=argparse.SUPPRESS)
         p.set_defaults(fn=cmd_stack, action=name)
 
     p = sub.add_parser("seal", help="write an offline restore kit (images, repo, checksums) into the vault")
