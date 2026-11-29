@@ -1525,14 +1525,14 @@
    "version": "2026-10"
   },
   "devdocs_en_deno": {
-   "date": "2026-05-28",
+   "date": "2026-11-24",
    "dest": "zim",
    "files": [
     {
-     "filename": "devdocs_en_deno_2026-05.zim",
-     "sha256_url": "https://download.kiwix.org/zim/devdocs/devdocs_en_deno_2026-05.zim.sha256",
-     "size": 2726912,
-     "url": "https://download.kiwix.org/zim/devdocs/devdocs_en_deno_2026-05.zim"
+     "filename": "devdocs_en_deno_2026-11.zim",
+     "sha256_url": "https://download.kiwix.org/zim/devdocs/devdocs_en_deno_2026-11.zim.sha256",
+     "size": 2532352,
+     "url": "https://download.kiwix.org/zim/devdocs/devdocs_en_deno_2026-11.zim"
     }
    ],
    "kind": "zim",
@@ -1544,7 +1544,7 @@
    ],
    "tier": "seed",
    "title": "Deno Docs",
-   "version": "2026-05"
+   "version": "2026-11"
   },
   "devdocs_en_django": {
    "date": "2026-10-05",
@@ -5925,14 +5925,14 @@
    "version": "2026-10"
   },
   "devhints.io_en_all": {
-   "date": "2026-08-28",
+   "date": "2026-11-26",
    "dest": "zim",
    "files": [
     {
-     "filename": "devhints.io_en_all_2026-08.zim",
-     "sha256_url": "https://download.kiwix.org/zim/zimit/devhints.io_en_all_2026-08.zim.sha256",
-     "size": 3655680,
-     "url": "https://download.kiwix.org/zim/zimit/devhints.io_en_all_2026-08.zim"
+     "filename": "devhints.io_en_all_2026-11.zim",
+     "sha256_url": "https://download.kiwix.org/zim/zimit/devhints.io_en_all_2026-11.zim.sha256",
+     "size": 3691520,
+     "url": "https://download.kiwix.org/zim/zimit/devhints.io_en_all_2026-11.zim"
     }
    ],
    "kind": "zim",
@@ -5942,7 +5942,7 @@
    ],
    "tier": "seed",
    "title": "DevHints - Rico's cheatsheets",
-   "version": "2026-08"
+   "version": "2026-11"
   },
   "devops.stackexchange.com_en_all": {
    "date": "2026-10-19",
@@ -8170,43 +8170,43 @@
    "version": "2026-10"
   },
   "rust": {
-   "date": "2026-11-09",
+   "date": "2026-11-25",
    "dest": "code",
    "files": [
     {
-     "filename": "rust-1.100.0-x86_64-unknown-linux-gnu.tar.xz",
+     "filename": "rust-1.100.1-x86_64-unknown-linux-gnu.tar.xz",
      "platform": "linux-x64",
-     "sha256": "98ee6bec240e1cfe944f17e7092412dc5ef6e008484bb668c6936d35a7d15acd",
-     "size": 211225068,
-     "url": "https://static.rust-lang.org/dist/2026-11-12/rust-1.100.0-x86_64-unknown-linux-gnu.tar.xz"
+     "sha256": "cf0d1dc00dbccc0bc63ec0bdb3da8bafe3e969cb3fbfa36dc5e6205467a50fea",
+     "size": 211183400,
+     "url": "https://static.rust-lang.org/dist/2026-11-27/rust-1.100.1-x86_64-unknown-linux-gnu.tar.xz"
     },
     {
-     "filename": "rust-1.100.0-aarch64-unknown-linux-gnu.tar.xz",
+     "filename": "rust-1.100.1-aarch64-unknown-linux-gnu.tar.xz",
      "platform": "linux-arm64",
-     "sha256": "a21f6a21818df07c1e2e7addb570af5444b3fa9dd61e3a207f4fb1c5a5e665c9",
-     "size": 189083072,
-     "url": "https://static.rust-lang.org/dist/2026-11-12/rust-1.100.0-aarch64-unknown-linux-gnu.tar.xz"
+     "sha256": "480fe52727ce7372f0b2597c24e462bb3f25d1dc534a05c3e003cf7254e69153",
+     "size": 189056720,
+     "url": "https://static.rust-lang.org/dist/2026-11-27/rust-1.100.1-aarch64-unknown-linux-gnu.tar.xz"
     },
     {
-     "filename": "rust-1.100.0-x86_64-pc-windows-msvc.tar.xz",
+     "filename": "rust-1.100.1-x86_64-pc-windows-msvc.tar.xz",
      "platform": "windows-x64",
-     "sha256": "8c9dabd0a03ebb9d9b8f64fc5298b22ce3c5de7c80e38a075fcc6d81a0e1e7ec",
-     "size": 206767064,
-     "url": "https://static.rust-lang.org/dist/2026-11-12/rust-1.100.0-x86_64-pc-windows-msvc.tar.xz"
+     "sha256": "655946d9919c6795f555c9e80086d77128ba27348794875bda22d5afe46f75a9",
+     "size": 206464308,
+     "url": "https://static.rust-lang.org/dist/2026-11-27/rust-1.100.1-x86_64-pc-windows-msvc.tar.xz"
     },
     {
-     "filename": "rust-1.100.0-aarch64-apple-darwin.tar.xz",
+     "filename": "rust-1.100.1-aarch64-apple-darwin.tar.xz",
      "platform": "macos-arm64",
-     "sha256": "68ba729fe20df0f74309ef55ffbe518fc982177f327651b06112ef11e8e1de0d",
-     "size": 156873584,
-     "url": "https://static.rust-lang.org/dist/2026-11-12/rust-1.100.0-aarch64-apple-darwin.tar.xz"
+     "sha256": "d3ef86b9c27587497485824d8d485146c6759041c6f343e81f962213b3ea6752",
+     "size": 156751084,
+     "url": "https://static.rust-lang.org/dist/2026-11-27/rust-1.100.1-aarch64-apple-darwin.tar.xz"
     }
    ],
    "kind": "archive",
    "license": "MIT or Apache 2.0",
    "tier": "ark",
    "title": "Rust toolchain (standalone installer)",
-   "version": "1.100.0"
+   "version": "1.100.1"
   },
   "scala": {
    "date": "2026-11-11",

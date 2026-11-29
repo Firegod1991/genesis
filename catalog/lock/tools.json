@@ -72,28 +72,28 @@
    "version": "1.20.28"
   },
   "ffmpeg": {
-   "date": "2026-11-25",
+   "date": "2026-11-28",
    "dest": "tools",
    "files": [
     {
      "filename": "ffmpeg-master-latest-linux64-gpl.tar.xz",
      "platform": "linux-x64",
-     "sha256": "d88bef364ff976b76ae3dedf66ff5b40cc5e361adeadc7f534b0ec1c397ae09e",
-     "size": 159410216,
+     "sha256": "a2d0cb34b2cf45d738927246d4cf9d8bfddeaac66964960142b5c1fbef6e0f70",
+     "size": 64700792,
      "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz"
     },
     {
      "filename": "ffmpeg-master-latest-linuxarm64-gpl.tar.xz",
      "platform": "linux-arm64",
-     "sha256": "e821e2ce55279ac0d413f5c993f148d8e5799c4dd45b6995260293e48abe2b42",
-     "size": 134701872,
+     "sha256": "e62d82b9dedd58bac8d6fbba40b5468d410c181f4911547d7c38b80642185c87",
+     "size": 54668308,
      "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linuxarm64-gpl.tar.xz"
     },
     {
      "filename": "ffmpeg-master-latest-win64-gpl.zip",
      "platform": "windows-x64",
-     "sha256": "0e838ebab8e42410d2474455b4635a050e505512de68051951cb5c78127b7098",
-     "size": 205522819,
+     "sha256": "95486f5d30bfb219e1a83ee8d5dbb15cfaf3e141c2b096fe3629d92946af4fce",
+     "size": 205537984,
      "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip"
     }
    ],
@@ -104,7 +104,7 @@
    ],
    "tier": "ark",
    "title": "FFmpeg (static builds)",
-   "version": "2026-11-25"
+   "version": "2026-11-28"
   },
   "freecad": {
    "date": "2026-09-28",
@@ -283,36 +283,36 @@
    "version": "3.8.2"
   },
   "llama_cpp": {
-   "date": "2026-11-25",
+   "date": "2026-11-28",
    "dest": "tools",
    "files": [
     {
-     "filename": "llama-b12732-bin-ubuntu-x64.tar.gz",
+     "filename": "llama-b12843-bin-ubuntu-x64.tar.gz",
      "platform": "linux-x64",
-     "sha256": "bf402879b3c22200f758adc64de3a457c2cb57d179ba1bfe2d66143fb23cb897",
-     "size": 23401299,
-     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12732/llama-b12732-bin-ubuntu-x64.tar.gz"
+     "sha256": "742c6c06c363a6f58812d3bef9862a98d3c204ee167cc22edfaa9b1b9e9d386f",
+     "size": 23590717,
+     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12843/llama-b12843-bin-ubuntu-x64.tar.gz"
     },
     {
-     "filename": "llama-b12732-bin-ubuntu-arm64.tar.gz",
+     "filename": "llama-b12843-bin-ubuntu-arm64.tar.gz",
      "platform": "linux-arm64",
-     "sha256": "f65bcfebff4b3157513cac0ff29e0ddc9cafaf467e07336d94f7d7714d1895ba",
-     "size": 18952213,
-     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12732/llama-b12732-bin-ubuntu-arm64.tar.gz"
+     "sha256": "4ace35cde990a8b8543097a7c8264d6cc3af520b6699414d8283738fd9ad1999",
+     "size": 19133081,
+     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12843/llama-b12843-bin-ubuntu-arm64.tar.gz"
     },
     {
-     "filename": "llama-b12732-bin-win-cpu-x64.zip",
+     "filename": "llama-b12843-bin-win-cpu-x64.zip",
      "platform": "windows-x64",
-     "sha256": "59e88429b4de347c8f05b05ca8580354b749053846186d2465c2ae8deada9943",
-     "size": 25235691,
-     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12732/llama-b12732-bin-win-cpu-x64.zip"
+     "sha256": "53cc9a5e7a796398a86b0665ff07a360735ad070ee13e4fdd69f68950ff1b44c",
+     "size": 25413702,
+     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12843/llama-b12843-bin-win-cpu-x64.zip"
     },
     {
-     "filename": "llama-b12732-bin-macos-arm64.tar.gz",
+     "filename": "llama-b12843-bin-macos-arm64.tar.gz",
      "platform": "macos-arm64",
-     "sha256": "cd9a5295884a58dc818f97a4fb91941839b91fafe44a8bc21f02aea2a1a378e1",
-     "size": 16839747,
-     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12732/llama-b12732-bin-macos-arm64.tar.gz"
+     "sha256": "4804463fe30a0800df83cca3d96f0d5227ef1be6319a7544b70220bfc15c48e4",
+     "size": 16960908,
+     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12843/llama-b12843-bin-macos-arm64.tar.gz"
     }
    ],
    "kind": "tool",
@@ -323,7 +323,7 @@
    ],
    "tier": "ark",
    "title": "llama.cpp (run GGUF models directly)",
-   "version": "b12732"
+   "version": "b12843"
   },
   "localsend": {
    "date": "2026-11-24",
@@ -369,43 +369,43 @@
    "version": "1.19.0"
   },
   "ollama_runtime": {
-   "date": "2026-11-24",
+   "date": "2026-11-26",
    "dest": "tools",
    "files": [
     {
      "filename": "ollama-linux-amd64.tar.zst",
      "platform": "linux-x64",
-     "sha256": "b82649006cb5b54ed1237fa2d1a26a7f939a4fd03150033759acbff7ff315adf",
-     "size": 1648243083,
-     "url": "https://github.com/ollama/ollama/releases/download/v0.40.18/ollama-linux-amd64.tar.zst"
+     "sha256": "8eb99f9dd91c82f4c51a2c891415bfbdf07bd43f627d82514c47dfd613d2070f",
+     "size": 1649689331,
+     "url": "https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-linux-amd64.tar.zst"
     },
     {
      "filename": "ollama-linux-arm64.tar.zst",
      "platform": "linux-arm64",
-     "sha256": "63f01dae3b65641866991e75e2aecb7aed8a4041f4c2c3c7d92862c5a47ebed6",
-     "size": 1704011634,
-     "url": "https://github.com/ollama/ollama/releases/download/v0.40.18/ollama-linux-arm64.tar.zst"
+     "sha256": "29e1dd8826628d73c49655b497c70cb3f3c40f7d0d43ca8f8a150a4e6e4dbc72",
+     "size": 1705316386,
+     "url": "https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-linux-arm64.tar.zst"
     },
     {
      "filename": "ollama-windows-amd64.zip",
      "platform": "windows-x64",
-     "sha256": "ca97292ac1e9acc77fcf473bb2741fa6acd12e3798f261b419680068b7cc4c16",
-     "size": 1717307988,
-     "url": "https://github.com/ollama/ollama/releases/download/v0.40.18/ollama-windows-amd64.zip"
+     "sha256": "0114b9f103d783b96f14390cf7f11d0fa360040b3ee9941f370fdee503cca308",
+     "size": 1718318809,
+     "url": "https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-windows-amd64.zip"
     },
     {
      "filename": "ollama-darwin.tgz",
      "platform": "macos-arm64",
-     "sha256": "015261f434d31d7f0781f8ba6b59cc8e1f70ecb562a4e6db44dfdd5e02f7e562",
-     "size": 188838885,
-     "url": "https://github.com/ollama/ollama/releases/download/v0.40.18/ollama-darwin.tgz"
+     "sha256": "c335802128e9ac33fc0599fa9da661c3d44fbe0dc0176bb6a2f4134386205942",
+     "size": 189225505,
+     "url": "https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-darwin.tgz"
     },
     {
      "filename": "ollama-darwin.tgz",
      "platform": "macos-x64",
-     "sha256": "015261f434d31d7f0781f8ba6b59cc8e1f70ecb562a4e6db44dfdd5e02f7e562",
-     "size": 188838885,
-     "url": "https://github.com/ollama/ollama/releases/download/v0.40.18/ollama-darwin.tgz"
+     "sha256": "c335802128e9ac33fc0599fa9da661c3d44fbe0dc0176bb6a2f4134386205942",
+     "size": 189225505,
+     "url": "https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-darwin.tgz"
     }
    ],
    "kind": "tool",
@@ -416,7 +416,7 @@
    ],
    "tier": "ark",
    "title": "Ollama (run models without Docker)",
-   "version": "0.40.18"
+   "version": "0.40.19"
   },
   "openscad": {
    "date": "2021-02-07",
@@ -452,36 +452,36 @@
    "version": "2021.01"
   },
   "orcaslicer": {
-   "date": "2026-11-21",
+   "date": "2026-11-28",
    "dest": "tools",
    "files": [
     {
-     "filename": "OrcaSlicer_Linux_AppImage_Ubuntu2404_V2.5.2.AppImage",
+     "filename": "OrcaSlicer_Linux_AppImage_Ubuntu2404_V2.5.3.AppImage",
      "platform": "linux-x64",
-     "sha256": "22fa88884dec3fdbd29e90cba9912fcff6fb57a60b1bdc1a6c189c61a6b0a870",
-     "size": 201034232,
-     "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/download/v2.5.2/OrcaSlicer_Linux_AppImage_Ubuntu2404_V2.5.2.AppImage"
+     "sha256": "9f267beb0d6264d0326c888616d2a5a81461acb847de1c44a5a3178b3049b89a",
+     "size": 201165304,
+     "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/download/v2.5.3/OrcaSlicer_Linux_AppImage_Ubuntu2404_V2.5.3.AppImage"
     },
     {
-     "filename": "OrcaSlicer_Linux_AppImage_Ubuntu2404_aarch64_V2.5.2.AppImage",
+     "filename": "OrcaSlicer_Linux_AppImage_Ubuntu2404_aarch64_V2.5.3.AppImage",
      "platform": "linux-arm64",
-     "sha256": "297aa2d8a83e8ea0a26b39e383a00f992bc0e3c1076368cad79b35704502a254",
-     "size": 196807176,
-     "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/download/v2.5.2/OrcaSlicer_Linux_AppImage_Ubuntu2404_aarch64_V2.5.2.AppImage"
+     "sha256": "c81ccb6553e92d138d3a67e887029cf82f7f68c44df7a6c9fea9eb0675f53810",
+     "size": 196774408,
+     "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/download/v2.5.3/OrcaSlicer_Linux_AppImage_Ubuntu2404_aarch64_V2.5.3.AppImage"
     },
     {
-     "filename": "OrcaSlicer_Windows_V2.5.2_x64_portable.zip",
+     "filename": "OrcaSlicer_Windows_V2.5.3_x64_portable.zip",
      "platform": "windows-x64",
-     "sha256": "730892ef174b0197e896234b8ade9df184966d2bec80cc83c8522715a25df54f",
-     "size": 201919243,
-     "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/download/v2.5.2/OrcaSlicer_Windows_V2.5.2_x64_portable.zip"
+     "sha256": "b584b648c650e317fa506490317a57f38d1cf9b71d94656c717ce8ed395ea5e2",
+     "size": 202093883,
+     "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/download/v2.5.3/OrcaSlicer_Windows_V2.5.3_x64_portable.zip"
     },
     {
-     "filename": "OrcaSlicer_Mac_universal_V2.5.2.dmg",
+     "filename": "OrcaSlicer_Mac_universal_V2.5.3.dmg",
      "platform": "macos-arm64",
-     "sha256": "6ea1afcdffb7e9ab011e2d6f6db665cb18463d1c4774591cd5db7ee0225479d9",
-     "size": 359667480,
-     "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/download/v2.5.2/OrcaSlicer_Mac_universal_V2.5.2.dmg"
+     "sha256": "7bc16298bf452f6c497e639c7e87d7f91725c0758ba97828fb48282a129af7bc",
+     "size": 364915932,
+     "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/download/v2.5.3/OrcaSlicer_Mac_universal_V2.5.3.dmg"
     }
    ],
    "kind": "tool",
@@ -493,7 +493,7 @@
    ],
    "tier": "ark",
    "title": "OrcaSlicer (prepare 3D prints for almost any printer)",
-   "version": "2.5.2"
+   "version": "2.5.3"
   },
   "pmtiles": {
    "date": "2026-07-22",

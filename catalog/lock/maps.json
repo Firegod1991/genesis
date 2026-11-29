@@ -32,14 +32,14 @@
    "version": "current"
   },
   "planet_basemap": {
-   "date": "2026-11-25",
+   "date": "2026-11-28",
    "dest": "maps",
    "files": [
     {
      "filename": "planet.pmtiles",
-     "md5": "dbc6debdd7acb6e6faaf9655f8d17858",
-     "size": 139775799873,
-     "url": "https://build.protomaps.com/20261125.pmtiles"
+     "md5": "a52ab90b0bb640d102c14dab317fd234",
+     "size": 139880671471,
+     "url": "https://build.protomaps.com/20261128.pmtiles"
     }
    ],
    "kind": "map",
@@ -50,16 +50,16 @@
    "note": "Every street on Earth in one file. You do not need it to map your own region: `genesis maps region` cuts any area straight from this build.",
    "tier": "eden",
    "title": "Planet basemap, full detail (Protomaps daily build)",
-   "version": "20261125"
+   "version": "20261128"
   },
   "planet_osm": {
-   "date": "2026-11-19",
+   "date": "2026-11-26",
    "dest": "osm",
    "files": [
     {
      "filename": "planet-latest.osm.pbf",
      "md5_url": "https://planet.openstreetmap.org/pbf/planet-latest.osm.pbf.md5",
-     "size": 95941737359,
+     "size": 96072105092,
      "url": "https://planet.openstreetmap.org/pbf/planet-latest.osm.pbf"
     }
    ],
@@ -68,7 +68,7 @@
    "note": "Input for building survival layers and routing for the entire world yourself.",
    "tier": "eden",
    "title": "OpenStreetMap planet (raw data)",
-   "version": "2026-11-19"
+   "version": "2026-11-26"
   },
   "survival_layers_world": {
    "date": "2026-11-15",
@@ -76,8 +76,8 @@
    "files": [
     {
      "filename": "survival.sqlite.gz",
-     "sha256": "ada4572abe471ed657f4de725d966358ad4c262b0b8aec597413f07138d7e006",
-     "size": 757058235,
+     "sha256": "9d40d5f00a6b05d7cd1f927f365568369de080acbbcb8cf00caae67e6760c611",
+     "size": 758685024,
      "url": "https://github.com/Firegod1991/genesis-vault/releases/download/2026.11/survival.sqlite.gz"
     }
    ],
@@ -95,8 +95,8 @@
    "files": [
     {
      "filename": "world_overview.pmtiles",
-     "sha256": "660e60cb3d555d19b224a5e54dd4d17bb5de3f61ddfff4daa6fa6797b8743fdb",
-     "size": 45126822,
+     "sha256": "911188cf5d72f13f3b6199cc9ba035c423904c4412216d98beadbe94736302e2",
+     "size": 45140271,
      "url": "https://github.com/Firegod1991/genesis-vault/releases/download/2026.11/world_overview.pmtiles"
     }
    ],

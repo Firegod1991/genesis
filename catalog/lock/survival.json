@@ -1017,12 +1017,12 @@
    "version": "2026-09"
   },
   "planisphere_20n": {
-   "date": "2026-06-02",
+   "date": "2026-11-26",
    "dest": "documents/sky",
    "files": [
     {
      "filename": "star_wheel_20_north.pdf",
-     "size": 250085,
+     "size": 250146,
      "url": "https://in-the-sky.org/planisphere/pdfs/planisphere_20N.pdf"
     }
    ],
@@ -1035,15 +1035,15 @@
    ],
    "tier": "seed",
    "title": "Star wheel for latitude 20 north (planisphere kit, Dominic Ford)",
-   "version": "2026-06-02"
+   "version": "2026-11-26"
   },
   "planisphere_20s": {
-   "date": "2026-06-02",
+   "date": "2026-11-26",
    "dest": "documents/sky",
    "files": [
     {
      "filename": "star_wheel_20_south.pdf",
-     "size": 249764,
+     "size": 249759,
      "url": "https://in-the-sky.org/planisphere/pdfs/planisphere_20S.pdf"
     }
    ],
@@ -1056,15 +1056,15 @@
    ],
    "tier": "seed",
    "title": "Star wheel for latitude 20 south (planisphere kit, Dominic Ford)",
-   "version": "2026-06-02"
+   "version": "2026-11-26"
   },
   "planisphere_30n": {
-   "date": "2026-06-02",
+   "date": "2026-11-26",
    "dest": "documents/sky",
    "files": [
     {
      "filename": "star_wheel_30_north.pdf",
-     "size": 250424,
+     "size": 250480,
      "url": "https://in-the-sky.org/planisphere/pdfs/planisphere_30N.pdf"
     }
    ],
@@ -1077,15 +1077,15 @@
    ],
    "tier": "seed",
    "title": "Star wheel for latitude 30 north (planisphere kit, Dominic Ford)",
-   "version": "2026-06-02"
+   "version": "2026-11-26"
   },
   "planisphere_35s": {
-   "date": "2026-06-02",
+   "date": "2026-11-26",
    "dest": "documents/sky",
    "files": [
     {
      "filename": "star_wheel_35_south.pdf",
-     "size": 250145,
+     "size": 250155,
      "url": "https://in-the-sky.org/planisphere/pdfs/planisphere_35S.pdf"
     }
    ],
@@ -1098,15 +1098,15 @@
    ],
    "tier": "seed",
    "title": "Star wheel for latitude 35 south (planisphere kit, Dominic Ford)",
-   "version": "2026-06-02"
+   "version": "2026-11-26"
   },
   "planisphere_40n": {
-   "date": "2026-06-02",
+   "date": "2026-11-26",
    "dest": "documents/sky",
    "files": [
     {
      "filename": "star_wheel_40_north.pdf",
-     "size": 248531,
+     "size": 248539,
      "url": "https://in-the-sky.org/planisphere/pdfs/planisphere_40N.pdf"
     }
    ],
@@ -1120,15 +1120,15 @@
    ],
    "tier": "seed",
    "title": "Star wheel for latitude 40 north (planisphere kit, Dominic Ford)",
-   "version": "2026-06-02"
+   "version": "2026-11-26"
   },
   "planisphere_50n": {
-   "date": "2026-06-02",
+   "date": "2026-11-26",
    "dest": "documents/sky",
    "files": [
     {
      "filename": "star_wheel_50_north.pdf",
-     "size": 245916,
+     "size": 245985,
      "url": "https://in-the-sky.org/planisphere/pdfs/planisphere_50N.pdf"
     }
    ],
@@ -1141,15 +1141,15 @@
    ],
    "tier": "seed",
    "title": "Star wheel for latitude 50 north (planisphere kit, Dominic Ford)",
-   "version": "2026-06-02"
+   "version": "2026-11-26"
   },
   "planisphere_60n": {
-   "date": "2026-06-02",
+   "date": "2026-11-26",
    "dest": "documents/sky",
    "files": [
     {
      "filename": "star_wheel_60_north.pdf",
-     "size": 241842,
+     "size": 241802,
      "url": "https://in-the-sky.org/planisphere/pdfs/planisphere_60N.pdf"
     }
    ],
@@ -1162,7 +1162,7 @@
    ],
    "tier": "seed",
    "title": "Star wheel for latitude 60 north (planisphere kit, Dominic Ford)",
-   "version": "2026-06-02"
+   "version": "2026-11-26"
   },
   "plants_missouri_river_region": {
    "date": "2023-12-23",
@@ -1419,14 +1419,14 @@
    "version": "2026-05"
   },
   "urban-prepper_en_all": {
-   "date": "2026-08-27",
+   "date": "2026-11-27",
    "dest": "zim",
    "files": [
     {
-     "filename": "urban-prepper_en_all_2026-08.zim",
-     "sha256_url": "https://download.kiwix.org/zim/videos/urban-prepper_en_all_2026-08.zim.sha256",
-     "size": 2245235712,
-     "url": "https://download.kiwix.org/zim/videos/urban-prepper_en_all_2026-08.zim"
+     "filename": "urban-prepper_en_all_2026-11a.zim",
+     "sha256_url": "https://download.kiwix.org/zim/videos/urban-prepper_en_all_2026-11a.zim.sha256",
+     "size": 2183638016,
+     "url": "https://download.kiwix.org/zim/videos/urban-prepper_en_all_2026-11a.zim"
     }
    ],
    "kind": "zim",
@@ -1437,7 +1437,7 @@
    ],
    "tier": "eden",
    "title": "Urban Prepper",
-   "version": "2026-08"
+   "version": "2026-11-27"
   },
   "usda-2015_en": {
    "date": "2025-04-11",

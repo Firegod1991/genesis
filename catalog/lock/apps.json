@@ -145,10 +145,10 @@
    "dest": "apps",
    "files": [
     {
-     "filename": "com.kunzisoft.keepass.libre_45800.apk",
+     "filename": "com.kunzisoft.keepass.libre_45900.apk",
      "platform": "android",
-     "size": 16778665,
-     "url": "https://f-droid.org/repo/com.kunzisoft.keepass.libre_45800.apk"
+     "size": 16823721,
+     "url": "https://f-droid.org/repo/com.kunzisoft.keepass.libre_45900.apk"
     }
    ],
    "kind": "app",
@@ -158,7 +158,7 @@
    ],
    "tier": "seed",
    "title": "KeePassDX (password vault)",
-   "version": "4.5.8"
+   "version": "4.5.9"
   },
   "kiwix_android": {
    "date": "2026-11-18",
@@ -205,10 +205,10 @@
    "dest": "apps",
    "files": [
     {
-     "filename": "org.localsend.localsend_app_643.apk",
+     "filename": "org.localsend.localsend_app_651.apk",
      "platform": "android",
-     "size": 46558706,
-     "url": "https://f-droid.org/repo/org.localsend.localsend_app_643.apk"
+     "size": 49115738,
+     "url": "https://f-droid.org/repo/org.localsend.localsend_app_651.apk"
     }
    ],
    "kind": "app",
@@ -218,7 +218,7 @@
    ],
    "tier": "seed",
    "title": "LocalSend (send files between nearby devices)",
-   "version": "1.18.2"
+   "version": "1.19.0"
   },
   "meshenger": {
    "dest": "apps",
@@ -400,10 +400,10 @@
    "dest": "apps",
    "files": [
     {
-     "filename": "com.kylecorry.trail_sense_148.apk",
+     "filename": "com.kylecorry.trail_sense_149.apk",
      "platform": "android",
-     "size": 13271554,
-     "url": "https://f-droid.org/repo/com.kylecorry.trail_sense_148.apk"
+     "size": 13592744,
+     "url": "https://f-droid.org/repo/com.kylecorry.trail_sense_149.apk"
     }
    ],
    "kind": "app",
@@ -413,7 +413,7 @@
    ],
    "tier": "seed",
    "title": "Trail Sense (offline navigation and survival tools)",
-   "version": "8.2.0"
+   "version": "8.3.0"
   },
   "vlc_android": {
    "dest": "apps",

@@ -802,14 +802,14 @@
    "version": "2026-10"
   },
   "crashcourse_en_all": {
-   "date": "2026-05-28",
+   "date": "2026-11-24",
    "dest": "zim",
    "files": [
     {
-     "filename": "crashcourse_en_all_2026-05.zim",
-     "sha256_url": "https://download.kiwix.org/zim/other/crashcourse_en_all_2026-05.zim.sha256",
-     "size": 23035095040,
-     "url": "https://download.kiwix.org/zim/other/crashcourse_en_all_2026-05.zim"
+     "filename": "crashcourse_en_all_2026-11.zim",
+     "sha256_url": "https://download.kiwix.org/zim/other/crashcourse_en_all_2026-11.zim.sha256",
+     "size": 24749870080,
+     "url": "https://download.kiwix.org/zim/other/crashcourse_en_all_2026-11.zim"
     }
    ],
    "kind": "zim",
@@ -820,7 +820,7 @@
    ],
    "tier": "eden",
    "title": "CrashCourse",
-   "version": "2026-05"
+   "version": "2026-11"
   },
   "crypto.stackexchange.com_en_all": {
    "date": "2026-10-20",
@@ -9780,14 +9780,14 @@
    "version": "2026-10"
   },
   "wikipedia_sk_all.maxi": {
-   "date": "2026-08-28",
+   "date": "2026-11-26",
    "dest": "zim",
    "files": [
     {
-     "filename": "wikipedia_sk_all_maxi_2026-08.zim",
-     "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_sk_all_maxi_2026-08.zim.sha256",
-     "size": 3605304320,
-     "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_sk_all_maxi_2026-08.zim"
+     "filename": "wikipedia_sk_all_maxi_2026-11.zim",
+     "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_sk_all_maxi_2026-11.zim.sha256",
+     "size": 3652448256,
+     "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_sk_all_maxi_2026-11.zim"
     }
    ],
    "kind": "zim",
@@ -9799,7 +9799,7 @@
    ],
    "tier": "ark",
    "title": "Wikipédia",
-   "version": "2026-08"
+   "version": "2026-11"
   },
   "wikipedia_skr_all.maxi": {
    "date": "2026-10-13",
