@@ -103,6 +103,30 @@ class PackTests(unittest.TestCase):
         self.assertEqual(result["warnings"], [("tool", "the server does not have https://a/arm.tgz")])
 
 
+class SameDayTests(unittest.TestCase):
+    """An image uploaded twice in a day under a rolling tag keeps the date for a version both times."""
+
+    @staticmethod
+    def entry(version, sha):
+        return {"version": version, "files": [{"filename": "firstlight-amd64.iso", "sha256": sha * 64}]}
+
+    def told(self, version, sha, before):
+        new = {"firstlight": self.entry(version, sha)}
+        refresh._tell_apart(new, {"firstlight": before} if before else {})
+        return new["firstlight"]["version"]
+
+    def test_a_file_replaced_under_the_same_version_gets_a_version_of_its_own(self):
+        self.assertEqual(self.told("2026-11-29", "b", self.entry("2026-11-29", "a")), "2026-11-29 (2)")
+        self.assertEqual(self.told("2026-11-29", "b", self.entry("2026-11-29 (2)", "b")), "2026-11-29 (2)",
+                         "the same file again keeps the version the drives know")
+        self.assertEqual(self.told("2026-11-29", "c", self.entry("2026-11-29 (2)", "b")), "2026-11-29 (3)")
+        self.assertEqual(self.told("2026-11-30", "d", self.entry("2026-11-29 (3)", "c")), "2026-11-30", "a new day")
+        self.assertEqual(self.told("2026-11-29", "a", self.entry("2026-11-29", "a")), "2026-11-29")
+        self.assertEqual(self.told("2026-11-29", "a", None), "2026-11-29", "new to the catalog")
+        self.assertEqual(self.told("1.31.2", "b", {"version": "1.31.2", "files": [{"filename": "x"}]}), "1.31.2",
+                         "with no checksum before, nothing to tell apart")
+
+
 class CatalogTests(unittest.TestCase):
     def test_every_system_in_the_catalog_can_be_had_by_a_plain_download(self):
         """Kali hands out its live image by torrent only. The line for it failed on every drive."""

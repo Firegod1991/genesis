@@ -2,6 +2,7 @@
 
 import datetime
 import os
+import re
 from concurrent.futures import ThreadPoolExecutor
 
 from . import catalog
@@ -124,6 +125,29 @@ def _fold(new, old):
             new.pop(p, None)
 
 
+def _count(version):
+    """A version and how many files have come under it: "2026-11-29 (2)" is the second of that day."""
+    m = re.fullmatch(r"(.*) \((\d+)\)", version or "")
+    return (m.group(1), int(m.group(2))) if m else (version, 1)
+
+
+def _sums(e):
+    return {f.get("filename"): f["sha256"] for f in e.get("files", []) if f.get("sha256")}
+
+
+def _tell_apart(new, old):
+    """A file replaced under a version that did not change, as an image uploaded twice in one day under a rolling
+    tag is, gets a version of its own. A drive holding the earlier file then brings the new one, where it would
+    otherwise take its own copy for the newest and, checked, for damaged."""
+    for iid, e in new.items():
+        before = old.get(iid) or {}
+        base, n = _count(before.get("version"))
+        now, then = _sums(e), _sums(before)
+        if e.get("stale") or not e.get("version") or e["version"] != base or not now or not then:
+            continue
+        e["version"] = before["version"] if now == then else "%s (%d)" % (base, n + 1)
+
+
 def refresh_pack(name, net, jobs=8):
     pack = catalog.load_pack(name)
     old = catalog.load_lock(name)
@@ -155,6 +179,7 @@ def refresh_pack(name, net, jobs=8):
         asked = list(pool.map(lambda e: _fill_sizes(e, net), list(new.values())))
     _drop_gone(new, {iid: urls for iid, urls in zip(list(new), asked) if urls}, failures, warnings)
     _fold(new, old)
+    _tell_apart(new, old)
 
     def ver(e):
         return (e.get("version"), e.get("status"))
