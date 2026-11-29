@@ -64,6 +64,11 @@ ASSISTANT = ("You are the Genesis assistant. You run on this box with no interne
              "from memory. Never guess about doses, wild plants or mushrooms: point to the manual instead. "
              "Give every amount with its unit exactly as the excerpt gives it, and never move a number from one row "
              "of a table to another: 2 drops a quart is not 2 drops a gallon.")
+# How long an answer may run. A small model can fall into saying one line over and over and would never stop by
+# itself; the model kept for hard problems reasons before it answers, and gets room for that.
+ANSWER_TOKENS, REASONING_TOKENS = 2048, 8192
+REPEATING = "\n\n(Stopped here: the assistant kept saying the same thing. Ask again, or pick another model.)"
+CUT_SHORT = "\n\n(Cut short: the answer reached the longest an answer may be.)"
 # Which Genesis this server is, as it started: once the program on the drive is newer, it starts again with it.
 RUNNING = selfupdate.running(ROOT)
 RESTART = threading.Event()
@@ -293,6 +298,14 @@ def software():
             out[kind].append({"file": name, "href": "/%s/%s" % (kind, quote(name)), "title": entry.get("title") or name,
                               "note": notes.get(iid, ""), "platform": f.get("platform"), "bytes": os.path.getsize(path)})
     return out
+
+
+def repeating(text, times=6):
+    """True when an answer has fallen into saying the same thing over and over, as a small model can: the same line
+    or sentence six times running. A list whose lines differ only in a number (Day 1, Day 2) is not that."""
+    pieces = [re.sub(r"^(?:[-*•>#]+|\d+[.)])\s*", "", p.strip()) for p in re.split(r"\n+|(?<=[.!?])\s+", text[-1500:])]
+    pieces = [p for p in pieces[:-1] if re.search(r"[^\W\d_]{2}", p)]  # the last may still be arriving
+    return len(pieces) >= times and len(set(pieces[-times:])) == 1
 
 
 def _score(words, *texts):
@@ -740,9 +753,11 @@ class Handler(BaseHTTPRequestHandler):
                 "[%s] %s" % (str(e.get("book") or e.get("title"))[:120], str(e.get("text"))[:600]) for e in ask["excerpts"][:6])
         model = str(ask.get("model") or "")
         body = {"model": model, "stream": True, "messages": [{"role": "system", "content": system}] + messages}
+        thinks = any(word in model for word, use in MODELS if use and use.startswith("hard"))
         # Reasoning out loud before answering costs minutes on a small computer: only the model kept for hard problems does it.
-        if not any(word in model for word, use in MODELS if use and use.startswith("hard")):
+        if not thinks:
             body["think"] = False
+        body["options"] = {"num_predict": REASONING_TOKENS if thinks else ANSWER_TOKENS}
         payload = json.dumps(body).encode("utf-8")
         conn = http.client.HTTPConnection(where[0], where[1], timeout=600)
         try:
@@ -755,15 +770,34 @@ class Handler(BaseHTTPRequestHandler):
             self.send_header("Cache-Control", "no-store")
             self.send_header("Transfer-Encoding", "chunked")
             self.end_headers()
+            said = ""
             for line in r:
+                try:
+                    part = json.loads(line)
+                except ValueError:
+                    part = None
+                part = part if isinstance(part, dict) else {}
+                if part.get("done") and part.get("done_reason") == "length":
+                    self._part({"message": {"role": "assistant", "content": CUT_SHORT}})
                 self.wfile.write(b"%x\r\n%s\r\n" % (len(line), line))
                 self.wfile.flush()
+                said += (part.get("message") or {}).get("content") or ""
+                if repeating(said):
+                    # Hanging up stops the model. The page and the console say why the answer ends there.
+                    self._part({"message": {"role": "assistant", "content": REPEATING}, "done": True, "done_reason": "repeating"})
+                    break
             self.wfile.write(b"0\r\n\r\n")
         except (BrokenPipeError, ConnectionResetError):
             pass  # the person closed the page or pressed stop
         finally:
             conn.close()
         return None
+
+    def _part(self, part):
+        """One more line of a streamed answer, written the way the model server writes its own."""
+        line = json.dumps(part).encode("utf-8") + b"\n"
+        self.wfile.write(b"%x\r\n%s\r\n" % (len(line), line))
+        self.wfile.flush()
 
     def do_POST(self):
         path = unquote(urlsplit(self.path).path)
