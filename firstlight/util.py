@@ -69,7 +69,7 @@ def run(cmd, timeout=60, env=None, data=None):
     exit code too, never an exception: nothing at boot may stop on one stuck disk."""
     try:
         done = subprocess.run(cmd, input=data, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
-                              timeout=timeout, env=env)
+                              encoding="utf-8", errors="replace", timeout=timeout, env=env)
     except subprocess.TimeoutExpired:
         return 124, "%s did not finish in %d s" % (os.path.basename(cmd[0]), timeout)
     except OSError as e:

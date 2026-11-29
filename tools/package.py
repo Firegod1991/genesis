@@ -29,7 +29,8 @@ PYTHON = "3.14.10"
 PYTHON_URL = "https://www.python.org/ftp/python/%s/python-%s-embed-amd64.zip" % (PYTHON, PYTHON)
 PYTHON_SHA256 = "90905e64a840557d8c1bc4f5b74db3d7ee85e3ffb217611cac1c7813acea4159"
 LEFT_OUT = (".github/", "reports/", "tests/", ".gitattributes", ".gitignore")
-EXECUTABLE = ("bin/genesis", "bin/genesis-desktop", "install.sh", "dashboard/server.py",
+EXECUTABLE = ("bin/genesis", "bin/genesis-desktop", "bin/firstlight", "boot/install.sh", "boot/pc.sh",
+              "tools/firstlight_check.py", "install.sh", "dashboard/server.py",
               "Start Genesis.command", "Stop Genesis.command", "Start Genesis.desktop", "Stop Genesis.desktop")
 ONLY = {  # files that belong to one system's download
     "windows": (".cmd",),
