@@ -1,5 +1,7 @@
 """The downloads: one folder each, the right launchers for each system, Python inside the one for Windows."""
 
+import hashlib
+import json
 import os
 import shutil
 import sys
@@ -69,6 +71,20 @@ class PackageTests(unittest.TestCase):
         self.assertEqual(mode(self.mac.getinfo("Genesis/README.md")), 0o644)
         self.assertEqual(self.linux.getmember("Genesis/Start Genesis.desktop").mode, 0o755)
         self.assertEqual(self.linux.getmember("Genesis/bin/genesis-desktop").mode, 0o755)
+
+    def test_every_download_carries_the_list_an_update_reads(self):
+        listed = json.loads(self.win.read("Genesis/genesis-files.json"))
+        box = listed["files"]["genesis/box.py"]
+        self.assertEqual(box["sha256"], hashlib.sha256(self.win.read("Genesis/genesis/box.py")).hexdigest())
+        cmd = listed["files"]["Start Genesis.cmd"]
+        self.assertEqual((cmd["only"], cmd["sha256"]), ("windows", hashlib.sha256(self.win.read("Genesis/Start Genesis.cmd")).hexdigest()),
+                         "the checksum of the file as Windows gets it, with its own line endings")
+        self.assertTrue(listed["files"]["bin/genesis"]["exec"])
+        self.assertFalse([p for p in listed["files"] if p.startswith(("tests/", ".github/"))])
+        self.assertTrue(listed["commit"] and listed["time"])
+        with open(os.path.join(self.out, "genesis-files.json"), "rb") as f:
+            self.assertEqual(f.read(), self.win.read("Genesis/genesis-files.json"), "the same list goes on the releases page")
+        self.assertEqual(self.linux.extractfile("Genesis/genesis-files.json").read(), self.mac.read("Genesis/genesis-files.json"))
 
     def test_the_sums_name_each_download(self):
         with open(os.path.join(self.out, "SHA256SUMS")) as f:
