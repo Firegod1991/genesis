@@ -155,9 +155,11 @@ def main():
             answer = m.text()[at:end]
             print("asked: %s\n%s" % (args.question, "\n".join("    " + line for line in answer.strip().splitlines())),
                   flush=True)
-            if "From the library" not in answer:
+            # The list of sources under the answer, not the answer's own words, which may name the library too.
+            head = re.search(r"From the library\s+\(/read", answer)
+            if not head:
                 raise SystemExit("FAIL: the answer named no source from the library")
-            words = re.sub(r"(?s)From the library.*", "", answer.split(args.question, 1)[-1])
+            words = answer[:head.start()].split(args.question, 1)[-1]
             if len(re.findall(r"[A-Za-z]{3,}", words)) < 5:
                 raise SystemExit("FAIL: the answer was empty")
         if end != at:
