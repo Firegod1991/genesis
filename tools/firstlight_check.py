@@ -9,6 +9,7 @@ The image goes in as a USB stick and the Genesis drive as a second USB disk, wit
 picks the serial line entry from the boot menu, waits for the console, asks a question, opens /drive and powers
 off from the console. It fails when the drive is not found, Genesis does not come up, the answer is empty or
 names no source, or the machine does not power off cleanly. Everything the screen showed is kept in a transcript.
+A virtual PC whose firmware never shows the boot menu is switched off and started again, three starts in all.
 With no --drive the stick's own Genesis has to start instead. The drive image is never changed: what Genesis
 writes while the check runs goes to a scratch copy.
 
@@ -27,6 +28,9 @@ import time
 ANSI = re.compile(r"\x1b\][^\x07\x1b]*(?:\x07|\x1b\\)|\x1b\[[0-9;?]*[ -/]*[@-~]|\x1b[@-Z\\-_]")
 OVMF = ("/usr/share/OVMF/OVMF_CODE_4M.fd", "/usr/share/OVMF/OVMF_VARS_4M.fd")
 OVMF_SB = ("/usr/share/OVMF/OVMF_CODE_4M.secboot.fd", "/usr/share/OVMF/OVMF_VARS_4M.ms.fd")
+# A virtual PC's firmware now and then never gets as far as the stick: nothing on the screen at all, or the stick's
+# boot program read wrong. A person switches it off and on again, and so does the check, this many times in all.
+STARTS = 3
 
 
 def make_drive(folder, image, label="My Passport"):
@@ -45,7 +49,8 @@ class Machine:
         self.proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
         self.raw, self.lock = b"", threading.Lock()
         self.transcript = open(transcript, "wb")
-        threading.Thread(target=self._pump, daemon=True).start()
+        self.pump = threading.Thread(target=self._pump, daemon=True)
+        self.pump.start()
 
     def _pump(self):
         while True:
@@ -77,6 +82,23 @@ class Machine:
             time.sleep(0.5)
         raise SystemExit("FAIL: waited %d s for %r. The screen ended with:\n%s" % (timeout, pattern, self.text()[-3000:]))
 
+    def shows(self, pattern, timeout):
+        """True once the screen shows the pattern; False when the time runs out or the machine stops first."""
+        until, rx = time.monotonic() + timeout, re.compile(pattern)
+        while time.monotonic() < until and self.proc.poll() is None:
+            if rx.search(self.text()):
+                return True
+            time.sleep(0.5)
+        return bool(rx.search(self.text()))
+
+    def off(self):
+        """Switched off at the wall."""
+        if self.proc.poll() is None:
+            self.proc.kill()
+        self.proc.wait()
+        self.pump.join(5)
+        self.transcript.close()
+
     def type(self, text, slow=0.05):
         for ch in text:
             self.proc.stdin.write(ch.encode("utf-8"))
@@ -95,6 +117,8 @@ def main():
     ap.add_argument("--question", default="How do I make water safe to drink?", help="empty: ask nothing")
     ap.add_argument("--find", help="words for /find, which needs no assistant")
     ap.add_argument("--timeout", type=int, default=1800, help="seconds for the slowest step, for a machine with no KVM")
+    ap.add_argument("--menu-wait", type=int, help="seconds to wait for the boot menu before starting again "
+                                                   "(default 120 with KVM, 600 without)")
     ap.add_argument("--transcript", default="firstlight-screen.txt")
     args = ap.parse_args()
     if args.make_drive:
@@ -113,6 +137,7 @@ def main():
     if args.drive:
         cmd += ["-drive", "if=none,id=passport,format=raw,snapshot=on,file=" + args.drive,
                 "-device", "usb-storage,drive=passport"]
+    varsfile = own = None
     if args.uefi or args.secure_boot:
         code, varsfile = OVMF_SB if args.secure_boot else OVMF
         own = os.path.abspath(args.transcript) + ".vars.fd"
@@ -126,7 +151,18 @@ def main():
     began = time.monotonic()
     m = Machine(cmd, args.transcript)
     try:
-        m.wait_for(r"start Genesis", 300)
+        for start in range(1, STARTS + 1):
+            if m.shows(r"start Genesis", args.menu_wait or (120 if kvm else 600)):
+                break
+            screen = m.text()[-3000:]
+            if start == STARTS:
+                raise SystemExit("FAIL: no boot menu in %d starts. The screen ended with:\n%s" % (STARTS, screen))
+            print("no boot menu after %.0f s, the screen ended with %r: switched off and started again (%d of %d)"
+                  % (time.monotonic() - began, screen[-200:], start + 1, STARTS), flush=True)
+            m.off()
+            if varsfile:  # the firmware's settings as they came, too
+                shutil.copy(varsfile, own)
+            m = Machine(cmd, args.transcript)
         m.type("s")
         print("boot menu: picked the serial line entry after %.0f s" % (time.monotonic() - began), flush=True)
         at = m.wait_for(r"Let there be light", args.timeout)
