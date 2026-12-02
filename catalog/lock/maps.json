@@ -32,14 +32,14 @@
    "version": "current"
   },
   "planet_basemap": {
-   "date": "2026-11-28",
+   "date": "2026-12-01",
    "dest": "maps",
    "files": [
     {
      "filename": "planet.pmtiles",
-     "md5": "a52ab90b0bb640d102c14dab317fd234",
-     "size": 139880671471,
-     "url": "https://build.protomaps.com/20261128.pmtiles"
+     "md5": "f7dd483bce5302a7a1663dd0cba18f9a",
+     "size": 139983903117,
+     "url": "https://build.protomaps.com/20261201.pmtiles"
     }
    ],
    "kind": "map",
@@ -50,7 +50,7 @@
    "note": "Every street on Earth in one file. You do not need it to map your own region: `genesis maps region` cuts any area straight from this build.",
    "tier": "eden",
    "title": "Planet basemap, full detail (Protomaps daily build)",
-   "version": "20261128"
+   "version": "20261201"
   },
   "planet_osm": {
    "date": "2026-11-26",

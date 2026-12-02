@@ -14,20 +14,20 @@
   "survival": 77,
   "tools": 30
  },
- "refreshed": "2026-11-29",
+ "refreshed": "2026-12-02",
  "tiers": {
   "ark": {
-   "bytes": 492835098487,
+   "bytes": 492643468999,
    "items": 661,
    "unsized": 88
   },
   "eden": {
-   "bytes": 1774174731848,
+   "bytes": 1774070650538,
    "items": 853,
    "unsized": 107
   },
   "seed": {
-   "bytes": 24119924748,
+   "bytes": 24107236029,
    "items": 402,
    "unsized": 44
   }

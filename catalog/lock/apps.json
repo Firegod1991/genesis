@@ -205,10 +205,10 @@
    "dest": "apps",
    "files": [
     {
-     "filename": "org.localsend.localsend_app_651.apk",
+     "filename": "org.localsend.localsend_app_652.apk",
      "platform": "android",
-     "size": 49115738,
-     "url": "https://f-droid.org/repo/org.localsend.localsend_app_651.apk"
+     "size": 39516499,
+     "url": "https://f-droid.org/repo/org.localsend.localsend_app_652.apk"
     }
    ],
    "kind": "app",

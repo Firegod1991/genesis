@@ -2,12 +2,12 @@
  "items": {
   "img_adsb": {
    "dest": "images",
-   "digest": "sha256:6d77e136db65a7b0e9dc4d1ae80ffe5afdc5dee66ef54966af98224e3dc8257d",
+   "digest": "sha256:180a86e59300dc69071cb19a9ab3a07a9979966e68121021a3fe50310a755cee",
    "image": "ghcr.io/sdr-enthusiasts/docker-adsb-ultrafeeder:latest",
    "kind": "image",
    "tier": "ark",
    "title": "ADS-B aircraft tracker (readsb and tar1090)",
-   "version": "6d77e136db65"
+   "version": "180a86e59300"
   },
   "img_ais": {
    "dest": "images",
@@ -20,12 +20,12 @@
   },
   "img_calibre": {
    "dest": "images",
-   "digest": "sha256:18b65a754ec18f119af36ad672b5f1e64543c89648febd6df6edf64f5ec4c5b8",
+   "digest": "sha256:4045c08f77e78e6c7f65ce5326186818af39ee54c9f339f71882920f20a92387",
    "image": "linuxserver/calibre-web:latest",
    "kind": "image",
    "tier": "ark",
    "title": "Calibre Web (ebook library)",
-   "version": "18b65a754ec1"
+   "version": "4045c08f77e7"
   },
   "img_chat": {
    "dest": "images",
@@ -65,12 +65,12 @@
   },
   "img_devdocs": {
    "dest": "images",
-   "digest": "sha256:8623d9b9c6c3ac12bafbd3e378711c6f2d61a0baf23350c9da6e9261b3d66a60",
+   "digest": "sha256:8860e42cf11671185d868be790f8a1a02894489398a6af73023f53d8dcb0b3b0",
    "image": "ghcr.io/freecodecamp/devdocs:latest",
    "kind": "image",
    "tier": "ark",
    "title": "DevDocs (developer documentation)",
-   "version": "8623d9b9c6c3"
+   "version": "8860e42cf116"
   },
   "img_files": {
    "dest": "images",
@@ -146,12 +146,12 @@
   },
   "img_meshtastic": {
    "dest": "images",
-   "digest": "sha256:369cf3556168e4e0b307e0b901877f7276e0ed99e23a2bcea8cd3d9cff366183",
+   "digest": "sha256:303abdfa417526fd50e95726828716a21b488ba4bb1484e64b4373463dcd6cb4",
    "image": "ghcr.io/meshtastic/web:latest",
    "kind": "image",
    "tier": "seed",
    "title": "Meshtastic web client",
-   "version": "369cf3556168"
+   "version": "303abdfa4175"
   },
   "img_notes": {
    "dest": "images",
@@ -173,12 +173,12 @@
   },
   "img_openwebrx": {
    "dest": "images",
-   "digest": "sha256:5968bf3a4154f86b1dbf2b2148a53ee035fdee99d393fe9b7252e0d4d90e57a5",
+   "digest": "sha256:a0b0c6b916930ad5a3c3d7ba3676059668f55f7082470b556f656c269abe534c",
    "image": "slechev/openwebrxplus:latest",
    "kind": "image",
    "tier": "seed",
    "title": "OpenWebRX+ (web SDR receiver)",
-   "version": "5968bf3a4154"
+   "version": "a0b0c6b91693"
   },
   "img_openwebui": {
    "dest": "images",
@@ -200,21 +200,21 @@
   },
   "img_routing": {
    "dest": "images",
-   "digest": "sha256:ef30a71658c1b372d301153c35cf31fccaf90d817e7815d12200b6354fb4f805",
+   "digest": "sha256:dc1af2bbb61dbc9b8fda66a10cd32eaa85cbf473d19506ff73c542053c479fbc",
    "image": "ghcr.io/valhalla/valhalla-scripted:latest",
    "kind": "image",
    "tier": "ark",
    "title": "Valhalla (offline turn by turn routing)",
-   "version": "ef30a71658c1"
+   "version": "dc1af2bbb61d"
   },
   "img_translate": {
    "dest": "images",
-   "digest": "sha256:cd587072f9aa48ab441311be673d8963777d6e2dd88eb987c269c88a0bc4a4b1",
+   "digest": "sha256:ebb53bc483dba812ada3544e64ed47a3ead042cd48bd50f00c10dd079a7e0401",
    "image": "libretranslate/libretranslate:latest",
    "kind": "image",
    "tier": "ark",
    "title": "LibreTranslate (offline translation)",
-   "version": "cd587072f9aa"
+   "version": "ebb53bc483db"
   },
   "img_voice": {
    "dest": "images",

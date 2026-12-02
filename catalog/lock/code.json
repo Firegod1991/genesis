@@ -459,43 +459,43 @@
    "version": "2026-10"
   },
   "dart": {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "dest": "code",
    "files": [
     {
-     "filename": "dartsdk-3.14.1-linux-x64.zip",
+     "filename": "dartsdk-3.14.2-linux-x64.zip",
      "platform": "linux-x64",
-     "sha256_url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.1/sdk/dartsdk-linux-x64-release.zip.sha256sum",
-     "size": 267277716,
-     "url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.1/sdk/dartsdk-linux-x64-release.zip"
+     "sha256_url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.2/sdk/dartsdk-linux-x64-release.zip.sha256sum",
+     "size": 267278295,
+     "url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.2/sdk/dartsdk-linux-x64-release.zip"
     },
     {
-     "filename": "dartsdk-3.14.1-linux-arm64.zip",
+     "filename": "dartsdk-3.14.2-linux-arm64.zip",
      "platform": "linux-arm64",
-     "sha256_url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.1/sdk/dartsdk-linux-arm64-release.zip.sha256sum",
-     "size": 263878366,
-     "url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.1/sdk/dartsdk-linux-arm64-release.zip"
+     "sha256_url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.2/sdk/dartsdk-linux-arm64-release.zip.sha256sum",
+     "size": 263873342,
+     "url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.2/sdk/dartsdk-linux-arm64-release.zip"
     },
     {
-     "filename": "dartsdk-3.14.1-windows-x64.zip",
+     "filename": "dartsdk-3.14.2-windows-x64.zip",
      "platform": "windows-x64",
-     "sha256_url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.1/sdk/dartsdk-windows-x64-release.zip.sha256sum",
-     "size": 231469245,
-     "url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.1/sdk/dartsdk-windows-x64-release.zip"
+     "sha256_url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.2/sdk/dartsdk-windows-x64-release.zip.sha256sum",
+     "size": 231469354,
+     "url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.2/sdk/dartsdk-windows-x64-release.zip"
     },
     {
-     "filename": "dartsdk-3.14.1-macos-arm64.zip",
+     "filename": "dartsdk-3.14.2-macos-arm64.zip",
      "platform": "macos-arm64",
-     "sha256_url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.1/sdk/dartsdk-macos-arm64-release.zip.sha256sum",
-     "size": 237655684,
-     "url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.1/sdk/dartsdk-macos-arm64-release.zip"
+     "sha256_url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.2/sdk/dartsdk-macos-arm64-release.zip.sha256sum",
+     "size": 237546081,
+     "url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.2/sdk/dartsdk-macos-arm64-release.zip"
     }
    ],
    "kind": "archive",
    "license": "BSD 3 Clause",
    "tier": "ark",
    "title": "Dart SDK",
-   "version": "3.14.1"
+   "version": "3.14.2"
   },
   "datascience.stackexchange.com_en_all": {
    "date": "2026-10-20",
@@ -2581,14 +2581,14 @@
    "version": "2026-10"
   },
   "devdocs_en_i3": {
-   "date": "2026-06-02",
+   "date": "2026-11-29",
    "dest": "zim",
    "files": [
     {
-     "filename": "devdocs_en_i3_2026-06.zim",
-     "sha256_url": "https://download.kiwix.org/zim/devdocs/devdocs_en_i3_2026-06.zim.sha256",
+     "filename": "devdocs_en_i3_2026-11.zim",
+     "sha256_url": "https://download.kiwix.org/zim/devdocs/devdocs_en_i3_2026-11.zim.sha256",
      "size": 454656,
-     "url": "https://download.kiwix.org/zim/devdocs/devdocs_en_i3_2026-06.zim"
+     "url": "https://download.kiwix.org/zim/devdocs/devdocs_en_i3_2026-11.zim"
     }
    ],
    "kind": "zim",
@@ -2600,7 +2600,7 @@
    ],
    "tier": "seed",
    "title": "i3 Docs",
-   "version": "2026-06"
+   "version": "2026-11"
   },
   "devdocs_en_immutable": {
    "date": "2026-10-01",
@@ -2889,14 +2889,14 @@
    "version": "2026-10"
   },
   "devdocs_en_julia": {
-   "date": "2026-06-02",
+   "date": "2026-11-29",
    "dest": "zim",
    "files": [
     {
-     "filename": "devdocs_en_julia_2026-06.zim",
-     "sha256_url": "https://download.kiwix.org/zim/devdocs/devdocs_en_julia_2026-06.zim.sha256",
-     "size": 1573888,
-     "url": "https://download.kiwix.org/zim/devdocs/devdocs_en_julia_2026-06.zim"
+     "filename": "devdocs_en_julia_2026-11.zim",
+     "sha256_url": "https://download.kiwix.org/zim/devdocs/devdocs_en_julia_2026-11.zim.sha256",
+     "size": 1641472,
+     "url": "https://download.kiwix.org/zim/devdocs/devdocs_en_julia_2026-11.zim"
     }
    ],
    "kind": "zim",
@@ -2908,7 +2908,7 @@
    ],
    "tier": "seed",
    "title": "Julia Docs",
-   "version": "2026-06"
+   "version": "2026-11"
   },
   "devdocs_en_knockout": {
    "date": "2026-11-16",
@@ -7422,22 +7422,22 @@
    "version": "2026-10"
   },
   "git_for_windows": {
-   "date": "2026-11-10",
+   "date": "2026-11-30",
    "dest": "code",
    "files": [
     {
-     "filename": "Git-2.56.1-64-bit.exe",
+     "filename": "Git-2.56.1.2-64-bit.exe",
      "platform": "windows-x64",
-     "sha256": "c330c72e10b408cc39994bfefdb63542b0d93d21699325c3e0bd874af8a5a559",
-     "size": 66870448,
-     "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/Git-2.56.1-64-bit.exe"
+     "sha256": "4666c08263a3d9e2b2631cc27a4b4b4fac67ce9815470b8fe10219dc09bd8b1f",
+     "size": 75244576,
+     "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe"
     }
    ],
    "kind": "archive",
    "license": "GPL 2.0",
    "tier": "ark",
    "title": "Git for Windows",
-   "version": "2.56.1.windows.1"
+   "version": "2.56.1.windows.2"
   },
   "gleam": {
    "date": "2026-10-12",
@@ -7750,29 +7750,29 @@
    "version": "2.4.21"
   },
   "llvm": {
-   "date": "2026-11-17",
+   "date": "2026-12-02",
    "dest": "code",
    "files": [
     {
-     "filename": "LLVM-23.1.6-Linux-X64.tar.xz",
+     "filename": "LLVM-23.1.7-Linux-X64.tar.xz",
      "platform": "linux-x64",
-     "sha256": "bd4d1c434ff69ef06d19e7934c04708da677e5f2eb51f5bcf052ab91818f0094",
-     "size": 2014723508,
-     "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.6/LLVM-23.1.6-Linux-X64.tar.xz"
+     "sha256": "18d3b71c62d87d2593e10fb8043b2c7484f3467fd2628c0055ff4629bfe48d78",
+     "size": 2014889512,
+     "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/LLVM-23.1.7-Linux-X64.tar.xz"
     },
     {
-     "filename": "LLVM-23.1.6-Linux-ARM64.tar.xz",
+     "filename": "LLVM-23.1.7-Linux-ARM64.tar.xz",
      "platform": "linux-arm64",
-     "sha256": "e9daa167da28b9e31d30046f05f98e3e7da3647cdbe1c1863e8b223c07ccf291",
-     "size": 1828682280,
-     "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.6/LLVM-23.1.6-Linux-ARM64.tar.xz"
+     "sha256": "66cef051e42dd9b131130495079886549a51c6c03766636a7ec3d505c04ff153",
+     "size": 1828196644,
+     "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/LLVM-23.1.7-Linux-ARM64.tar.xz"
     },
     {
-     "filename": "clang+llvm-23.1.6-x86_64-pc-windows-msvc.tar.xz",
+     "filename": "clang+llvm-23.1.7-x86_64-pc-windows-msvc.tar.xz",
      "platform": "windows-x64",
-     "sha256": "16af05919cf36958dfb4ddaa4fc4d9d4ff577f5daeb76bc112ea49cd8ced82b2",
-     "size": 901284676,
-     "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.6/clang%2Bllvm-23.1.6-x86_64-pc-windows-msvc.tar.xz"
+     "sha256": "3e54d03209f260e806a303304766ce1c8451b931f846fbfb94938416c632eac0",
+     "size": 901266728,
+     "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/clang%2Bllvm-23.1.7-x86_64-pc-windows-msvc.tar.xz"
     },
     {
      "filename": "LLVM-23.1.5-macOS-ARM64.tar.xz",
@@ -7786,46 +7786,46 @@
    "license": "Apache 2.0 with LLVM exceptions",
    "tier": "eden",
    "title": "LLVM and Clang",
-   "version": "23.1.6"
+   "version": "23.1.7"
   },
   "neovim": {
-   "date": "2026-10-09",
+   "date": "2026-12-01",
    "dest": "code",
    "files": [
     {
      "filename": "nvim-linux-x86_64.tar.gz",
      "platform": "linux-x64",
-     "sha256": "474430d53e6264f6d6dd18db42d6dc9df3a1b56ca9e88a325bbf860e1a811d87",
-     "size": 11404582,
-     "url": "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-x86_64.tar.gz"
+     "sha256": "bb488a65a18b75c4bf35f128ac91b962eab845ba0e89685f33609b70f6090a12",
+     "size": 11409691,
+     "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-x86_64.tar.gz"
     },
     {
      "filename": "nvim-linux-arm64.tar.gz",
      "platform": "linux-arm64",
-     "sha256": "8f1f64a0bdb97247034038c3823c6cbad5bdf9ecd5751b85494b71c3ee04c815",
-     "size": 11367117,
-     "url": "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-arm64.tar.gz"
+     "sha256": "30a7b798b35426f6d3197c6b780f6f3860125c14f8cc12d10df1d43e60aee4eb",
+     "size": 11366622,
+     "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-arm64.tar.gz"
     },
     {
      "filename": "nvim-win64.zip",
      "platform": "windows-x64",
-     "sha256": "4e12b7103b601ffc8f25954b4da100f339faa73dccb69a5b135e897fa3d893ed",
-     "size": 12624741,
-     "url": "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-win64.zip"
+     "sha256": "c487a2c4fbbe633b62e2c981dbd775c1fd01e11312043d15ca613532565e54ab",
+     "size": 12625111,
+     "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win64.zip"
     },
     {
      "filename": "nvim-macos-arm64.tar.gz",
      "platform": "macos-arm64",
-     "sha256": "1dbd148222b051ba6c307c4d17a318ed083df018a4f6a5a0ce46955ffc9ab87b",
-     "size": 9595887,
-     "url": "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-macos-arm64.tar.gz"
+     "sha256": "465d836c7a5bf950f026c4f2debc4764f5699a26e56f431da098bcbbfeab2c70",
+     "size": 9596369,
+     "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-macos-arm64.tar.gz"
     }
    ],
    "kind": "archive",
    "license": "Apache 2.0",
    "tier": "ark",
    "title": "Neovim",
-   "version": "0.12.6"
+   "version": "0.12.7"
   },
   "networkengineering.stackexchange.com_en_all": {
    "date": "2026-10-20",
@@ -7849,82 +7849,82 @@
    "version": "2026-10"
   },
   "node": {
-   "date": "2026-11-10",
+   "date": "2026-11-30",
    "dest": "code",
    "files": [
     {
-     "filename": "node-v26.13.1-linux-x64.tar.xz",
+     "filename": "node-v26.14.0-linux-x64.tar.xz",
      "platform": "linux-x64",
-     "sha256": "5c063e46bab0fbc1c17cc445d7ff129cbdcd0471be6ed83b6ab864f8143bc864",
-     "size": 34093052,
-     "url": "https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-x64.tar.xz"
+     "sha256": "9d71dc178e15eb59247e7acfc863b1ad501d0c8feffbec81ff775d43cfb0e8f1",
+     "size": 34762392,
+     "url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.xz"
     },
     {
-     "filename": "node-v26.13.1-linux-arm64.tar.xz",
+     "filename": "node-v26.14.0-linux-arm64.tar.xz",
      "platform": "linux-arm64",
-     "sha256": "89e1853138db51e8b82d3e98ba9c0d3f2956a28e5e55ea1b7e12d25aae92d5dd",
-     "size": 33053848,
-     "url": "https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-arm64.tar.xz"
+     "sha256": "99064162db575e6a4cf77a6c34ea278b41d535808078766ec6ebd833915e872b",
+     "size": 33346980,
+     "url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-arm64.tar.xz"
     },
     {
-     "filename": "node-v26.13.1-win-x64.zip",
+     "filename": "node-v26.14.0-win-x64.zip",
      "platform": "windows-x64",
-     "sha256": "e2edda75bfb089654705cf65a13b58933bfd5f57148e8ebda916f58a2474f1f7",
-     "size": 41166246,
-     "url": "https://nodejs.org/dist/v26.13.1/node-v26.13.1-win-x64.zip"
+     "sha256": "3a86e25cddbf8d669289f91130c59ba6b0d4a0f4726a5a1d85f26ea50806920c",
+     "size": 41097160,
+     "url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x64.zip"
     },
     {
-     "filename": "node-v26.13.1-darwin-arm64.tar.xz",
+     "filename": "node-v26.14.0-darwin-arm64.tar.xz",
      "platform": "macos-arm64",
-     "sha256": "af6202f5370a3a5209e85dc543758dfd9f44c8726626a236730cd603a67a8559",
-     "size": 30638176,
-     "url": "https://nodejs.org/dist/v26.13.1/node-v26.13.1-darwin-arm64.tar.xz"
+     "sha256": "57b68150e469154b550b3c7cc37311c53daeeb8517641d601e40c53e4c8ce26a",
+     "size": 30650584,
+     "url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-arm64.tar.xz"
     }
    ],
    "kind": "archive",
    "license": "MIT",
    "tier": "ark",
    "title": "Node.js LTS",
-   "version": "26.13.1"
+   "version": "26.14.0"
   },
   "odin": {
-   "date": "2026-11-03",
+   "date": "2026-12-01",
    "dest": "code",
    "files": [
     {
-     "filename": "odin-linux-amd64-dev-2026-11a.tar.gz",
+     "filename": "odin-linux-amd64-dev-2026-12.tar.gz",
      "platform": "linux-x64",
-     "sha256": "65c9f6e97d6f8a30930e151f270ce5aeaa98fe8b2ba49fe067394e2af04f7618",
-     "size": 76175813,
-     "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-11a/odin-linux-amd64-dev-2026-11a.tar.gz"
+     "sha256": "ba6a84b22abf05827792352b859a573ddca5c25c7fd1743ca9194609b11fec01",
+     "size": 76874580,
+     "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-12/odin-linux-amd64-dev-2026-12.tar.gz"
     },
     {
-     "filename": "odin-linux-arm64-dev-2026-11a.tar.gz",
+     "filename": "odin-linux-arm64-dev-2026-12.tar.gz",
      "platform": "linux-arm64",
-     "sha256": "5bdba22447ea46a99765235e401c2ad83930f967f987aab1531ed76c3aa7ea3b",
-     "size": 74227989,
-     "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-11a/odin-linux-arm64-dev-2026-11a.tar.gz"
+     "sha256": "5355be842234b095c9ba3389f41f269aa8f207046b0027de263fec18f106d935",
+     "size": 74905187,
+     "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-12/odin-linux-arm64-dev-2026-12.tar.gz"
     },
     {
-     "filename": "odin-windows-amd64-dev-2026-11a.zip",
+     "filename": "odin-windows-amd64-dev-2026-12.zip",
      "platform": "windows-x64",
-     "sha256": "259effedf2997293c8fa4a5e497496f8ebce9f826652d9dd353a9dd2113c31fd",
-     "size": 162310651,
-     "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-11a/odin-windows-amd64-dev-2026-11a.zip"
+     "sha256": "d2eb99e47200927217e45a7be8de807178bf635111ff43041795290fa2ddaea8",
+     "size": 163051966,
+     "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-12/odin-windows-amd64-dev-2026-12.zip"
     },
     {
-     "filename": "odin-macos-arm64-dev-2026-11a.tar.gz",
+     "filename": "odin-macos-arm64-dev-2026-12.tar.gz",
      "platform": "macos-arm64",
-     "sha256": "fa10eee280c8786758e3ff0b8fdd9355e1c9447b1f0b8c72764e25ee4ebc3e22",
-     "size": 60827906,
-     "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-11a/odin-macos-arm64-dev-2026-11a.tar.gz"
+     "sha256": "bb143e9cfcab34212fe431d40d8b728d75e6d1fd6491d7c0fa91cf97e07ec1fe",
+     "size": 61515653,
+     "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-12/odin-macos-arm64-dev-2026-12.tar.gz"
     }
    ],
    "kind": "archive",
    "license": "BSD 3 Clause",
    "tier": "ark",
    "title": "Odin",
-   "version": "2026-11a"
+   "version": "2026-12"
   },
   "opendatastructures.org_en_all": {
    "date": "2026-05-27",
@@ -8008,43 +8008,43 @@
    "version": "3.14"
   },
   "python": {
-   "date": "2026-11-24",
+   "date": "2026-12-01",
    "dest": "code",
    "files": [
     {
-     "filename": "cpython-3.15.2+20261124-x86_64-unknown-linux-gnu-install_only.tar.gz",
+     "filename": "cpython-3.15.2+20261201-x86_64-unknown-linux-gnu-install_only.tar.gz",
      "platform": "linux-x64",
-     "sha256": "9fbcb18c390909c3f30542d097a14443bee7a5c678d4b06b5b63cc7a9af624d3",
-     "size": 83225257,
-     "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.15.2%2B20261124-x86_64-unknown-linux-gnu-install_only.tar.gz"
+     "sha256": "cf892429024476896c5493734be893cef607b0e71b76dde28a84dbad83b1d574",
+     "size": 83194075,
+     "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.15.2%2B20261201-x86_64-unknown-linux-gnu-install_only.tar.gz"
     },
     {
-     "filename": "cpython-3.15.2+20261124-aarch64-unknown-linux-gnu-install_only.tar.gz",
+     "filename": "cpython-3.15.2+20261201-aarch64-unknown-linux-gnu-install_only.tar.gz",
      "platform": "linux-arm64",
-     "sha256": "f0d81c7a7490c51676e44462c9630ceb9bed6298af6cfcdb0c05c1c798c971e6",
-     "size": 63744582,
-     "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.15.2%2B20261124-aarch64-unknown-linux-gnu-install_only.tar.gz"
+     "sha256": "3cc2cca54d2fb9caeae3f0730f5b555c4fe1a46cf4009c0f0583cfdae49abbaf",
+     "size": 63624339,
+     "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.15.2%2B20261201-aarch64-unknown-linux-gnu-install_only.tar.gz"
     },
     {
-     "filename": "cpython-3.15.2+20261124-x86_64-pc-windows-msvc-install_only.tar.gz",
+     "filename": "cpython-3.15.2+20261201-x86_64-pc-windows-msvc-install_only.tar.gz",
      "platform": "windows-x64",
-     "sha256": "7e46b25f73bda26d6e9f4b711e2a51bb7fcd0f6798d76ba07d37655e308c3346",
-     "size": 53873053,
-     "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.15.2%2B20261124-x86_64-pc-windows-msvc-install_only.tar.gz"
+     "sha256": "15514be1c882f7a00956f34343ff18a5ba02410fb3c610deff24a504fbe94be6",
+     "size": 53905055,
+     "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.15.2%2B20261201-x86_64-pc-windows-msvc-install_only.tar.gz"
     },
     {
-     "filename": "cpython-3.15.2+20261124-aarch64-apple-darwin-install_only.tar.gz",
+     "filename": "cpython-3.15.2+20261201-aarch64-apple-darwin-install_only.tar.gz",
      "platform": "macos-arm64",
-     "sha256": "ca5a25ce351817d7c6fcc7c2f2c327ec28c540f728d2a5c8b4e380ed92c68936",
-     "size": 28078358,
-     "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.15.2%2B20261124-aarch64-apple-darwin-install_only.tar.gz"
+     "sha256": "f29fe3f13c4f939806e1c28bf3da86068b91c93f5dc9c27811cda8371d43f354",
+     "size": 28046960,
+     "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.15.2%2B20261201-aarch64-apple-darwin-install_only.tar.gz"
     }
    ],
    "kind": "archive",
    "license": "PSF License",
    "tier": "ark",
    "title": "Python (standalone builds)",
-   "version": "20261124"
+   "version": "20261201"
   },
   "raspberrypi.stackexchange.com_en_all": {
    "date": "2026-10-20",
@@ -8352,43 +8352,43 @@
    "version": "2022-12"
   },
   "tinygo": {
-   "date": "2026-10-28",
+   "date": "2026-12-01",
    "dest": "code",
    "files": [
     {
-     "filename": "tinygo0.44.0.linux-amd64.tar.gz",
+     "filename": "tinygo0.45.0.linux-amd64.tar.gz",
      "platform": "linux-x64",
-     "sha256": "ed0f45543a49ff2a99120a5a1b8814a0750e1fda1a66f8e2a0a172576134aaf9",
-     "size": 188295677,
-     "url": "https://github.com/tinygo-org/tinygo/releases/download/v0.44.0/tinygo0.44.0.linux-amd64.tar.gz"
+     "sha256": "a8557e525b8b125b02ca52b6ece5ec3bd9bda8e6d9a04321a3b3a9c5c82bc8a8",
+     "size": 188892242,
+     "url": "https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.linux-amd64.tar.gz"
     },
     {
-     "filename": "tinygo0.44.0.linux-arm64.tar.gz",
+     "filename": "tinygo0.45.0.linux-arm64.tar.gz",
      "platform": "linux-arm64",
-     "sha256": "48cece9e1e886a176caad0918182d90f8348ad3084774e6239f42e5e11e40990",
-     "size": 182920807,
-     "url": "https://github.com/tinygo-org/tinygo/releases/download/v0.44.0/tinygo0.44.0.linux-arm64.tar.gz"
+     "sha256": "20884c786bd891a6dc7f195d9fd71ddf2a9554039a039d9d5b986667cfb81576",
+     "size": 183539176,
+     "url": "https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.linux-arm64.tar.gz"
     },
     {
-     "filename": "tinygo0.44.0.windows-amd64.zip",
+     "filename": "tinygo0.45.0.windows-amd64.zip",
      "platform": "windows-x64",
-     "sha256": "b2c1672260a7c81e239bb5febb9ee114be752416c0a584b913a361001e7bd03b",
-     "size": 180259399,
-     "url": "https://github.com/tinygo-org/tinygo/releases/download/v0.44.0/tinygo0.44.0.windows-amd64.zip"
+     "sha256": "62c5b0d032720efe67832ae1a54224971d9acd82ac5a3e2f314dcf72d3206e0e",
+     "size": 180935020,
+     "url": "https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.windows-amd64.zip"
     },
     {
-     "filename": "tinygo0.44.0.darwin-arm64.tar.gz",
+     "filename": "tinygo0.45.0.darwin-arm64.tar.gz",
      "platform": "macos-arm64",
-     "sha256": "696a37db149c2c37ed0da96cc1f2cca2630fca0c4dd19823a2a481c9b4a6a748",
-     "size": 164734272,
-     "url": "https://github.com/tinygo-org/tinygo/releases/download/v0.44.0/tinygo0.44.0.darwin-arm64.tar.gz"
+     "sha256": "3feb25a3f5c0a9f95351724bd587611ff80fba29a6e26100d777ff8fe5c513a7",
+     "size": 165364457,
+     "url": "https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo0.45.0.darwin-arm64.tar.gz"
     }
    ],
    "kind": "archive",
    "license": "BSD 3 Clause",
    "tier": "ark",
    "title": "TinyGo (Go for microcontrollers)",
-   "version": "0.44.0"
+   "version": "0.45.0"
   },
   "tor.stackexchange.com_en_all": {
    "date": "2026-10-20",
@@ -8472,43 +8472,43 @@
    "version": "2026-10"
   },
   "uv": {
-   "date": "2026-11-24",
+   "date": "2026-12-01",
    "dest": "code",
    "files": [
     {
      "filename": "uv-x86_64-unknown-linux-gnu.tar.gz",
      "platform": "linux-x64",
-     "sha256": "bf65ac1a0af10f92c522d91ac096c7c0a39657647b155577e7836c2cbbb4526c",
-     "size": 17113138,
-     "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-unknown-linux-gnu.tar.gz"
+     "sha256": "0bc2e0afabc7791518b20545e54bc5dec8c401b4063ce4b5060133a73210f8ee",
+     "size": 17324785,
+     "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-x86_64-unknown-linux-gnu.tar.gz"
     },
     {
      "filename": "uv-aarch64-unknown-linux-gnu.tar.gz",
      "platform": "linux-arm64",
-     "sha256": "14590f644805a6234ffe071154340669e38137f38e60aa9629690119704107d2",
-     "size": 16275135,
-     "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-aarch64-unknown-linux-gnu.tar.gz"
+     "sha256": "33566e9a9736a658745e843cae59e9d749c46b370ec1a96394a1bbae4cfc64bc",
+     "size": 16358414,
+     "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-aarch64-unknown-linux-gnu.tar.gz"
     },
     {
      "filename": "uv-x86_64-pc-windows-msvc.zip",
      "platform": "windows-x64",
-     "sha256": "297b3881fe1adfb922becc2c1613202abb41dc83ea5ff43d472aa087ca1f8683",
-     "size": 15641577,
-     "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-pc-windows-msvc.zip"
+     "sha256": "12c4aa5774d2924cbc8b9b7a6b351951f9dfc5d7f11995742ed558434114bd1d",
+     "size": 15723714,
+     "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-x86_64-pc-windows-msvc.zip"
     },
     {
      "filename": "uv-aarch64-apple-darwin.tar.gz",
      "platform": "macos-arm64",
-     "sha256": "e419bf07533bdbf48795fc793601c834dd79db57a8c49ce8e25cfe3a8639958d",
-     "size": 14700626,
-     "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-aarch64-apple-darwin.tar.gz"
+     "sha256": "d905e1a64548255c3ed1235fc933e5f7d0d5b7351d2b458c715d47577fe1412c",
+     "size": 14648604,
+     "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-aarch64-apple-darwin.tar.gz"
     }
    ],
    "kind": "archive",
    "license": "MIT or Apache 2.0",
    "tier": "ark",
    "title": "uv (Python package manager)",
-   "version": "0.13.10"
+   "version": "0.13.12"
   },
   "vlang": {
    "date": "2026-07-12",

@@ -72,28 +72,28 @@
    "version": "1.20.28"
   },
   "ffmpeg": {
-   "date": "2026-11-28",
+   "date": "2026-11-30",
    "dest": "tools",
    "files": [
     {
      "filename": "ffmpeg-master-latest-linux64-gpl.tar.xz",
      "platform": "linux-x64",
-     "sha256": "a2d0cb34b2cf45d738927246d4cf9d8bfddeaac66964960142b5c1fbef6e0f70",
-     "size": 64700792,
+     "sha256": "eb455e0536bf11d205e62b677a932ddcf8e04b4d1b7c85315cc77de022a4900b",
+     "size": 64759516,
      "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz"
     },
     {
      "filename": "ffmpeg-master-latest-linuxarm64-gpl.tar.xz",
      "platform": "linux-arm64",
-     "sha256": "e62d82b9dedd58bac8d6fbba40b5468d410c181f4911547d7c38b80642185c87",
-     "size": 54668308,
+     "sha256": "cab1b7fa025b9db927d1d44d95a9803777d39407a09f7b828f226ae7cd0b475f",
+     "size": 54757764,
      "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linuxarm64-gpl.tar.xz"
     },
     {
      "filename": "ffmpeg-master-latest-win64-gpl.zip",
      "platform": "windows-x64",
-     "sha256": "95486f5d30bfb219e1a83ee8d5dbb15cfaf3e141c2b096fe3629d92946af4fce",
-     "size": 205537984,
+     "sha256": "61443cdd81b6ebd2a73cc7d6c09961db53a95f6e1b15b747602d7764e3bf5323",
+     "size": 205973752,
      "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip"
     }
    ],
@@ -104,7 +104,7 @@
    ],
    "tier": "ark",
    "title": "FFmpeg (static builds)",
-   "version": "2026-11-28"
+   "version": "2026-11-30"
   },
   "freecad": {
    "date": "2026-09-28",
@@ -283,36 +283,36 @@
    "version": "3.8.2"
   },
   "llama_cpp": {
-   "date": "2026-11-28",
+   "date": "2026-12-02",
    "dest": "tools",
    "files": [
     {
-     "filename": "llama-b12843-bin-ubuntu-x64.tar.gz",
+     "filename": "llama-b12911-bin-ubuntu-x64.tar.gz",
      "platform": "linux-x64",
-     "sha256": "742c6c06c363a6f58812d3bef9862a98d3c204ee167cc22edfaa9b1b9e9d386f",
-     "size": 23590717,
-     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12843/llama-b12843-bin-ubuntu-x64.tar.gz"
+     "sha256": "7faa96705e8018df9bc479cb7c161daf3a20b3c4ae7a47ae811fa0ae3279183d",
+     "size": 23710495,
+     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12911/llama-b12911-bin-ubuntu-x64.tar.gz"
     },
     {
-     "filename": "llama-b12843-bin-ubuntu-arm64.tar.gz",
+     "filename": "llama-b12911-bin-ubuntu-arm64.tar.gz",
      "platform": "linux-arm64",
-     "sha256": "4ace35cde990a8b8543097a7c8264d6cc3af520b6699414d8283738fd9ad1999",
-     "size": 19133081,
-     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12843/llama-b12843-bin-ubuntu-arm64.tar.gz"
+     "sha256": "7c4c80c82cbfa0fc093023fe3d9feb03aa145a81f8251255cd62783741196c16",
+     "size": 19251075,
+     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12911/llama-b12911-bin-ubuntu-arm64.tar.gz"
     },
     {
-     "filename": "llama-b12843-bin-win-cpu-x64.zip",
+     "filename": "llama-b12911-bin-win-cpu-x64.zip",
      "platform": "windows-x64",
-     "sha256": "53cc9a5e7a796398a86b0665ff07a360735ad070ee13e4fdd69f68950ff1b44c",
-     "size": 25413702,
-     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12843/llama-b12843-bin-win-cpu-x64.zip"
+     "sha256": "ee38452a8ded2cc3ea1ab206b86facc2caf9ff0ce6b492e917c6a9fcd371831e",
+     "size": 25556776,
+     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12911/llama-b12911-bin-win-cpu-x64.zip"
     },
     {
-     "filename": "llama-b12843-bin-macos-arm64.tar.gz",
+     "filename": "llama-b12911-bin-macos-arm64.tar.gz",
      "platform": "macos-arm64",
-     "sha256": "4804463fe30a0800df83cca3d96f0d5227ef1be6319a7544b70220bfc15c48e4",
-     "size": 16960908,
-     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12843/llama-b12843-bin-macos-arm64.tar.gz"
+     "sha256": "ae6474d7d0afcd4b9514d6e84c8fc3e0b1bec70e8da374a438293b924e1765ae",
+     "size": 17043955,
+     "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12911/llama-b12911-bin-macos-arm64.tar.gz"
     }
    ],
    "kind": "tool",
@@ -323,7 +323,7 @@
    ],
    "tier": "ark",
    "title": "llama.cpp (run GGUF models directly)",
-   "version": "b12843"
+   "version": "b12911"
   },
   "localsend": {
    "date": "2026-11-24",

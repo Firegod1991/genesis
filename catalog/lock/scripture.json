@@ -13743,7 +13743,7 @@
    "version": "2014-04-25"
   },
   "bible_etr": {
-   "date": "2026-11-26",
+   "date": "2026-12-01",
    "dest": "scripture",
    "files": [
     {
@@ -13778,7 +13778,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Edolo: Edolo Bible",
-   "version": "2026-11-26"
+   "version": "2026-12-01"
   },
   "bible_ewe": {
    "date": "2025-05-01",
@@ -16854,7 +16854,7 @@
    "version": "2019-05-14"
   },
   "bible_gvs": {
-   "date": "2026-11-26",
+   "date": "2026-11-30",
    "dest": "scripture",
    "files": [
     {
@@ -16889,7 +16889,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Gumawana: Gumawana Bible",
-   "version": "2026-11-26"
+   "version": "2026-11-30"
   },
   "bible_gwiNT": {
    "date": "2014-04-25",
@@ -19656,7 +19656,7 @@
    "version": "2019-12-17"
   },
   "bible_itafb": {
-   "date": "2026-11-26",
+   "date": "2026-12-01",
    "dest": "scripture",
    "files": [
     {
@@ -19678,10 +19678,10 @@
     "dc": 0,
     "direction": "ltr",
     "language": "Italian",
-    "name": "Biblia de la Libertad",
+    "name": "Bibbia della libertà italiana",
     "native": "italiano",
     "nt": 27,
-    "ot": 0,
+    "ot": 6,
     "public_domain": true,
     "script": "Latin",
     "translation": "itafb"
@@ -19690,7 +19690,7 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "Italian: Italian Freedom Bible",
-   "version": "2026-11-26"
+   "version": "2026-12-01"
   },
   "bible_iws": {
    "date": "2012-10-23",
@@ -23525,7 +23525,7 @@
    "version": "2015-01-26"
   },
   "bible_kwo": {
-   "date": "2026-11-09",
+   "date": "2026-11-29",
    "dest": "scripture",
    "files": [
     {
@@ -23560,7 +23560,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Kwomtari: Kwomtari (Glefe) Bible",
-   "version": "2026-11-09"
+   "version": "2026-11-29"
   },
   "bible_kxv": {
    "date": "2025-05-07",
@@ -31424,7 +31424,7 @@
    "version": "2012-01-19"
   },
   "bible_nss": {
-   "date": "2026-11-27",
+   "date": "2026-12-01",
    "dest": "scripture",
    "files": [
     {
@@ -31459,7 +31459,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Nali: Nali Bible",
-   "version": "2026-11-27"
+   "version": "2026-12-01"
   },
   "bible_ntj": {
    "date": "2021-11-12",
@@ -35865,7 +35865,7 @@
    "version": "2022-01-13"
   },
   "bible_ronBayash": {
-   "date": "2026-11-27",
+   "date": "2026-12-01",
    "dest": "scripture",
    "files": [
     {
@@ -35900,7 +35900,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Romanian: Bayash Bible",
-   "version": "2026-11-27"
+   "version": "2026-12-01"
   },
   "bible_ronbl": {
    "date": "2026-10-28",
@@ -40757,7 +40757,7 @@
    "version": "2026-11-26"
   },
   "bible_tdt": {
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "dest": "scripture",
    "files": [
     {
@@ -40792,7 +40792,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Tetun Dili: Tetun Dili NT",
-   "version": "2026-11-27"
+   "version": "2026-11-30"
   },
   "bible_tdx": {
    "date": "2024-12-05",

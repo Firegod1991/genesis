@@ -35,12 +35,12 @@
    "version": "1.0.4.1.3"
   },
   "chirp": {
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "dest": "radio/chirp",
    "files": [
     {
-     "filename": "chirp-f28d920.tar.gz",
-     "url": "https://github.com/kk7ds/chirp/archive/f28d9202f98118af16706b3f1a8d89458da1fa1c.tar.gz"
+     "filename": "chirp-75918be.tar.gz",
+     "url": "https://github.com/kk7ds/chirp/archive/75918bed1447d3f55476fed48d708a5ebe465d5d.tar.gz"
     }
    ],
    "home": "https://chirpmyradio.com",
@@ -54,7 +54,7 @@
    ],
    "tier": "seed",
    "title": "CHIRP (radio programming, source code)",
-   "version": "f28d920"
+   "version": "75918be"
   },
   "direwolf": {
    "date": "2025-11-13",
@@ -98,12 +98,12 @@
    "version": "2026-10-31"
   },
   "fcc_amateur_licenses": {
-   "date": "2026-11-22",
+   "date": "2026-11-29",
    "dest": "radio/data",
    "files": [
     {
      "filename": "l_amat.zip",
-     "size": 192801055,
+     "size": 193120607,
      "url": "https://data.fcc.gov/download/pub/uls/complete/l_amat.zip"
     }
    ],
@@ -115,7 +115,7 @@
    ],
    "tier": "seed",
    "title": "FCC amateur license database (offline callsign lookup)",
-   "version": "2026-11-22"
+   "version": "2026-11-29"
   },
   "fldigi": {
    "date": "2026-08-03",
