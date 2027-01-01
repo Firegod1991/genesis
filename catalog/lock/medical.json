@@ -1,14 +1,14 @@
 {
  "items": {
   "genomicseducation_en_all": {
-   "date": "2026-09-26",
+   "date": "2026-12-25",
    "dest": "zim",
    "files": [
     {
-     "filename": "genomicseducation_en_all_2026-09.zim",
-     "sha256_url": "https://download.kiwix.org/zim/videos/genomicseducation_en_all_2026-09.zim.sha256",
-     "size": 670235648,
-     "url": "https://download.kiwix.org/zim/videos/genomicseducation_en_all_2026-09.zim"
+     "filename": "genomicseducation_en_all_2026-12.zim",
+     "sha256_url": "https://download.kiwix.org/zim/videos/genomicseducation_en_all_2026-12.zim.sha256",
+     "size": 670235501,
+     "url": "https://download.kiwix.org/zim/videos/genomicseducation_en_all_2026-12.zim"
     }
    ],
    "kind": "zim",
@@ -18,16 +18,16 @@
    ],
    "tier": "eden",
    "title": "Genomics Education Programme",
-   "version": "2026-09"
+   "version": "2026-12"
   },
   "how_to_live_better_en": {
-   "date": "2026-10-26",
+   "date": "2026-12-29",
    "dest": "documents/health",
    "files": [
     {
      "filename": "HowToLiveBetter-en.pdf",
-     "sha256": "3e332a2701a4194bd2ca3736f2cd5f440885f2e7b8fa81e5adee383ec12c24a3",
-     "size": 5528900,
+     "sha256": "bdb2c5241d6a6e8e913101e1212e5ac7f8a90fe42f6e4c0ba777f0e8ec34b7c6",
+     "size": 5846805,
      "url": "https://github.com/dlgrv/HowToLiveBetter/releases/download/ebooks-latest/HowToLiveBetter-en.pdf"
     }
    ],
@@ -41,16 +41,16 @@
    ],
    "tier": "seed",
    "title": "How to Live Better: an evidence based guide to emergencies, health and money (English translation)",
-   "version": "2026-10-26"
+   "version": "2026-12-29"
   },
   "how_to_live_better_en_page": {
-   "date": "2026-10-26",
+   "date": "2026-12-29",
    "dest": "documents/health",
    "files": [
     {
      "filename": "HowToLiveBetter-en.html",
-     "sha256": "1dd90a2995adf0ffda81d958e7f4a1e842c56df4f5ecbd0b1c81a0f153a27495",
-     "size": 5132778,
+     "sha256": "22aebbe83dee92adfd1fe039dcb7493f8c26fc08ac75fa41ebae0fcaeb5c779c",
+     "size": 5881726,
      "url": "https://github.com/dlgrv/HowToLiveBetter/releases/download/ebooks-latest/HowToLiveBetter-en.html"
     }
    ],
@@ -64,16 +64,16 @@
    ],
    "tier": "seed",
    "title": "How to Live Better (English translation, one searchable page)",
-   "version": "2026-10-26"
+   "version": "2026-12-29"
   },
   "how_to_live_better_zh": {
-   "date": "2026-11-30",
+   "date": "2026-12-29",
    "dest": "documents/health",
    "files": [
     {
      "filename": "HowToLiveBetter.pdf",
-     "sha256": "f2a9c68543deb9ed27f83888e817cfe146ecadbd860770fe9e27866e4a315dfd",
-     "size": 11540750,
+     "sha256": "97f22c0c9f1df89d024542e45e1fc2050c04fdbf962e5edfbb72638c176109a7",
+     "size": 11656032,
      "url": "https://github.com/eternity4719/HowToLiveBetter/releases/download/epub-latest/HowToLiveBetter.pdf"
     }
    ],
@@ -88,7 +88,7 @@
    ],
    "tier": "seed",
    "title": "高性价比人生指南 (How to Live Better, the Chinese original)",
-   "version": "2026-11-30"
+   "version": "2026-12-29"
   },
   "irp.fas.org_en_military-medicine": {
    "date": "2026-10-31",
@@ -97,7 +97,7 @@
     {
      "filename": "irp.fas.org_en_military-medicine_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/zimit/irp.fas.org_en_military-medicine_2026-10.zim.sha256",
-     "size": 64986112,
+     "size": 64986090,
      "url": "https://download.kiwix.org/zim/zimit/irp.fas.org_en_military-medicine_2026-10.zim"
     }
    ],
@@ -118,7 +118,7 @@
     {
      "filename": "librepathology_en_all_maxi_2026-11.zim",
      "sha256_url": "https://download.kiwix.org/zim/other/librepathology_en_all_maxi_2026-11.zim.sha256",
-     "size": 79430656,
+     "size": 79430369,
      "url": "https://download.kiwix.org/zim/other/librepathology_en_all_maxi_2026-11.zim"
     }
    ],
@@ -132,14 +132,14 @@
    "version": "2026-11"
   },
   "mdwiki_en_all.maxi": {
-   "date": "2025-11-12",
+   "date": "2026-12-28",
    "dest": "zim",
    "files": [
     {
-     "filename": "mdwiki_en_all_maxi_2025-11.zim",
-     "sha256_url": "https://download.kiwix.org/zim/other/mdwiki_en_all_maxi_2025-11.zim.sha256",
-     "size": 2302838784,
-     "url": "https://download.kiwix.org/zim/other/mdwiki_en_all_maxi_2025-11.zim"
+     "filename": "mdwiki_en_all_maxi_2026-12.zim",
+     "sha256_url": "https://download.kiwix.org/zim/other/mdwiki_en_all_maxi_2026-12.zim.sha256",
+     "size": 2347321345,
+     "url": "https://download.kiwix.org/zim/other/mdwiki_en_all_maxi_2026-12.zim"
     }
    ],
    "kind": "zim",
@@ -149,7 +149,7 @@
    ],
    "tier": "ark",
    "title": "MDWiki Medical Encyclopedia",
-   "version": "2025-11"
+   "version": "2026-12"
   },
   "medicalsciences.stackexchange.com_en_all": {
    "date": "2026-10-20",
@@ -158,7 +158,7 @@
     {
      "filename": "medicalsciences.stackexchange.com_en_all_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/stack_exchange/medicalsciences.stackexchange.com_en_all_2026-10.zim.sha256",
-     "size": 60660736,
+     "size": 60659941,
      "url": "https://download.kiwix.org/zim/stack_exchange/medicalsciences.stackexchange.com_en_all_2026-10.zim"
     }
    ],
@@ -179,7 +179,7 @@
     {
      "filename": "medlineplus.gov_en_all_2025-01.zim",
      "sha256_url": "https://download.kiwix.org/zim/zimit/medlineplus.gov_en_all_2025-01.zim.sha256",
-     "size": 1944841216,
+     "size": 1944841111,
      "url": "https://download.kiwix.org/zim/zimit/medlineplus.gov_en_all_2025-01.zim"
     }
    ],
@@ -200,7 +200,7 @@
     {
      "filename": "nhs.uk_en_medicines_2026-09b.zim",
      "sha256_url": "https://download.kiwix.org/zim/zimit/nhs.uk_en_medicines_2026-09b.zim.sha256",
-     "size": 15323136,
+     "size": 15322705,
      "url": "https://download.kiwix.org/zim/zimit/nhs.uk_en_medicines_2026-09b.zim"
     }
    ],
@@ -221,7 +221,7 @@
     {
      "filename": "quickguidesformedicine_en_all_2026-11.zim",
      "sha256_url": "https://download.kiwix.org/zim/videos/quickguidesformedicine_en_all_2026-11.zim.sha256",
-     "size": 527714304,
+     "size": 527714037,
      "url": "https://download.kiwix.org/zim/videos/quickguidesformedicine_en_all_2026-11.zim"
     }
    ],
@@ -241,7 +241,7 @@
     {
      "filename": "skin-of-color-society_en_all_2026-11.zim",
      "sha256_url": "https://download.kiwix.org/zim/other/skin-of-color-society_en_all_2026-11.zim.sha256",
-     "size": 1412481024,
+     "size": 1412480822,
      "url": "https://download.kiwix.org/zim/other/skin-of-color-society_en_all_2026-11.zim"
     }
    ],
@@ -347,7 +347,7 @@
     {
      "filename": "wikipedia_ar_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_ar_medicine_maxi_2026-10.zim.sha256",
-     "size": 567397376,
+     "size": 567396551,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_ar_medicine_maxi_2026-10.zim"
     }
    ],
@@ -369,7 +369,7 @@
     {
      "filename": "wikipedia_as_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_as_medicine_maxi_2026-10.zim.sha256",
-     "size": 14133248,
+     "size": 14132915,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_as_medicine_maxi_2026-10.zim"
     }
    ],
@@ -391,7 +391,7 @@
     {
      "filename": "wikipedia_bn_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_bn_medicine_maxi_2026-10.zim.sha256",
-     "size": 140679168,
+     "size": 140678216,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_bn_medicine_maxi_2026-10.zim"
     }
    ],
@@ -413,7 +413,7 @@
     {
      "filename": "wikipedia_bpy_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_bpy_medicine_maxi_2026-10.zim.sha256",
-     "size": 324608,
+     "size": 324005,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_bpy_medicine_maxi_2026-10.zim"
     }
    ],
@@ -435,7 +435,7 @@
     {
      "filename": "wikipedia_de_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_de_medicine_maxi_2026-10.zim.sha256",
-     "size": 421071872,
+     "size": 421071398,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_de_medicine_maxi_2026-10.zim"
     }
    ],
@@ -457,7 +457,7 @@
     {
      "filename": "wikipedia_en_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_en_medicine_maxi_2026-10.zim.sha256",
-     "size": 1864210432,
+     "size": 1864210320,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_en_medicine_maxi_2026-10.zim"
     }
    ],
@@ -478,7 +478,7 @@
     {
      "filename": "wikipedia_es_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_es_medicine_maxi_2026-10.zim.sha256",
-     "size": 468835328,
+     "size": 468834575,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_es_medicine_maxi_2026-10.zim"
     }
    ],
@@ -500,7 +500,7 @@
     {
      "filename": "wikipedia_fa_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_fa_medicine_maxi_2026-10.zim.sha256",
-     "size": 357498880,
+     "size": 357498446,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_fa_medicine_maxi_2026-10.zim"
     }
    ],
@@ -522,7 +522,7 @@
     {
      "filename": "wikipedia_fr_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_fr_medicine_maxi_2026-10.zim.sha256",
-     "size": 864254976,
+     "size": 864254351,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_fr_medicine_maxi_2026-10.zim"
     }
    ],
@@ -544,7 +544,7 @@
     {
      "filename": "wikipedia_gu_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_gu_medicine_maxi_2026-10.zim.sha256",
-     "size": 9648128,
+     "size": 9647868,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_gu_medicine_maxi_2026-10.zim"
     }
    ],
@@ -566,7 +566,7 @@
     {
      "filename": "wikipedia_hi_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_hi_medicine_maxi_2026-10.zim.sha256",
-     "size": 63203328,
+     "size": 63202950,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_hi_medicine_maxi_2026-10.zim"
     }
    ],
@@ -588,7 +588,7 @@
     {
      "filename": "wikipedia_it_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_it_medicine_maxi_2026-10.zim.sha256",
-     "size": 273359872,
+     "size": 273358870,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_it_medicine_maxi_2026-10.zim"
     }
    ],
@@ -610,7 +610,7 @@
     {
      "filename": "wikipedia_ja_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_ja_medicine_maxi_2026-10.zim.sha256",
-     "size": 353709056,
+     "size": 353708074,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_ja_medicine_maxi_2026-10.zim"
     }
    ],
@@ -632,7 +632,7 @@
     {
      "filename": "wikipedia_kn_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_kn_medicine_maxi_2026-10.zim.sha256",
-     "size": 37246976,
+     "size": 37246028,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_kn_medicine_maxi_2026-10.zim"
     }
    ],
@@ -654,7 +654,7 @@
     {
      "filename": "wikipedia_lo_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_lo_medicine_maxi_2026-10.zim.sha256",
-     "size": 2452480,
+     "size": 2452246,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_lo_medicine_maxi_2026-10.zim"
     }
    ],
@@ -676,7 +676,7 @@
     {
      "filename": "wikipedia_ml_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_ml_medicine_maxi_2026-10.zim.sha256",
-     "size": 67008512,
+     "size": 67008286,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_ml_medicine_maxi_2026-10.zim"
     }
    ],
@@ -698,7 +698,7 @@
     {
      "filename": "wikipedia_mr_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_mr_medicine_maxi_2026-10.zim.sha256",
-     "size": 11970560,
+     "size": 11970121,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_mr_medicine_maxi_2026-10.zim"
     }
    ],
@@ -714,14 +714,14 @@
    "version": "2026-10"
   },
   "wikipedia_or_medicine.maxi": {
-   "date": "2026-09-18",
+   "date": "2026-12-17",
    "dest": "zim",
    "files": [
     {
-     "filename": "wikipedia_or_medicine_maxi_2026-09.zim",
-     "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_or_medicine_maxi_2026-09.zim.sha256",
-     "size": 48951296,
-     "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_or_medicine_maxi_2026-09.zim"
+     "filename": "wikipedia_or_medicine_maxi_2026-12.zim",
+     "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_or_medicine_maxi_2026-12.zim.sha256",
+     "size": 50734435,
+     "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_or_medicine_maxi_2026-12.zim"
     }
    ],
    "kind": "zim",
@@ -733,7 +733,7 @@
    ],
    "tier": "seed",
    "title": "ମେଡିକାଲ ଉଇକିପିଡିଆ",
-   "version": "2026-09"
+   "version": "2026-12"
   },
   "wikipedia_pa_medicine.maxi": {
    "date": "2026-10-16",
@@ -742,7 +742,7 @@
     {
      "filename": "wikipedia_pa_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_pa_medicine_maxi_2026-10.zim.sha256",
-     "size": 13878272,
+     "size": 13877745,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_pa_medicine_maxi_2026-10.zim"
     }
    ],
@@ -764,7 +764,7 @@
     {
      "filename": "wikipedia_pt_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_pt_medicine_maxi_2026-10.zim.sha256",
-     "size": 294412288,
+     "size": 294411815,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_pt_medicine_maxi_2026-10.zim"
     }
    ],
@@ -786,7 +786,7 @@
     {
      "filename": "wikipedia_ru_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_ru_medicine_maxi_2026-10.zim.sha256",
-     "size": 320864256,
+     "size": 320864170,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_ru_medicine_maxi_2026-10.zim"
     }
    ],
@@ -808,7 +808,7 @@
     {
      "filename": "wikipedia_ta_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_ta_medicine_maxi_2026-10.zim.sha256",
-     "size": 73483264,
+     "size": 73482621,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_ta_medicine_maxi_2026-10.zim"
     }
    ],
@@ -830,7 +830,7 @@
     {
      "filename": "wikipedia_te_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_te_medicine_maxi_2026-10.zim.sha256",
-     "size": 48909312,
+     "size": 48908558,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_te_medicine_maxi_2026-10.zim"
     }
    ],
@@ -852,7 +852,7 @@
     {
      "filename": "wikipedia_uk_medicine_maxi_2026-07.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_uk_medicine_maxi_2026-07.zim.sha256",
-     "size": 422929408,
+     "size": 422928508,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_uk_medicine_maxi_2026-07.zim"
     }
    ],
@@ -874,7 +874,7 @@
     {
      "filename": "wikipedia_ur_medicine_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_ur_medicine_maxi_2026-10.zim.sha256",
-     "size": 40235008,
+     "size": 40234154,
      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_ur_medicine_maxi_2026-10.zim"
     }
    ],
@@ -890,14 +890,14 @@
    "version": "2026-10"
   },
   "wikipedia_zh_medicine.maxi": {
-   "date": "2026-09-13",
+   "date": "2026-12-12",
    "dest": "zim",
    "files": [
     {
-     "filename": "wikipedia_zh_medicine_maxi_2026-09.zim",
-     "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_zh_medicine_maxi_2026-09.zim.sha256",
-     "size": 398633984,
-     "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_zh_medicine_maxi_2026-09.zim"
+     "filename": "wikipedia_zh_medicine_maxi_2026-12.zim",
+     "sha256_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_zh_medicine_maxi_2026-12.zim.sha256",
+     "size": 458712933,
+     "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_zh_medicine_maxi_2026-12.zim"
     }
    ],
    "kind": "zim",
@@ -909,7 +909,7 @@
    ],
    "tier": "seed",
    "title": "醫學維基百科",
-   "version": "2026-09"
+   "version": "2026-12"
   },
   "wikivet.net_en_all.maxi": {
    "date": "2026-07-09",
@@ -918,7 +918,7 @@
     {
      "filename": "wikivet.net_en_all_maxi_2026-07a.zim",
      "sha256_url": "https://download.kiwix.org/zim/other/wikivet.net_en_all_maxi_2026-07a.zim.sha256",
-     "size": 56980480,
+     "size": 56980345,
      "url": "https://download.kiwix.org/zim/other/wikivet.net_en_all_maxi_2026-07a.zim"
     }
    ],
@@ -938,7 +938,7 @@
     {
      "filename": "wwwnc.cdc.gov_en_all_2024-11.zim",
      "sha256_url": "https://download.kiwix.org/zim/zimit/wwwnc.cdc.gov_en_all_2024-11.zim.sha256",
-     "size": 178327552,
+     "size": 178326622,
      "url": "https://download.kiwix.org/zim/zimit/wwwnc.cdc.gov_en_all_2024-11.zim"
     }
    ],
@@ -960,7 +960,7 @@
     {
      "filename": "zimgit-medicine_en_2024-08.zim",
      "sha256_url": "https://download.kiwix.org/zim/other/zimgit-medicine_en_2024-08.zim.sha256",
-     "size": 70179840,
+     "size": 70179585,
      "url": "https://download.kiwix.org/zim/other/zimgit-medicine_en_2024-08.zim"
     }
    ],

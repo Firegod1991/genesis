@@ -28,7 +28,7 @@
     {
      "filename": "folgerpedia.folger.edu_en_all_2026-03.zim",
      "sha256_url": "https://download.kiwix.org/zim/other/folgerpedia.folger.edu_en_all_2026-03.zim.sha256",
-     "size": 4201535488,
+     "size": 4201535155,
      "url": "https://download.kiwix.org/zim/other/folgerpedia.folger.edu_en_all_2026-03.zim"
     }
    ],
@@ -49,7 +49,7 @@
     {
      "filename": "gutenberg_af_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_af_all_2026-11a.zim.sha256",
-     "size": 40877056,
+     "size": 40876086,
      "url": "https://download.kiwix.org/zim/books/gutenberg_af_all_2026-11a.zim"
     }
    ],
@@ -71,7 +71,7 @@
     {
      "filename": "gutenberg_ale_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_ale_all_2026-11a.zim.sha256",
-     "size": 11625472,
+     "size": 11624753,
      "url": "https://download.kiwix.org/zim/books/gutenberg_ale_all_2026-11a.zim"
     }
    ],
@@ -93,7 +93,7 @@
     {
      "filename": "gutenberg_ang_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_ang_all_2026-11a.zim.sha256",
-     "size": 15774720,
+     "size": 15774654,
      "url": "https://download.kiwix.org/zim/books/gutenberg_ang_all_2026-11a.zim"
     }
    ],
@@ -115,7 +115,7 @@
     {
      "filename": "gutenberg_ar_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_ar_all_2026-11a.zim.sha256",
-     "size": 11525120,
+     "size": 11524254,
      "url": "https://download.kiwix.org/zim/books/gutenberg_ar_all_2026-11a.zim"
     }
    ],
@@ -137,7 +137,7 @@
     {
      "filename": "gutenberg_arp_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_arp_all_2026-11a.zim.sha256",
-     "size": 11963392,
+     "size": 11962467,
      "url": "https://download.kiwix.org/zim/books/gutenberg_arp_all_2026-11a.zim"
     }
    ],
@@ -159,7 +159,7 @@
     {
      "filename": "gutenberg_bg_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_bg_all_2026-11a.zim.sha256",
-     "size": 12834816,
+     "size": 12834285,
      "url": "https://download.kiwix.org/zim/books/gutenberg_bg_all_2026-11a.zim"
     }
    ],
@@ -181,7 +181,7 @@
     {
      "filename": "gutenberg_bgs_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_bgs_all_2026-11a.zim.sha256",
-     "size": 11823104,
+     "size": 11822227,
      "url": "https://download.kiwix.org/zim/books/gutenberg_bgs_all_2026-11a.zim"
     }
    ],
@@ -203,7 +203,7 @@
     {
      "filename": "gutenberg_br_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_br_all_2026-11a.zim.sha256",
-     "size": 12062720,
+     "size": 12062700,
      "url": "https://download.kiwix.org/zim/books/gutenberg_br_all_2026-11a.zim"
     }
    ],
@@ -225,7 +225,7 @@
     {
      "filename": "gutenberg_brx_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_brx_all_2026-11a.zim.sha256",
-     "size": 16369664,
+     "size": 16369465,
      "url": "https://download.kiwix.org/zim/books/gutenberg_brx_all_2026-11a.zim"
     }
    ],
@@ -247,7 +247,7 @@
     {
      "filename": "gutenberg_ca_all_2026-11c.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_ca_all_2026-11c.zim.sha256",
-     "size": 46427136,
+     "size": 46426281,
      "url": "https://download.kiwix.org/zim/books/gutenberg_ca_all_2026-11c.zim"
     }
    ],
@@ -269,7 +269,7 @@
     {
      "filename": "gutenberg_ceb_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_ceb_all_2026-11a.zim.sha256",
-     "size": 12924928,
+     "size": 12924688,
      "url": "https://download.kiwix.org/zim/books/gutenberg_ceb_all_2026-11a.zim"
     }
    ],
@@ -291,7 +291,7 @@
     {
      "filename": "gutenberg_cs_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_cs_all_2026-11a.zim.sha256",
-     "size": 18544640,
+     "size": 18544337,
      "url": "https://download.kiwix.org/zim/books/gutenberg_cs_all_2026-11a.zim"
     }
    ],
@@ -313,7 +313,7 @@
     {
      "filename": "gutenberg_csb_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_csb_all_2026-11a.zim.sha256",
-     "size": 11668480,
+     "size": 11667655,
      "url": "https://download.kiwix.org/zim/books/gutenberg_csb_all_2026-11a.zim"
     }
    ],
@@ -335,7 +335,7 @@
     {
      "filename": "gutenberg_cy_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_cy_all_2026-11a.zim.sha256",
-     "size": 49155072,
+     "size": 49154255,
      "url": "https://download.kiwix.org/zim/books/gutenberg_cy_all_2026-11a.zim"
     }
    ],
@@ -357,7 +357,7 @@
     {
      "filename": "gutenberg_da_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_da_all_2026-11a.zim.sha256",
-     "size": 69305344,
+     "size": 69304755,
      "url": "https://download.kiwix.org/zim/books/gutenberg_da_all_2026-11a.zim"
     }
    ],
@@ -379,7 +379,7 @@
     {
      "filename": "gutenberg_de_all_2026-11e.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_de_all_2026-11e.zim.sha256",
-     "size": 7340707840,
+     "size": 7340707701,
      "url": "https://download.kiwix.org/zim/books/gutenberg_de_all_2026-11e.zim"
     }
    ],
@@ -401,7 +401,7 @@
     {
      "filename": "gutenberg_el_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_el_all_2026-11a.zim.sha256",
-     "size": 118660096,
+     "size": 118659859,
      "url": "https://download.kiwix.org/zim/books/gutenberg_el_all_2026-11a.zim"
     }
    ],
@@ -423,7 +423,7 @@
     {
      "filename": "gutenberg_en_all_2025-11.zim",
      "sha256_url": "https://download.kiwix.org/zim/gutenberg/gutenberg_en_all_2025-11.zim.sha256",
-     "size": 221251591168,
+     "size": 221251590584,
      "url": "https://download.kiwix.org/zim/gutenberg/gutenberg_en_all_2025-11.zim"
     }
    ],
@@ -444,7 +444,7 @@
     {
      "filename": "gutenberg_en_lcc-a_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-a_2026-11a.zim.sha256",
-     "size": 9673135104,
+     "size": 9673134563,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-a_2026-11a.zim"
     }
    ],
@@ -466,7 +466,7 @@
     {
      "filename": "gutenberg_en_lcc-b_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-b_2026-11a.zim.sha256",
-     "size": 5416889344,
+     "size": 5416888340,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-b_2026-11a.zim"
     }
    ],
@@ -488,7 +488,7 @@
     {
      "filename": "gutenberg_en_lcc-cdef_2026-11b.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-cdef_2026-11b.zim.sha256",
-     "size": 46939635712,
+     "size": 46939635595,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-cdef_2026-11b.zim"
     }
    ],
@@ -515,7 +515,7 @@
     {
      "filename": "gutenberg_en_lcc-f_2026-03.zim",
      "sha256_url": "https://download.kiwix.org/zim/gutenberg/gutenberg_en_lcc-f_2026-03.zim.sha256",
-     "size": 9888134144,
+     "size": 9888133170,
      "url": "https://download.kiwix.org/zim/gutenberg/gutenberg_en_lcc-f_2026-03.zim"
     }
    ],
@@ -537,7 +537,7 @@
     {
      "filename": "gutenberg_en_lcc-g_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-g_2026-11a.zim.sha256",
-     "size": 6258953216,
+     "size": 6258952579,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-g_2026-11a.zim"
     }
    ],
@@ -559,7 +559,7 @@
     {
      "filename": "gutenberg_en_lcc-h_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-h_2026-11a.zim.sha256",
-     "size": 4062749696,
+     "size": 4062748745,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-h_2026-11a.zim"
     }
    ],
@@ -581,7 +581,7 @@
     {
      "filename": "gutenberg_en_lcc-j_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-j_2026-11a.zim.sha256",
-     "size": 478050304,
+     "size": 478049660,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-j_2026-11a.zim"
     }
    ],
@@ -603,7 +603,7 @@
     {
      "filename": "gutenberg_en_lcc-k_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-k_2026-11a.zim.sha256",
-     "size": 218300416,
+     "size": 218299710,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-k_2026-11a.zim"
     }
    ],
@@ -625,7 +625,7 @@
     {
      "filename": "gutenberg_en_lcc-l_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-l_2026-11a.zim.sha256",
-     "size": 451155968,
+     "size": 451155530,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-l_2026-11a.zim"
     }
    ],
@@ -647,7 +647,7 @@
     {
      "filename": "gutenberg_en_lcc-m_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-m_2026-11a.zim.sha256",
-     "size": 3688970240,
+     "size": 3688969272,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-m_2026-11a.zim"
     }
    ],
@@ -669,7 +669,7 @@
     {
      "filename": "gutenberg_en_lcc-n_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-n_2026-11a.zim.sha256",
-     "size": 16709753856,
+     "size": 16709753615,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-n_2026-11a.zim"
     }
    ],
@@ -691,7 +691,7 @@
     {
      "filename": "gutenberg_en_lcc-p_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-p_2026-11a.zim.sha256",
-     "size": 40686592,
+     "size": 40686240,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-p_2026-11a.zim"
     }
    ],
@@ -713,7 +713,7 @@
     {
      "filename": "gutenberg_en_lcc-pa_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pa_2026-11a.zim.sha256",
-     "size": 503474176,
+     "size": 503473926,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pa_2026-11a.zim"
     }
    ],
@@ -735,7 +735,7 @@
     {
      "filename": "gutenberg_en_lcc-pb_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pb_2026-11a.zim.sha256",
-     "size": 61661184,
+     "size": 61660865,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pb_2026-11a.zim"
     }
    ],
@@ -757,7 +757,7 @@
     {
      "filename": "gutenberg_en_lcc-pc_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pc_2026-11a.zim.sha256",
-     "size": 124631040,
+     "size": 124630578,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pc_2026-11a.zim"
     }
    ],
@@ -779,7 +779,7 @@
     {
      "filename": "gutenberg_en_lcc-pd_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pd_2026-11a.zim.sha256",
-     "size": 20763648,
+     "size": 20763448,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pd_2026-11a.zim"
     }
    ],
@@ -801,7 +801,7 @@
     {
      "filename": "gutenberg_en_lcc-pe_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pe_2026-11a.zim.sha256",
-     "size": 620291072,
+     "size": 620290834,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pe_2026-11a.zim"
     }
    ],
@@ -823,7 +823,7 @@
     {
      "filename": "gutenberg_en_lcc-pf_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pf_2026-11a.zim.sha256",
-     "size": 21098496,
+     "size": 21098055,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pf_2026-11a.zim"
     }
    ],
@@ -845,7 +845,7 @@
     {
      "filename": "gutenberg_en_lcc-pg_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pg_2026-11a.zim.sha256",
-     "size": 222789632,
+     "size": 222788687,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pg_2026-11a.zim"
     }
    ],
@@ -867,7 +867,7 @@
     {
      "filename": "gutenberg_en_lcc-ph_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-ph_2026-11a.zim.sha256",
-     "size": 49537024,
+     "size": 49536387,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-ph_2026-11a.zim"
     }
    ],
@@ -889,7 +889,7 @@
     {
      "filename": "gutenberg_en_lcc-pj_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pj_2026-11a.zim.sha256",
-     "size": 210635776,
+     "size": 210635632,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pj_2026-11a.zim"
     }
    ],
@@ -911,7 +911,7 @@
     {
      "filename": "gutenberg_en_lcc-pk_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pk_2026-11a.zim.sha256",
-     "size": 77867008,
+     "size": 77866500,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pk_2026-11a.zim"
     }
    ],
@@ -933,7 +933,7 @@
     {
      "filename": "gutenberg_en_lcc-pl_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pl_2026-11a.zim.sha256",
-     "size": 100070400,
+     "size": 100069926,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pl_2026-11a.zim"
     }
    ],
@@ -955,7 +955,7 @@
     {
      "filename": "gutenberg_en_lcc-pm_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pm_2026-11a.zim.sha256",
-     "size": 46120960,
+     "size": 46120620,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pm_2026-11a.zim"
     }
    ],
@@ -977,7 +977,7 @@
     {
      "filename": "gutenberg_en_lcc-pn_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pn_2026-11a.zim.sha256",
-     "size": 3056210944,
+     "size": 3056210576,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pn_2026-11a.zim"
     }
    ],
@@ -999,7 +999,7 @@
     {
      "filename": "gutenberg_en_lcc-pq_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pq_2026-11a.zim.sha256",
-     "size": 2809449472,
+     "size": 2809448958,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pq_2026-11a.zim"
     }
    ],
@@ -1021,7 +1021,7 @@
     {
      "filename": "gutenberg_en_lcc-pr_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pr_2026-11a.zim.sha256",
-     "size": 12958725120,
+     "size": 12958725072,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pr_2026-11a.zim"
     }
    ],
@@ -1043,7 +1043,7 @@
     {
      "filename": "gutenberg_en_lcc-ps_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-ps_2026-11a.zim.sha256",
-     "size": 11588012032,
+     "size": 11588011665,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-ps_2026-11a.zim"
     }
    ],
@@ -1065,7 +1065,7 @@
     {
      "filename": "gutenberg_en_lcc-pt_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pt_2026-11a.zim.sha256",
-     "size": 647008256,
+     "size": 647007234,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pt_2026-11a.zim"
     }
    ],
@@ -1087,7 +1087,7 @@
     {
      "filename": "gutenberg_en_lcc-pz_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pz_2026-11a.zim.sha256",
-     "size": 14537395200,
+     "size": 14537394839,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-pz_2026-11a.zim"
     }
    ],
@@ -1109,7 +1109,7 @@
     {
      "filename": "gutenberg_en_lcc-q_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-q_2026-11a.zim.sha256",
-     "size": 12882717696,
+     "size": 12882717578,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-q_2026-11a.zim"
     }
    ],
@@ -1131,7 +1131,7 @@
     {
      "filename": "gutenberg_en_lcc-r_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-r_2026-11a.zim.sha256",
-     "size": 1533202432,
+     "size": 1533201598,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-r_2026-11a.zim"
     }
    ],
@@ -1153,7 +1153,7 @@
     {
      "filename": "gutenberg_en_lcc-s_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-s_2026-11a.zim.sha256",
-     "size": 3422461952,
+     "size": 3422461894,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-s_2026-11a.zim"
     }
    ],
@@ -1175,7 +1175,7 @@
     {
      "filename": "gutenberg_en_lcc-t_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-t_2026-11a.zim.sha256",
-     "size": 9565649920,
+     "size": 9565649307,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-t_2026-11a.zim"
     }
    ],
@@ -1197,7 +1197,7 @@
     {
      "filename": "gutenberg_en_lcc-u_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-u_2026-11a.zim.sha256",
-     "size": 906354688,
+     "size": 906354655,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-u_2026-11a.zim"
     }
    ],
@@ -1219,7 +1219,7 @@
     {
      "filename": "gutenberg_en_lcc-v_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-v_2026-11a.zim.sha256",
-     "size": 811744256,
+     "size": 811744193,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-v_2026-11a.zim"
     }
    ],
@@ -1241,7 +1241,7 @@
     {
      "filename": "gutenberg_en_lcc-z_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-z_2026-11a.zim.sha256",
-     "size": 2505925632,
+     "size": 2505925318,
      "url": "https://download.kiwix.org/zim/books/gutenberg_en_lcc-z_2026-11a.zim"
     }
    ],
@@ -1263,7 +1263,7 @@
     {
      "filename": "gutenberg_enm_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_enm_all_2026-11a.zim.sha256",
-     "size": 15282176,
+     "size": 15282043,
      "url": "https://download.kiwix.org/zim/books/gutenberg_enm_all_2026-11a.zim"
     }
    ],
@@ -1285,7 +1285,7 @@
     {
      "filename": "gutenberg_eo_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_eo_all_2026-11a.zim.sha256",
-     "size": 85033984,
+     "size": 85033345,
      "url": "https://download.kiwix.org/zim/books/gutenberg_eo_all_2026-11a.zim"
     }
    ],
@@ -1307,7 +1307,7 @@
     {
      "filename": "gutenberg_es_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_es_all_2026-11a.zim.sha256",
-     "size": 1490973696,
+     "size": 1490972963,
      "url": "https://download.kiwix.org/zim/books/gutenberg_es_all_2026-11a.zim"
     }
    ],
@@ -1329,7 +1329,7 @@
     {
      "filename": "gutenberg_et_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_et_all_2026-11a.zim.sha256",
-     "size": 11585536,
+     "size": 11584848,
      "url": "https://download.kiwix.org/zim/books/gutenberg_et_all_2026-11a.zim"
     }
    ],
@@ -1351,7 +1351,7 @@
     {
      "filename": "gutenberg_fa_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_fa_all_2026-11a.zim.sha256",
-     "size": 11849728,
+     "size": 11849635,
      "url": "https://download.kiwix.org/zim/books/gutenberg_fa_all_2026-11a.zim"
     }
    ],
@@ -1373,7 +1373,7 @@
     {
      "filename": "gutenberg_fi_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_fi_all_2026-11a.zim.sha256",
-     "size": 1459584000,
+     "size": 1459583466,
      "url": "https://download.kiwix.org/zim/books/gutenberg_fi_all_2026-11a.zim"
     }
    ],
@@ -1395,7 +1395,7 @@
     {
      "filename": "gutenberg_fr_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_fr_all_2026-11a.zim.sha256",
-     "size": 8446413824,
+     "size": 8446413730,
      "url": "https://download.kiwix.org/zim/books/gutenberg_fr_all_2026-11a.zim"
     }
    ],
@@ -1417,7 +1417,7 @@
     {
      "filename": "gutenberg_fur_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_fur_all_2026-11a.zim.sha256",
-     "size": 14531584,
+     "size": 14531374,
      "url": "https://download.kiwix.org/zim/books/gutenberg_fur_all_2026-11a.zim"
     }
    ],
@@ -1439,7 +1439,7 @@
     {
      "filename": "gutenberg_fy_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_fy_all_2026-11a.zim.sha256",
-     "size": 60059648,
+     "size": 60059199,
      "url": "https://download.kiwix.org/zim/books/gutenberg_fy_all_2026-11a.zim"
     }
    ],
@@ -1461,7 +1461,7 @@
     {
      "filename": "gutenberg_ga_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_ga_all_2026-11a.zim.sha256",
-     "size": 20525056,
+     "size": 20524780,
      "url": "https://download.kiwix.org/zim/books/gutenberg_ga_all_2026-11a.zim"
     }
    ],
@@ -1483,7 +1483,7 @@
     {
      "filename": "gutenberg_gl_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_gl_all_2026-11a.zim.sha256",
-     "size": 12935168,
+     "size": 12934809,
      "url": "https://download.kiwix.org/zim/books/gutenberg_gl_all_2026-11a.zim"
     }
    ],
@@ -1505,7 +1505,7 @@
     {
      "filename": "gutenberg_gla_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_gla_all_2026-11a.zim.sha256",
-     "size": 12949504,
+     "size": 12949429,
      "url": "https://download.kiwix.org/zim/books/gutenberg_gla_all_2026-11a.zim"
     }
    ],
@@ -1527,7 +1527,7 @@
     {
      "filename": "gutenberg_grc_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_grc_all_2026-11a.zim.sha256",
-     "size": 14650368,
+     "size": 14649573,
      "url": "https://download.kiwix.org/zim/books/gutenberg_grc_all_2026-11a.zim"
     }
    ],
@@ -1549,7 +1549,7 @@
     {
      "filename": "gutenberg_he_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_he_all_2026-11a.zim.sha256",
-     "size": 14258176,
+     "size": 14257302,
      "url": "https://download.kiwix.org/zim/books/gutenberg_he_all_2026-11a.zim"
     }
    ],
@@ -1571,7 +1571,7 @@
     {
      "filename": "gutenberg_hu_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_hu_all_2026-11a.zim.sha256",
-     "size": 935463936,
+     "size": 935463126,
      "url": "https://download.kiwix.org/zim/books/gutenberg_hu_all_2026-11a.zim"
     }
    ],
@@ -1593,7 +1593,7 @@
     {
      "filename": "gutenberg_ia_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_ia_all_2026-11a.zim.sha256",
-     "size": 11651072,
+     "size": 11650731,
      "url": "https://download.kiwix.org/zim/books/gutenberg_ia_all_2026-11a.zim"
     }
    ],
@@ -1615,7 +1615,7 @@
     {
      "filename": "gutenberg_ilo_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_ilo_all_2026-11a.zim.sha256",
-     "size": 12558336,
+     "size": 12557719,
      "url": "https://download.kiwix.org/zim/books/gutenberg_ilo_all_2026-11a.zim"
     }
    ],
@@ -1637,7 +1637,7 @@
     {
      "filename": "gutenberg_is_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_is_all_2026-11a.zim.sha256",
-     "size": 16316416,
+     "size": 16316195,
      "url": "https://download.kiwix.org/zim/books/gutenberg_is_all_2026-11a.zim"
     }
    ],
@@ -1659,7 +1659,7 @@
     {
      "filename": "gutenberg_it_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_it_all_2026-11a.zim.sha256",
-     "size": 866308096,
+     "size": 866307636,
      "url": "https://download.kiwix.org/zim/books/gutenberg_it_all_2026-11a.zim"
     }
    ],
@@ -1681,7 +1681,7 @@
     {
      "filename": "gutenberg_iu_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_iu_all_2026-11a.zim.sha256",
-     "size": 12028928,
+     "size": 12028339,
      "url": "https://download.kiwix.org/zim/books/gutenberg_iu_all_2026-11a.zim"
     }
    ],
@@ -1703,7 +1703,7 @@
     {
      "filename": "gutenberg_ja_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_ja_all_2026-11a.zim.sha256",
-     "size": 20808704,
+     "size": 20808491,
      "url": "https://download.kiwix.org/zim/books/gutenberg_ja_all_2026-11a.zim"
     }
    ],
@@ -1725,7 +1725,7 @@
     {
      "filename": "gutenberg_kha_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_kha_all_2026-11a.zim.sha256",
-     "size": 12023808,
+     "size": 12023160,
      "url": "https://download.kiwix.org/zim/books/gutenberg_kha_all_2026-11a.zim"
     }
    ],
@@ -1747,7 +1747,7 @@
     {
      "filename": "gutenberg_kld_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_kld_all_2026-11a.zim.sha256",
-     "size": 11982848,
+     "size": 11982177,
      "url": "https://download.kiwix.org/zim/books/gutenberg_kld_all_2026-11a.zim"
     }
    ],
@@ -1769,7 +1769,7 @@
     {
      "filename": "gutenberg_ko_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_ko_all_2026-11a.zim.sha256",
-     "size": 11703296,
+     "size": 11702507,
      "url": "https://download.kiwix.org/zim/books/gutenberg_ko_all_2026-11a.zim"
     }
    ],
@@ -1791,7 +1791,7 @@
     {
      "filename": "gutenberg_la_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_la_all_2026-11a.zim.sha256",
-     "size": 154555392,
+     "size": 154554758,
      "url": "https://download.kiwix.org/zim/books/gutenberg_la_all_2026-11a.zim"
     }
    ],
@@ -1813,7 +1813,7 @@
     {
      "filename": "gutenberg_mi_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_mi_all_2026-11a.zim.sha256",
-     "size": 12155904,
+     "size": 12155402,
      "url": "https://download.kiwix.org/zim/books/gutenberg_mi_all_2026-11a.zim"
     }
    ],
@@ -1835,7 +1835,7 @@
     {
      "filename": "gutenberg_nah_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_nah_all_2026-11a.zim.sha256",
-     "size": 15773696,
+     "size": 15773066,
      "url": "https://download.kiwix.org/zim/books/gutenberg_nah_all_2026-11a.zim"
     }
    ],
@@ -1857,7 +1857,7 @@
     {
      "filename": "gutenberg_nap_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_nap_all_2026-11a.zim.sha256",
-     "size": 11975680,
+     "size": 11974767,
      "url": "https://download.kiwix.org/zim/books/gutenberg_nap_all_2026-11a.zim"
     }
    ],
@@ -1879,7 +1879,7 @@
     {
      "filename": "gutenberg_nav_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_nav_all_2026-11a.zim.sha256",
-     "size": 14846976,
+     "size": 14846447,
      "url": "https://download.kiwix.org/zim/books/gutenberg_nav_all_2026-11a.zim"
     }
    ],
@@ -1901,7 +1901,7 @@
     {
      "filename": "gutenberg_nl_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_nl_all_2026-11a.zim.sha256",
-     "size": 4094707712,
+     "size": 4094707091,
      "url": "https://download.kiwix.org/zim/books/gutenberg_nl_all_2026-11a.zim"
     }
    ],
@@ -1923,7 +1923,7 @@
     {
      "filename": "gutenberg_no_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_no_all_2026-11a.zim.sha256",
-     "size": 51162112,
+     "size": 51161650,
      "url": "https://download.kiwix.org/zim/books/gutenberg_no_all_2026-11a.zim"
     }
    ],
@@ -1945,7 +1945,7 @@
     {
      "filename": "gutenberg_oc_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_oc_all_2026-11a.zim.sha256",
-     "size": 12771328,
+     "size": 12771164,
      "url": "https://download.kiwix.org/zim/books/gutenberg_oc_all_2026-11a.zim"
     }
    ],
@@ -1967,7 +1967,7 @@
     {
      "filename": "gutenberg_oji_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_oji_all_2026-11a.zim.sha256",
-     "size": 11709440,
+     "size": 11709029,
      "url": "https://download.kiwix.org/zim/books/gutenberg_oji_all_2026-11a.zim"
     }
    ],
@@ -1989,7 +1989,7 @@
     {
      "filename": "gutenberg_pl_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_pl_all_2026-11a.zim.sha256",
-     "size": 26458112,
+     "size": 26458045,
      "url": "https://download.kiwix.org/zim/books/gutenberg_pl_all_2026-11a.zim"
     }
    ],
@@ -2011,7 +2011,7 @@
     {
      "filename": "gutenberg_pt_all_2026-11.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_pt_all_2026-11.zim.sha256",
-     "size": 532426752,
+     "size": 532426419,
      "url": "https://download.kiwix.org/zim/books/gutenberg_pt_all_2026-11.zim"
     }
    ],
@@ -2033,7 +2033,7 @@
     {
      "filename": "gutenberg_rmq_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_rmq_all_2026-11a.zim.sha256",
-     "size": 11664384,
+     "size": 11663581,
      "url": "https://download.kiwix.org/zim/books/gutenberg_rmq_all_2026-11a.zim"
     }
    ],
@@ -2055,7 +2055,7 @@
     {
      "filename": "gutenberg_ro_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_ro_all_2026-11a.zim.sha256",
-     "size": 14900224,
+     "size": 14899349,
      "url": "https://download.kiwix.org/zim/books/gutenberg_ro_all_2026-11a.zim"
     }
    ],
@@ -2077,7 +2077,7 @@
     {
      "filename": "gutenberg_ru_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_ru_all_2026-11a.zim.sha256",
-     "size": 15877120,
+     "size": 15876712,
      "url": "https://download.kiwix.org/zim/books/gutenberg_ru_all_2026-11a.zim"
     }
    ],
@@ -2099,7 +2099,7 @@
     {
      "filename": "gutenberg_sa_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_sa_all_2026-11a.zim.sha256",
-     "size": 11560960,
+     "size": 11560618,
      "url": "https://download.kiwix.org/zim/books/gutenberg_sa_all_2026-11a.zim"
     }
    ],
@@ -2121,7 +2121,7 @@
     {
      "filename": "gutenberg_sl_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_sl_all_2026-11a.zim.sha256",
-     "size": 14684160,
+     "size": 14683185,
      "url": "https://download.kiwix.org/zim/books/gutenberg_sl_all_2026-11a.zim"
     }
    ],
@@ -2143,7 +2143,7 @@
     {
      "filename": "gutenberg_sr_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_sr_all_2026-11a.zim.sha256",
-     "size": 12802048,
+     "size": 12801240,
      "url": "https://download.kiwix.org/zim/books/gutenberg_sr_all_2026-11a.zim"
     }
    ],
@@ -2165,7 +2165,7 @@
     {
      "filename": "gutenberg_sv_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_sv_all_2026-11a.zim.sha256",
-     "size": 283909120,
+     "size": 283908827,
      "url": "https://download.kiwix.org/zim/books/gutenberg_sv_all_2026-11a.zim"
     }
    ],
@@ -2187,7 +2187,7 @@
     {
      "filename": "gutenberg_te_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_te_all_2026-11a.zim.sha256",
-     "size": 16335872,
+     "size": 16335114,
      "url": "https://download.kiwix.org/zim/books/gutenberg_te_all_2026-11a.zim"
     }
    ],
@@ -2209,7 +2209,7 @@
     {
      "filename": "gutenberg_tl_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_tl_all_2026-11a.zim.sha256",
-     "size": 63926272,
+     "size": 63925603,
      "url": "https://download.kiwix.org/zim/books/gutenberg_tl_all_2026-11a.zim"
     }
    ],
@@ -2231,7 +2231,7 @@
     {
      "filename": "gutenberg_zh_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/books/gutenberg_zh_all_2026-11a.zim.sha256",
-     "size": 278715392,
+     "size": 278714453,
      "url": "https://download.kiwix.org/zim/books/gutenberg_zh_all_2026-11a.zim"
     }
    ],
@@ -2247,12 +2247,12 @@
    "version": "2026-11-13"
   },
   "howtocook_zh": {
-   "date": "2026-11-17",
+   "date": "2026-12-28",
    "dest": "library/howtocook",
    "files": [
     {
-     "filename": "HowToCook-58c1b9a.tar.gz",
-     "url": "https://github.com/Anduin2017/HowToCook/archive/58c1b9af7900a9489c340bca39ef94a9a62314b1.tar.gz"
+     "filename": "HowToCook-7263e6e.tar.gz",
+     "url": "https://github.com/Anduin2017/HowToCook/archive/7263e6ed9a0defd0227151532afbd09a5cffa458.tar.gz"
     }
    ],
    "home": "https://github.com/Anduin2017/HowToCook",
@@ -2266,7 +2266,7 @@
    ],
    "tier": "ark",
    "title": "程序员做饭指南 HowToCook (a precise home cooking guide, in Chinese)",
-   "version": "58c1b9a"
+   "version": "7263e6e"
   },
   "mutopiaproject.org_en_all": {
    "date": "2026-11-02",
@@ -2275,7 +2275,7 @@
     {
      "filename": "mutopiaproject.org_en_all_2026-11.zim",
      "sha256_url": "https://download.kiwix.org/zim/zimit/mutopiaproject.org_en_all_2026-11.zim.sha256",
-     "size": 6632491008,
+     "size": 6632490059,
      "url": "https://download.kiwix.org/zim/zimit/mutopiaproject.org_en_all_2026-11.zim"
     }
    ],
@@ -2290,14 +2290,14 @@
    "version": "2026-11"
   },
   "openmusictheory.com_en_all": {
-   "date": "2026-09-11",
+   "date": "2026-12-10",
    "dest": "zim",
    "files": [
     {
-     "filename": "openmusictheory.com_en_all_2026-09.zim",
-     "sha256_url": "https://download.kiwix.org/zim/zimit/openmusictheory.com_en_all_2026-09.zim.sha256",
-     "size": 76967936,
-     "url": "https://download.kiwix.org/zim/zimit/openmusictheory.com_en_all_2026-09.zim"
+     "filename": "openmusictheory.com_en_all_2026-12.zim",
+     "sha256_url": "https://download.kiwix.org/zim/zimit/openmusictheory.com_en_all_2026-12.zim.sha256",
+     "size": 77277571,
+     "url": "https://download.kiwix.org/zim/zimit/openmusictheory.com_en_all_2026-12.zim"
     }
    ],
    "kind": "zim",
@@ -2307,7 +2307,7 @@
    ],
    "tier": "ark",
    "title": "Open Music Theory",
-   "version": "2026-09"
+   "version": "2026-12"
   },
   "wikibooks_af_all.maxi": {
    "date": "2026-10-16",
@@ -2316,7 +2316,7 @@
     {
      "filename": "wikibooks_af_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_af_all_maxi_2026-10.zim.sha256",
-     "size": 1130496,
+     "size": 1129921,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_af_all_maxi_2026-10.zim"
     }
    ],
@@ -2337,7 +2337,7 @@
     {
      "filename": "wikibooks_ar_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ar_all_maxi_2026-10.zim.sha256",
-     "size": 26384384,
+     "size": 26384297,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ar_all_maxi_2026-10.zim"
     }
    ],
@@ -2358,7 +2358,7 @@
     {
      "filename": "wikibooks_az_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_az_all_maxi_2026-10.zim.sha256",
-     "size": 27489280,
+     "size": 27488810,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_az_all_maxi_2026-10.zim"
     }
    ],
@@ -2379,7 +2379,7 @@
     {
      "filename": "wikibooks_ba_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ba_all_maxi_2026-10.zim.sha256",
-     "size": 21326848,
+     "size": 21326294,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ba_all_maxi_2026-10.zim"
     }
    ],
@@ -2400,7 +2400,7 @@
     {
      "filename": "wikibooks_be_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_be_all_maxi_2026-10.zim.sha256",
-     "size": 3031040,
+     "size": 3030608,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_be_all_maxi_2026-10.zim"
     }
    ],
@@ -2421,7 +2421,7 @@
     {
      "filename": "wikibooks_bg_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_bg_all_maxi_2026-10.zim.sha256",
-     "size": 6964224,
+     "size": 6963703,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_bg_all_maxi_2026-10.zim"
     }
    ],
@@ -2442,7 +2442,7 @@
     {
      "filename": "wikibooks_bn_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_bn_all_maxi_2026-10.zim.sha256",
-     "size": 192222208,
+     "size": 192221306,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_bn_all_maxi_2026-10.zim"
     }
    ],
@@ -2463,7 +2463,7 @@
     {
      "filename": "wikibooks_bs_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_bs_all_maxi_2026-10.zim.sha256",
-     "size": 2059264,
+     "size": 2058360,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_bs_all_maxi_2026-10.zim"
     }
    ],
@@ -2484,7 +2484,7 @@
     {
      "filename": "wikibooks_ca_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ca_all_maxi_2026-10.zim.sha256",
-     "size": 63491072,
+     "size": 63490498,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ca_all_maxi_2026-10.zim"
     }
    ],
@@ -2505,7 +2505,7 @@
     {
      "filename": "wikibooks_cs_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_cs_all_maxi_2026-10.zim.sha256",
-     "size": 47153152,
+     "size": 47152489,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_cs_all_maxi_2026-10.zim"
     }
    ],
@@ -2526,7 +2526,7 @@
     {
      "filename": "wikibooks_cv_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_cv_all_maxi_2026-10.zim.sha256",
-     "size": 867328,
+     "size": 866561,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_cv_all_maxi_2026-10.zim"
     }
    ],
@@ -2547,7 +2547,7 @@
     {
      "filename": "wikibooks_cy_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_cy_all_maxi_2026-10.zim.sha256",
-     "size": 1171456,
+     "size": 1171282,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_cy_all_maxi_2026-10.zim"
     }
    ],
@@ -2568,7 +2568,7 @@
     {
      "filename": "wikibooks_da_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_da_all_maxi_2026-10.zim.sha256",
-     "size": 36864000,
+     "size": 36863809,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_da_all_maxi_2026-10.zim"
     }
    ],
@@ -2589,7 +2589,7 @@
     {
      "filename": "wikibooks_de_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_de_all_maxi_2026-10.zim.sha256",
-     "size": 3367022592,
+     "size": 3367022110,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_de_all_maxi_2026-10.zim"
     }
    ],
@@ -2610,7 +2610,7 @@
     {
      "filename": "wikibooks_el_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_el_all_maxi_2026-10.zim.sha256",
-     "size": 21969920,
+     "size": 21969832,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_el_all_maxi_2026-10.zim"
     }
    ],
@@ -2631,7 +2631,7 @@
     {
      "filename": "wikibooks_en_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_en_all_maxi_2026-10.zim.sha256",
-     "size": 4739740672,
+     "size": 4739739728,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_en_all_maxi_2026-10.zim"
     }
    ],
@@ -2652,7 +2652,7 @@
     {
      "filename": "wikibooks_eo_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_eo_all_maxi_2026-10.zim.sha256",
-     "size": 16283648,
+     "size": 16282906,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_eo_all_maxi_2026-10.zim"
     }
    ],
@@ -2673,7 +2673,7 @@
     {
      "filename": "wikibooks_es_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_es_all_maxi_2026-10.zim.sha256",
-     "size": 281408512,
+     "size": 281408291,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_es_all_maxi_2026-10.zim"
     }
    ],
@@ -2694,7 +2694,7 @@
     {
      "filename": "wikibooks_et_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_et_all_maxi_2026-10.zim.sha256",
-     "size": 7910400,
+     "size": 7910063,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_et_all_maxi_2026-10.zim"
     }
    ],
@@ -2715,7 +2715,7 @@
     {
      "filename": "wikibooks_eu_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_eu_all_maxi_2026-10.zim.sha256",
-     "size": 59133952,
+     "size": 59133758,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_eu_all_maxi_2026-10.zim"
     }
    ],
@@ -2736,7 +2736,7 @@
     {
      "filename": "wikibooks_fa_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_fa_all_maxi_2026-10.zim.sha256",
-     "size": 60600320,
+     "size": 60599635,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_fa_all_maxi_2026-10.zim"
     }
    ],
@@ -2757,7 +2757,7 @@
     {
      "filename": "wikibooks_fi_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_fi_all_maxi_2026-10.zim.sha256",
-     "size": 65833984,
+     "size": 65833069,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_fi_all_maxi_2026-10.zim"
     }
    ],
@@ -2778,7 +2778,7 @@
     {
      "filename": "wikibooks_fr_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_fr_all_maxi_2026-10.zim.sha256",
-     "size": 1151934464,
+     "size": 1151934271,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_fr_all_maxi_2026-10.zim"
     }
    ],
@@ -2799,7 +2799,7 @@
     {
      "filename": "wikibooks_fy_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_fy_all_maxi_2026-10.zim.sha256",
-     "size": 1709056,
+     "size": 1708876,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_fy_all_maxi_2026-10.zim"
     }
    ],
@@ -2820,7 +2820,7 @@
     {
      "filename": "wikibooks_gl_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_gl_all_maxi_2026-10.zim.sha256",
-     "size": 11906048,
+     "size": 11906029,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_gl_all_maxi_2026-10.zim"
     }
    ],
@@ -2841,7 +2841,7 @@
     {
      "filename": "wikibooks_he_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_he_all_maxi_2026-10.zim.sha256",
-     "size": 68503552,
+     "size": 68503150,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_he_all_maxi_2026-10.zim"
     }
    ],
@@ -2862,7 +2862,7 @@
     {
      "filename": "wikibooks_hi_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_hi_all_maxi_2026-10.zim.sha256",
-     "size": 23330816,
+     "size": 23330614,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_hi_all_maxi_2026-10.zim"
     }
    ],
@@ -2883,7 +2883,7 @@
     {
      "filename": "wikibooks_hr_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_hr_all_maxi_2026-10.zim.sha256",
-     "size": 9398272,
+     "size": 9398130,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_hr_all_maxi_2026-10.zim"
     }
    ],
@@ -2904,7 +2904,7 @@
     {
      "filename": "wikibooks_hu_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_hu_all_maxi_2026-10.zim.sha256",
-     "size": 471053312,
+     "size": 471053146,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_hu_all_maxi_2026-10.zim"
     }
    ],
@@ -2925,7 +2925,7 @@
     {
      "filename": "wikibooks_hy_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_hy_all_maxi_2026-10.zim.sha256",
-     "size": 3857408,
+     "size": 3857267,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_hy_all_maxi_2026-10.zim"
     }
    ],
@@ -2946,7 +2946,7 @@
     {
      "filename": "wikibooks_ia_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ia_all_maxi_2026-10.zim.sha256",
-     "size": 5255168,
+     "size": 5254233,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ia_all_maxi_2026-10.zim"
     }
    ],
@@ -2967,7 +2967,7 @@
     {
      "filename": "wikibooks_id_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_id_all_maxi_2026-10.zim.sha256",
-     "size": 125954048,
+     "size": 125954024,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_id_all_maxi_2026-10.zim"
     }
    ],
@@ -2988,7 +2988,7 @@
     {
      "filename": "wikibooks_is_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_is_all_maxi_2026-10.zim.sha256",
-     "size": 24187904,
+     "size": 24187129,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_is_all_maxi_2026-10.zim"
     }
    ],
@@ -3009,7 +3009,7 @@
     {
      "filename": "wikibooks_it_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_it_all_maxi_2026-10.zim.sha256",
-     "size": 2007337984,
+     "size": 2007337009,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_it_all_maxi_2026-10.zim"
     }
    ],
@@ -3030,7 +3030,7 @@
     {
      "filename": "wikibooks_ja_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ja_all_maxi_2026-10.zim.sha256",
-     "size": 189999104,
+     "size": 189998983,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ja_all_maxi_2026-10.zim"
     }
    ],
@@ -3051,7 +3051,7 @@
     {
      "filename": "wikibooks_ka_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ka_all_maxi_2026-10.zim.sha256",
-     "size": 30633984,
+     "size": 30633470,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ka_all_maxi_2026-10.zim"
     }
    ],
@@ -3072,7 +3072,7 @@
     {
      "filename": "wikibooks_kk_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_kk_all_maxi_2026-10.zim.sha256",
-     "size": 6134784,
+     "size": 6134730,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_kk_all_maxi_2026-10.zim"
     }
    ],
@@ -3093,7 +3093,7 @@
     {
      "filename": "wikibooks_km_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_km_all_maxi_2026-10.zim.sha256",
-     "size": 12483584,
+     "size": 12483447,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_km_all_maxi_2026-10.zim"
     }
    ],
@@ -3114,7 +3114,7 @@
     {
      "filename": "wikibooks_ko_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ko_all_maxi_2026-10.zim.sha256",
-     "size": 18349056,
+     "size": 18348768,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ko_all_maxi_2026-10.zim"
     }
    ],
@@ -3135,7 +3135,7 @@
     {
      "filename": "wikibooks_ku_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ku_all_maxi_2026-10.zim.sha256",
-     "size": 4008960,
+     "size": 4008551,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ku_all_maxi_2026-10.zim"
     }
    ],
@@ -3156,7 +3156,7 @@
     {
      "filename": "wikibooks_ky_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ky_all_maxi_2026-10.zim.sha256",
-     "size": 706560,
+     "size": 706552,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ky_all_maxi_2026-10.zim"
     }
    ],
@@ -3177,7 +3177,7 @@
     {
      "filename": "wikibooks_la_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_la_all_maxi_2026-10.zim.sha256",
-     "size": 4251648,
+     "size": 4251061,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_la_all_maxi_2026-10.zim"
     }
    ],
@@ -3198,7 +3198,7 @@
     {
      "filename": "wikibooks_li_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_li_all_maxi_2026-10.zim.sha256",
-     "size": 1065984,
+     "size": 1065126,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_li_all_maxi_2026-10.zim"
     }
    ],
@@ -3219,7 +3219,7 @@
     {
      "filename": "wikibooks_lt_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_lt_all_maxi_2026-10.zim.sha256",
-     "size": 22574080,
+     "size": 22573506,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_lt_all_maxi_2026-10.zim"
     }
    ],
@@ -3240,7 +3240,7 @@
     {
      "filename": "wikibooks_mg_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_mg_all_maxi_2026-10.zim.sha256",
-     "size": 1193984,
+     "size": 1193544,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_mg_all_maxi_2026-10.zim"
     }
    ],
@@ -3261,7 +3261,7 @@
     {
      "filename": "wikibooks_mk_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_mk_all_maxi_2026-10.zim.sha256",
-     "size": 1675264,
+     "size": 1674519,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_mk_all_maxi_2026-10.zim"
     }
    ],
@@ -3282,7 +3282,7 @@
     {
      "filename": "wikibooks_ml_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ml_all_maxi_2026-10.zim.sha256",
-     "size": 3244032,
+     "size": 3243494,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ml_all_maxi_2026-10.zim"
     }
    ],
@@ -3303,7 +3303,7 @@
     {
      "filename": "wikibooks_mr_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_mr_all_maxi_2026-10.zim.sha256",
-     "size": 15755264,
+     "size": 15755182,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_mr_all_maxi_2026-10.zim"
     }
    ],
@@ -3324,7 +3324,7 @@
     {
      "filename": "wikibooks_ms_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ms_all_maxi_2026-10.zim.sha256",
-     "size": 8453120,
+     "size": 8452559,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ms_all_maxi_2026-10.zim"
     }
    ],
@@ -3345,7 +3345,7 @@
     {
      "filename": "wikibooks_nb_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_nb_all_maxi_2026-10.zim.sha256",
-     "size": 14988288,
+     "size": 14988088,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_nb_all_maxi_2026-10.zim"
     }
    ],
@@ -3366,7 +3366,7 @@
     {
      "filename": "wikibooks_ne_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ne_all_maxi_2026-10.zim.sha256",
-     "size": 4944896,
+     "size": 4944491,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ne_all_maxi_2026-10.zim"
     }
    ],
@@ -3387,7 +3387,7 @@
     {
      "filename": "wikibooks_nl_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_nl_all_maxi_2026-10.zim.sha256",
-     "size": 256651264,
+     "size": 256651111,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_nl_all_maxi_2026-10.zim"
     }
    ],
@@ -3408,7 +3408,7 @@
     {
      "filename": "wikibooks_oc_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_oc_all_maxi_2026-10.zim.sha256",
-     "size": 3493888,
+     "size": 3493600,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_oc_all_maxi_2026-10.zim"
     }
    ],
@@ -3429,7 +3429,7 @@
     {
      "filename": "wikibooks_pa_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_pa_all_maxi_2026-10.zim.sha256",
-     "size": 2468864,
+     "size": 2468704,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_pa_all_maxi_2026-10.zim"
     }
    ],
@@ -3450,7 +3450,7 @@
     {
      "filename": "wikibooks_pl_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_pl_all_maxi_2026-10.zim.sha256",
-     "size": 193185792,
+     "size": 193184995,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_pl_all_maxi_2026-10.zim"
     }
    ],
@@ -3471,7 +3471,7 @@
     {
      "filename": "wikibooks_pt_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_pt_all_maxi_2026-10.zim.sha256",
-     "size": 169410560,
+     "size": 169410254,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_pt_all_maxi_2026-10.zim"
     }
    ],
@@ -3492,7 +3492,7 @@
     {
      "filename": "wikibooks_ro_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ro_all_maxi_2026-10.zim.sha256",
-     "size": 8327168,
+     "size": 8327115,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ro_all_maxi_2026-10.zim"
     }
    ],
@@ -3513,7 +3513,7 @@
     {
      "filename": "wikibooks_ru_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ru_all_maxi_2026-10.zim.sha256",
-     "size": 130569216,
+     "size": 130568734,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ru_all_maxi_2026-10.zim"
     }
    ],
@@ -3534,7 +3534,7 @@
     {
      "filename": "wikibooks_sa_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_sa_all_maxi_2026-10.zim.sha256",
-     "size": 21409792,
+     "size": 21409307,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_sa_all_maxi_2026-10.zim"
     }
    ],
@@ -3555,7 +3555,7 @@
     {
      "filename": "wikibooks_si_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_si_all_maxi_2026-10.zim.sha256",
-     "size": 464461824,
+     "size": 464461453,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_si_all_maxi_2026-10.zim"
     }
    ],
@@ -3576,7 +3576,7 @@
     {
      "filename": "wikibooks_sk_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_sk_all_maxi_2026-10.zim.sha256",
-     "size": 6896640,
+     "size": 6896371,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_sk_all_maxi_2026-10.zim"
     }
    ],
@@ -3597,7 +3597,7 @@
     {
      "filename": "wikibooks_sl_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_sl_all_maxi_2026-10.zim.sha256",
-     "size": 31942656,
+     "size": 31942215,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_sl_all_maxi_2026-10.zim"
     }
    ],
@@ -3618,7 +3618,7 @@
     {
      "filename": "wikibooks_sq_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_sq_all_maxi_2026-10.zim.sha256",
-     "size": 30220288,
+     "size": 30219692,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_sq_all_maxi_2026-10.zim"
     }
    ],
@@ -3639,7 +3639,7 @@
     {
      "filename": "wikibooks_sr_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_sr_all_maxi_2026-10.zim.sha256",
-     "size": 17553408,
+     "size": 17552931,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_sr_all_maxi_2026-10.zim"
     }
    ],
@@ -3660,7 +3660,7 @@
     {
      "filename": "wikibooks_sv_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_sv_all_maxi_2026-10.zim.sha256",
-     "size": 30251008,
+     "size": 30250413,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_sv_all_maxi_2026-10.zim"
     }
    ],
@@ -3681,7 +3681,7 @@
     {
      "filename": "wikibooks_ta_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ta_all_maxi_2026-10.zim.sha256",
-     "size": 13668352,
+     "size": 13667896,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ta_all_maxi_2026-10.zim"
     }
    ],
@@ -3702,7 +3702,7 @@
     {
      "filename": "wikibooks_te_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_te_all_maxi_2026-10.zim.sha256",
-     "size": 22016000,
+     "size": 22015164,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_te_all_maxi_2026-10.zim"
     }
    ],
@@ -3723,7 +3723,7 @@
     {
      "filename": "wikibooks_tg_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_tg_all_maxi_2026-10.zim.sha256",
-     "size": 1245184,
+     "size": 1244884,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_tg_all_maxi_2026-10.zim"
     }
    ],
@@ -3744,7 +3744,7 @@
     {
      "filename": "wikibooks_th_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_th_all_maxi_2026-10.zim.sha256",
-     "size": 26114048,
+     "size": 26113328,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_th_all_maxi_2026-10.zim"
     }
    ],
@@ -3765,7 +3765,7 @@
     {
      "filename": "wikibooks_tl_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_tl_all_maxi_2026-10.zim.sha256",
-     "size": 3641344,
+     "size": 3641092,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_tl_all_maxi_2026-10.zim"
     }
    ],
@@ -3780,14 +3780,14 @@
    "version": "2026-10"
   },
   "wikibooks_tr_all.maxi": {
-   "date": "2026-09-14",
+   "date": "2026-12-13",
    "dest": "zim",
    "files": [
     {
-     "filename": "wikibooks_tr_all_maxi_2026-09.zim",
-     "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_tr_all_maxi_2026-09.zim.sha256",
-     "size": 26889216,
-     "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_tr_all_maxi_2026-09.zim"
+     "filename": "wikibooks_tr_all_maxi_2026-12.zim",
+     "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_tr_all_maxi_2026-12.zim.sha256",
+     "size": 27596269,
+     "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_tr_all_maxi_2026-12.zim"
     }
    ],
    "kind": "zim",
@@ -3798,7 +3798,7 @@
    ],
    "tier": "eden",
    "title": "Vikikitap",
-   "version": "2026-09"
+   "version": "2026-12"
   },
   "wikibooks_tt_all.maxi": {
    "date": "2026-10-16",
@@ -3807,7 +3807,7 @@
     {
      "filename": "wikibooks_tt_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_tt_all_maxi_2026-10.zim.sha256",
-     "size": 5580800,
+     "size": 5580156,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_tt_all_maxi_2026-10.zim"
     }
    ],
@@ -3828,7 +3828,7 @@
     {
      "filename": "wikibooks_uk_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_uk_all_maxi_2026-10.zim.sha256",
-     "size": 21013504,
+     "size": 21013383,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_uk_all_maxi_2026-10.zim"
     }
    ],
@@ -3849,7 +3849,7 @@
     {
      "filename": "wikibooks_ur_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ur_all_maxi_2026-10.zim.sha256",
-     "size": 3880960,
+     "size": 3880756,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_ur_all_maxi_2026-10.zim"
     }
    ],
@@ -3870,7 +3870,7 @@
     {
      "filename": "wikibooks_vi_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_vi_all_maxi_2026-10.zim.sha256",
-     "size": 166120448,
+     "size": 166119429,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_vi_all_maxi_2026-10.zim"
     }
    ],
@@ -3891,7 +3891,7 @@
     {
      "filename": "wikibooks_zh_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikibooks/wikibooks_zh_all_maxi_2026-10.zim.sha256",
-     "size": 136554496,
+     "size": 136554480,
      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_zh_all_maxi_2026-10.zim"
     }
    ],
@@ -3912,7 +3912,7 @@
     {
      "filename": "wikisource_ar_all_maxi_2026-06.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_ar_all_maxi_2026-06.zim.sha256",
-     "size": 5922753536,
+     "size": 5922753209,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_ar_all_maxi_2026-06.zim"
     }
    ],
@@ -3933,7 +3933,7 @@
     {
      "filename": "wikisource_as_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_as_all_maxi_2026-10.zim.sha256",
-     "size": 92857344,
+     "size": 92857065,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_as_all_maxi_2026-10.zim"
     }
    ],
@@ -3954,7 +3954,7 @@
     {
      "filename": "wikisource_az_all_maxi_2026-04.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_az_all_maxi_2026-04.zim.sha256",
-     "size": 37190656,
+     "size": 37190276,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_az_all_maxi_2026-04.zim"
     }
    ],
@@ -3975,7 +3975,7 @@
     {
      "filename": "wikisource_be_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_be_all_maxi_2026-10.zim.sha256",
-     "size": 203284480,
+     "size": 203283824,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_be_all_maxi_2026-10.zim"
     }
    ],
@@ -3996,7 +3996,7 @@
     {
      "filename": "wikisource_bg_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_bg_all_maxi_2026-10.zim.sha256",
-     "size": 20444160,
+     "size": 20443894,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_bg_all_maxi_2026-10.zim"
     }
    ],
@@ -4017,7 +4017,7 @@
     {
      "filename": "wikisource_bn_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_bn_all_maxi_2026-10.zim.sha256",
-     "size": 193966080,
+     "size": 193965891,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_bn_all_maxi_2026-10.zim"
     }
    ],
@@ -4038,7 +4038,7 @@
     {
      "filename": "wikisource_br_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_br_all_maxi_2026-10.zim.sha256",
-     "size": 72968192,
+     "size": 72967414,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_br_all_maxi_2026-10.zim"
     }
    ],
@@ -4059,7 +4059,7 @@
     {
      "filename": "wikisource_bs_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_bs_all_maxi_2026-10.zim.sha256",
-     "size": 13981696,
+     "size": 13981244,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_bs_all_maxi_2026-10.zim"
     }
    ],
@@ -4080,7 +4080,7 @@
     {
      "filename": "wikisource_ca_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_ca_all_maxi_2026-10.zim.sha256",
-     "size": 83649536,
+     "size": 83648731,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_ca_all_maxi_2026-10.zim"
     }
    ],
@@ -4101,7 +4101,7 @@
     {
      "filename": "wikisource_cs_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_cs_all_maxi_2026-10.zim.sha256",
-     "size": 284045312,
+     "size": 284044796,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_cs_all_maxi_2026-10.zim"
     }
    ],
@@ -4122,7 +4122,7 @@
     {
      "filename": "wikisource_cy_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_cy_all_maxi_2026-10.zim.sha256",
-     "size": 204945408,
+     "size": 204944599,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_cy_all_maxi_2026-10.zim"
     }
    ],
@@ -4143,7 +4143,7 @@
     {
      "filename": "wikisource_da_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_da_all_maxi_2026-10.zim.sha256",
-     "size": 116637696,
+     "size": 116636875,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_da_all_maxi_2026-10.zim"
     }
    ],
@@ -4164,7 +4164,7 @@
     {
      "filename": "wikisource_de_all_maxi_2026-09.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_de_all_maxi_2026-09.zim.sha256",
-     "size": 2577434624,
+     "size": 2577433876,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_de_all_maxi_2026-09.zim"
     }
    ],
@@ -4185,7 +4185,7 @@
     {
      "filename": "wikisource_el_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_el_all_maxi_2026-10.zim.sha256",
-     "size": 143721472,
+     "size": 143720844,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_el_all_maxi_2026-10.zim"
     }
    ],
@@ -4206,7 +4206,7 @@
     {
      "filename": "wikisource_en_all_maxi_2026-09.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_en_all_maxi_2026-09.zim.sha256",
-     "size": 8615937024,
+     "size": 8615937017,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_en_all_maxi_2026-09.zim"
     }
    ],
@@ -4227,7 +4227,7 @@
     {
      "filename": "wikisource_en_all_nopic_2026-09.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_en_all_nopic_2026-09.zim.sha256",
-     "size": 3905589248,
+     "size": 3905588830,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_en_all_nopic_2026-09.zim"
     }
    ],
@@ -4248,7 +4248,7 @@
     {
      "filename": "wikisource_eo_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_eo_all_maxi_2026-10.zim.sha256",
-     "size": 43397120,
+     "size": 43397117,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_eo_all_maxi_2026-10.zim"
     }
    ],
@@ -4269,7 +4269,7 @@
     {
      "filename": "wikisource_es_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_es_all_maxi_2026-10.zim.sha256",
-     "size": 512136192,
+     "size": 512136191,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_es_all_maxi_2026-10.zim"
     }
    ],
@@ -4290,7 +4290,7 @@
     {
      "filename": "wikisource_et_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_et_all_maxi_2026-10.zim.sha256",
-     "size": 28575744,
+     "size": 28574738,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_et_all_maxi_2026-10.zim"
     }
    ],
@@ -4311,7 +4311,7 @@
     {
      "filename": "wikisource_eu_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_eu_all_maxi_2026-10.zim.sha256",
-     "size": 21232640,
+     "size": 21231829,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_eu_all_maxi_2026-10.zim"
     }
    ],
@@ -4332,7 +4332,7 @@
     {
      "filename": "wikisource_fa_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_fa_all_maxi_2026-10.zim.sha256",
-     "size": 181283840,
+     "size": 181283106,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_fa_all_maxi_2026-10.zim"
     }
    ],
@@ -4353,7 +4353,7 @@
     {
      "filename": "wikisource_fi_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_fi_all_maxi_2026-10.zim.sha256",
-     "size": 61733888,
+     "size": 61732910,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_fi_all_maxi_2026-10.zim"
     }
    ],
@@ -4374,7 +4374,7 @@
     {
      "filename": "wikisource_fo_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_fo_all_maxi_2026-10.zim.sha256",
-     "size": 576512,
+     "size": 576498,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_fo_all_maxi_2026-10.zim"
     }
    ],
@@ -4395,7 +4395,7 @@
     {
      "filename": "wikisource_fr_all_maxi_2025-09.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_fr_all_maxi_2025-09.zim.sha256",
-     "size": 15680109568,
+     "size": 15680108682,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_fr_all_maxi_2025-09.zim"
     }
    ],
@@ -4416,7 +4416,7 @@
     {
      "filename": "wikisource_gl_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_gl_all_maxi_2026-10.zim.sha256",
-     "size": 12857344,
+     "size": 12857112,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_gl_all_maxi_2026-10.zim"
     }
    ],
@@ -4437,7 +4437,7 @@
     {
      "filename": "wikisource_gu_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_gu_all_maxi_2026-10.zim.sha256",
-     "size": 59224064,
+     "size": 59223157,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_gu_all_maxi_2026-10.zim"
     }
    ],
@@ -4458,7 +4458,7 @@
     {
      "filename": "wikisource_he_all_maxi_2026-07.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_he_all_maxi_2026-07.zim.sha256",
-     "size": 1418535936,
+     "size": 1418535568,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_he_all_maxi_2026-07.zim"
     }
    ],
@@ -4479,7 +4479,7 @@
     {
      "filename": "wikisource_hr_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_hr_all_maxi_2026-10.zim.sha256",
-     "size": 58443776,
+     "size": 58443156,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_hr_all_maxi_2026-10.zim"
     }
    ],
@@ -4500,7 +4500,7 @@
     {
      "filename": "wikisource_hu_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_hu_all_maxi_2026-10.zim.sha256",
-     "size": 84610048,
+     "size": 84609460,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_hu_all_maxi_2026-10.zim"
     }
    ],
@@ -4521,7 +4521,7 @@
     {
      "filename": "wikisource_hy_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_hy_all_maxi_2026-10.zim.sha256",
-     "size": 119669760,
+     "size": 119669488,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_hy_all_maxi_2026-10.zim"
     }
    ],
@@ -4542,7 +4542,7 @@
     {
      "filename": "wikisource_id_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_id_all_maxi_2026-10.zim.sha256",
-     "size": 119363584,
+     "size": 119362688,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_id_all_maxi_2026-10.zim"
     }
    ],
@@ -4563,7 +4563,7 @@
     {
      "filename": "wikisource_is_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_is_all_maxi_2026-10.zim.sha256",
-     "size": 19471360,
+     "size": 19471074,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_is_all_maxi_2026-10.zim"
     }
    ],
@@ -4584,7 +4584,7 @@
     {
      "filename": "wikisource_it_all_maxi_2026-09.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_it_all_maxi_2026-09.zim.sha256",
-     "size": 1315990528,
+     "size": 1315990034,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_it_all_maxi_2026-09.zim"
     }
    ],
@@ -4605,7 +4605,7 @@
     {
      "filename": "wikisource_ja_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_ja_all_maxi_2026-10.zim.sha256",
-     "size": 286032896,
+     "size": 286032152,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_ja_all_maxi_2026-10.zim"
     }
    ],
@@ -4626,7 +4626,7 @@
     {
      "filename": "wikisource_kn_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_kn_all_maxi_2026-10.zim.sha256",
-     "size": 122065920,
+     "size": 122065606,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_kn_all_maxi_2026-10.zim"
     }
    ],
@@ -4647,7 +4647,7 @@
     {
      "filename": "wikisource_ko_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_ko_all_maxi_2026-10.zim.sha256",
-     "size": 389979136,
+     "size": 389979062,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_ko_all_maxi_2026-10.zim"
     }
    ],
@@ -4668,7 +4668,7 @@
     {
      "filename": "wikisource_la_all_maxi_2026-09.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_la_all_maxi_2026-09.zim.sha256",
-     "size": 380783616,
+     "size": 380783463,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_la_all_maxi_2026-09.zim"
     }
    ],
@@ -4689,7 +4689,7 @@
     {
      "filename": "wikisource_li_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_li_all_maxi_2026-10.zim.sha256",
-     "size": 3247104,
+     "size": 3246616,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_li_all_maxi_2026-10.zim"
     }
    ],
@@ -4710,7 +4710,7 @@
     {
      "filename": "wikisource_lt_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_lt_all_maxi_2026-10.zim.sha256",
-     "size": 7199744,
+     "size": 7199138,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_lt_all_maxi_2026-10.zim"
     }
    ],
@@ -4731,7 +4731,7 @@
     {
      "filename": "wikisource_mk_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_mk_all_maxi_2026-10.zim.sha256",
-     "size": 15613952,
+     "size": 15613640,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_mk_all_maxi_2026-10.zim"
     }
    ],
@@ -4752,7 +4752,7 @@
     {
      "filename": "wikisource_ml_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_ml_all_maxi_2026-10.zim.sha256",
-     "size": 154052608,
+     "size": 154052471,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_ml_all_maxi_2026-10.zim"
     }
    ],
@@ -4773,7 +4773,7 @@
     {
      "filename": "wikisource_mr_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_mr_all_maxi_2026-10.zim.sha256",
-     "size": 84706304,
+     "size": 84705835,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_mr_all_maxi_2026-10.zim"
     }
    ],
@@ -4794,7 +4794,7 @@
     {
      "filename": "wikisource_nan_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_nan_all_maxi_2026-10.zim.sha256",
-     "size": 8902656,
+     "size": 8901892,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_nan_all_maxi_2026-10.zim"
     }
    ],
@@ -4815,7 +4815,7 @@
     {
      "filename": "wikisource_nb_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_nb_all_maxi_2026-10.zim.sha256",
-     "size": 156214272,
+     "size": 156213489,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_nb_all_maxi_2026-10.zim"
     }
    ],
@@ -4836,7 +4836,7 @@
     {
      "filename": "wikisource_nl_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_nl_all_maxi_2026-10.zim.sha256",
-     "size": 216351744,
+     "size": 216350894,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_nl_all_maxi_2026-10.zim"
     }
    ],
@@ -4857,7 +4857,7 @@
     {
      "filename": "wikisource_or_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_or_all_maxi_2026-10.zim.sha256",
-     "size": 16019456,
+     "size": 16019430,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_or_all_maxi_2026-10.zim"
     }
    ],
@@ -4878,7 +4878,7 @@
     {
      "filename": "wikisource_pa_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_pa_all_maxi_2026-10.zim.sha256",
-     "size": 21513216,
+     "size": 21512748,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_pa_all_maxi_2026-10.zim"
     }
    ],
@@ -4899,7 +4899,7 @@
     {
      "filename": "wikisource_pl_all_maxi_2026-09.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_pl_all_maxi_2026-09.zim.sha256",
-     "size": 2588930048,
+     "size": 2588929937,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_pl_all_maxi_2026-09.zim"
     }
    ],
@@ -4920,7 +4920,7 @@
     {
      "filename": "wikisource_pms_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_pms_all_maxi_2026-10.zim.sha256",
-     "size": 19579904,
+     "size": 19579219,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_pms_all_maxi_2026-10.zim"
     }
    ],
@@ -4941,7 +4941,7 @@
     {
      "filename": "wikisource_pt_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_pt_all_maxi_2026-10.zim.sha256",
-     "size": 1716089856,
+     "size": 1716089366,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_pt_all_maxi_2026-10.zim"
     }
    ],
@@ -4962,7 +4962,7 @@
     {
      "filename": "wikisource_ro_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_ro_all_maxi_2026-10.zim.sha256",
-     "size": 107695104,
+     "size": 107694743,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_ro_all_maxi_2026-10.zim"
     }
    ],
@@ -4983,7 +4983,7 @@
     {
      "filename": "wikisource_ru_all_maxi_2026-07.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_ru_all_maxi_2026-07.zim.sha256",
-     "size": 6796374016,
+     "size": 6796373123,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_ru_all_maxi_2026-07.zim"
     }
    ],
@@ -5004,7 +5004,7 @@
     {
      "filename": "wikisource_sa_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_sa_all_maxi_2026-10.zim.sha256",
-     "size": 693236736,
+     "size": 693235733,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_sa_all_maxi_2026-10.zim"
     }
    ],
@@ -5025,7 +5025,7 @@
     {
      "filename": "wikisource_sah_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_sah_all_maxi_2026-10.zim.sha256",
-     "size": 5379072,
+     "size": 5378391,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_sah_all_maxi_2026-10.zim"
     }
    ],
@@ -5046,7 +5046,7 @@
     {
      "filename": "wikisource_sk_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_sk_all_maxi_2026-10.zim.sha256",
-     "size": 3970048,
+     "size": 3969902,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_sk_all_maxi_2026-10.zim"
     }
    ],
@@ -5067,7 +5067,7 @@
     {
      "filename": "wikisource_sl_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_sl_all_maxi_2026-10.zim.sha256",
-     "size": 248455168,
+     "size": 248454368,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_sl_all_maxi_2026-10.zim"
     }
    ],
@@ -5088,7 +5088,7 @@
     {
      "filename": "wikisource_sr_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_sr_all_maxi_2026-10.zim.sha256",
-     "size": 153480192,
+     "size": 153479542,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_sr_all_maxi_2026-10.zim"
     }
    ],
@@ -5109,7 +5109,7 @@
     {
      "filename": "wikisource_sv_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_sv_all_maxi_2026-10.zim.sha256",
-     "size": 292678656,
+     "size": 292678575,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_sv_all_maxi_2026-10.zim"
     }
    ],
@@ -5130,7 +5130,7 @@
     {
      "filename": "wikisource_ta_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_ta_all_maxi_2026-10.zim.sha256",
-     "size": 494857216,
+     "size": 494857091,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_ta_all_maxi_2026-10.zim"
     }
    ],
@@ -5151,7 +5151,7 @@
     {
      "filename": "wikisource_te_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_te_all_maxi_2026-10.zim.sha256",
-     "size": 472144896,
+     "size": 472144080,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_te_all_maxi_2026-10.zim"
     }
    ],
@@ -5172,7 +5172,7 @@
     {
      "filename": "wikisource_th_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_th_all_maxi_2026-10.zim.sha256",
-     "size": 94522368,
+     "size": 94521702,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_th_all_maxi_2026-10.zim"
     }
    ],
@@ -5193,7 +5193,7 @@
     {
      "filename": "wikisource_tr_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_tr_all_maxi_2026-10.zim.sha256",
-     "size": 68264960,
+     "size": 68263980,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_tr_all_maxi_2026-10.zim"
     }
    ],
@@ -5214,7 +5214,7 @@
     {
      "filename": "wikisource_uk_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_uk_all_maxi_2026-10.zim.sha256",
-     "size": 1601642496,
+     "size": 1601641637,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_uk_all_maxi_2026-10.zim"
     }
    ],
@@ -5235,7 +5235,7 @@
     {
      "filename": "wikisource_vec_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_vec_all_maxi_2026-10.zim.sha256",
-     "size": 18850816,
+     "size": 18850224,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_vec_all_maxi_2026-10.zim"
     }
    ],
@@ -5256,7 +5256,7 @@
     {
      "filename": "wikisource_vi_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_vi_all_maxi_2026-10.zim.sha256",
-     "size": 94074880,
+     "size": 94074601,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_vi_all_maxi_2026-10.zim"
     }
    ],
@@ -5277,7 +5277,7 @@
     {
      "filename": "wikisource_yi_all_maxi_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_yi_all_maxi_2026-10.zim.sha256",
-     "size": 173399040,
+     "size": 173398973,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_yi_all_maxi_2026-10.zim"
     }
    ],
@@ -5298,7 +5298,7 @@
     {
      "filename": "wikisource_zh_all_maxi_2026-02.zim",
      "sha256_url": "https://download.kiwix.org/zim/wikisource/wikisource_zh_all_maxi_2026-02.zim.sha256",
-     "size": 12977035264,
+     "size": 12977034858,
      "url": "https://download.kiwix.org/zim/wikisource/wikisource_zh_all_maxi_2026-02.zim"
     }
    ],

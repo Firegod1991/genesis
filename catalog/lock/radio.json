@@ -35,12 +35,12 @@
    "version": "1.0.4.1.3"
   },
   "chirp": {
-   "date": "2026-11-30",
+   "date": "2026-12-31",
    "dest": "radio/chirp",
    "files": [
     {
-     "filename": "chirp-75918be.tar.gz",
-     "url": "https://github.com/kk7ds/chirp/archive/75918bed1447d3f55476fed48d708a5ebe465d5d.tar.gz"
+     "filename": "chirp-c6e4729.tar.gz",
+     "url": "https://github.com/kk7ds/chirp/archive/c6e472987af11451bddde1ffb0e6faab58d36f3f.tar.gz"
     }
    ],
    "home": "https://chirpmyradio.com",
@@ -54,7 +54,7 @@
    ],
    "tier": "seed",
    "title": "CHIRP (radio programming, source code)",
-   "version": "75918be"
+   "version": "c6e4729"
   },
   "direwolf": {
    "date": "2025-11-13",
@@ -77,12 +77,12 @@
    "version": "1.8.1"
   },
   "eibi_shortwave_schedule": {
-   "date": "2026-10-31",
+   "date": "2026-12-20",
    "dest": "radio/data",
    "files": [
     {
      "filename": "sked-b26.csv",
-     "size": 490500,
+     "size": 488257,
      "url": "http://www.eibispace.de/dx/sked-b26.csv"
     }
    ],
@@ -95,15 +95,15 @@
    ],
    "tier": "seed",
    "title": "EiBi shortwave broadcast schedule (season B26)",
-   "version": "2026-10-31"
+   "version": "2026-12-20"
   },
   "fcc_amateur_licenses": {
-   "date": "2026-11-29",
+   "date": "2026-12-27",
    "dest": "radio/data",
    "files": [
     {
      "filename": "l_amat.zip",
-     "size": 193120607,
+     "size": 193293587,
      "url": "https://data.fcc.gov/download/pub/uls/complete/l_amat.zip"
     }
    ],
@@ -115,7 +115,7 @@
    ],
    "tier": "seed",
    "title": "FCC amateur license database (offline callsign lookup)",
-   "version": "2026-11-29"
+   "version": "2026-12-27"
   },
   "fldigi": {
    "date": "2026-08-03",
@@ -154,29 +154,29 @@
    "version": "4.2.13"
   },
   "freedv": {
-   "date": "2026-10-31",
+   "date": "2026-12-22",
    "dest": "radio",
    "files": [
     {
-     "filename": "FreeDV-2.4.1-windows-x86_64.exe",
+     "filename": "FreeDV-3.0.0-windows-x86_64.exe",
      "platform": "windows-x64",
-     "sha256": "d4108c4b0243221bc22c227e220e65cd9eb57ce06150dd0258778cd194cfcab0",
-     "size": 49737744,
-     "url": "https://github.com/freedv/freedv-gui/releases/download/v2.4.1/FreeDV-2.4.1-windows-x86_64.exe"
+     "sha256": "804aa3d6da6b902c873e813d8c51ecc595fe854159532c50ae23ccce51b359dc",
+     "size": 40621480,
+     "url": "https://github.com/freedv/freedv-gui/releases/download/v3.0.0/FreeDV-3.0.0-windows-x86_64.exe"
     },
     {
-     "filename": "FreeDV-2.4.1-x86_64.AppImage",
+     "filename": "FreeDV-3.0.0-x86_64.AppImage",
      "platform": "linux-x64",
-     "sha256": "469a9ffeefb700996676f815255837ae25a0134b3409280f16b23bc7ef3d7356",
-     "size": 81066488,
-     "url": "https://github.com/freedv/freedv-gui/releases/download/v2.4.1/FreeDV-2.4.1-x86_64.AppImage"
+     "sha256": "9eee8662674b2a5225071690e69ad0c94bf45a9aabc69fb5c9862bc5f582f863",
+     "size": 76290552,
+     "url": "https://github.com/freedv/freedv-gui/releases/download/v3.0.0/FreeDV-3.0.0-x86_64.AppImage"
     },
     {
-     "filename": "FreeDV-2.4.1.dmg",
+     "filename": "FreeDV-3.0.0.dmg",
      "platform": "macos-arm64",
-     "sha256": "e5683d1ac51ca36b9c3458bdfe604bf4b9718e89bdec2d1ccab6035967f2b287",
-     "size": 68695313,
-     "url": "https://github.com/freedv/freedv-gui/releases/download/v2.4.1/FreeDV-2.4.1.dmg"
+     "sha256": "a6deea89529efe4535fb6456aff33a4591cb74d7452d4e0830eab5203d387df4",
+     "size": 70635627,
+     "url": "https://github.com/freedv/freedv-gui/releases/download/v3.0.0/FreeDV-3.0.0.dmg"
     }
    ],
    "kind": "archive",
@@ -187,7 +187,7 @@
    ],
    "tier": "ark",
    "title": "FreeDV (digital voice on HF)",
-   "version": "2.4.1"
+   "version": "3.0.0"
   },
   "gpredict": {
    "date": "2026-11-01",
@@ -201,9 +201,9 @@
      "url": "https://github.com/csete/gpredict/releases/download/v2.7/gpredict_2.7-windows_amd64.zip"
     },
     {
-     "filename": "gpredict-v2.7.tar.gz",
+     "filename": "gpredict-v2.8.tar.gz",
      "platform": "source",
-     "url": "https://github.com/csete/gpredict/archive/refs/tags/v2.7.tar.gz"
+     "url": "https://github.com/csete/gpredict/archive/refs/tags/v2.8.tar.gz"
     }
    ],
    "kind": "archive",
@@ -264,7 +264,7 @@
     {
      "filename": "ham.stackexchange.com_en_all_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/stack_exchange/ham.stackexchange.com_en_all_2026-10.zim.sha256",
-     "size": 77109248,
+     "size": 77108284,
      "url": "https://download.kiwix.org/zim/stack_exchange/ham.stackexchange.com_en_all_2026-10.zim"
     }
    ],
@@ -350,13 +350,13 @@
    "version": "2.4.0"
   },
   "meshcore_firmware": {
-   "date": "2026-10-15",
+   "date": "2026-12-03",
    "dest": "radio",
    "files": [
     {
-     "filename": "MeshCore-companion-v1.18.0.tar.gz",
+     "filename": "MeshCore-companion-v1.19.0.tar.gz",
      "platform": "source",
-     "url": "https://github.com/meshcore-dev/MeshCore/archive/refs/tags/companion-v1.18.0.tar.gz"
+     "url": "https://github.com/meshcore-dev/MeshCore/archive/refs/tags/companion-v1.19.0.tar.gz"
     }
    ],
    "kind": "archive",
@@ -367,7 +367,7 @@
    ],
    "tier": "ark",
    "title": "MeshCore firmware (source)",
-   "version": "1.18.0"
+   "version": "1.19.0"
   },
   "meshtastic_firmware_esp32": {
    "date": "2026-06-24",
@@ -439,14 +439,14 @@
    "version": "0.7.3"
   },
   "nomadnet": {
-   "date": "2026-11-18",
+   "date": "2026-12-02",
    "dest": "radio",
    "files": [
     {
-     "filename": "nomadnet-1.5.1-py3-none-any.whl",
-     "sha256": "bb075315d310951d3cc894f7c21cc7fab3c5b8c802af3ffad4d1fa4e54093329",
-     "size": 337351,
-     "url": "https://github.com/markqvist/NomadNet/releases/download/1.5.1/nomadnet-1.5.1-py3-none-any.whl"
+     "filename": "nomadnet-1.5.2-py3-none-any.whl",
+     "sha256": "ea7dc115420d92743481c3da284bb338190f4056c31364f347e4bce1b2541315",
+     "size": 337298,
+     "url": "https://github.com/markqvist/NomadNet/releases/download/1.5.2/nomadnet-1.5.2-py3-none-any.whl"
     }
    ],
    "kind": "archive",
@@ -456,39 +456,39 @@
    ],
    "tier": "ark",
    "title": "Nomad Network (messaging over Reticulum)",
-   "version": "1.5.1"
+   "version": "1.5.2"
   },
   "pat_winlink": {
-   "date": "2026-11-01",
+   "date": "2026-12-06",
    "dest": "radio",
    "files": [
     {
-     "filename": "pat_1.0.1_linux_amd64.deb",
+     "filename": "pat_1.1.0_linux_amd64.deb",
      "platform": "linux-x64",
-     "sha256": "21b5c7cbf96375d10da977a014c83d5bd11b2119d72b303db75b4ff168e163c0",
-     "size": 4940336,
-     "url": "https://github.com/la5nta/pat/releases/download/v1.0.1/pat_1.0.1_linux_amd64.deb"
+     "sha256": "9333aca06e66d42fdf21de48622e14f431e12602c5c69273658a2ee29a6ea9f3",
+     "size": 4967144,
+     "url": "https://github.com/la5nta/pat/releases/download/v1.1.0/pat_1.1.0_linux_amd64.deb"
     },
     {
-     "filename": "pat_1.0.1_linux_arm64.deb",
+     "filename": "pat_1.1.0_linux_arm64.deb",
      "platform": "linux-arm64",
-     "sha256": "4c82ca496d440ee2a6a32dc50f7304a40c899cbbfbebaf300ec260820310b82f",
-     "size": 4313408,
-     "url": "https://github.com/la5nta/pat/releases/download/v1.0.1/pat_1.0.1_linux_arm64.deb"
+     "sha256": "ff03dd002575f9b82e6167adf3de711b76dad78e4cf49067757792d456464747",
+     "size": 4337852,
+     "url": "https://github.com/la5nta/pat/releases/download/v1.1.0/pat_1.1.0_linux_arm64.deb"
     },
     {
-     "filename": "pat_1.0.1_windows_i386.zip",
+     "filename": "pat_1.1.0_windows_i386.zip",
      "platform": "windows-x64",
-     "sha256": "79b4319d8ea1b725af95a026678fe71c23fad2dc59e5b5cfc24fbabb24d4cd0d",
-     "size": 11780378,
-     "url": "https://github.com/la5nta/pat/releases/download/v1.0.1/pat_1.0.1_windows_i386.zip"
+     "sha256": "b5854b1bc6dc8341b2ee8d5648e8a5990d1bf6d3a4c729df6ba8ce4145b373e0",
+     "size": 11840633,
+     "url": "https://github.com/la5nta/pat/releases/download/v1.1.0/pat_1.1.0_windows_i386.zip"
     },
     {
-     "filename": "pat_1.0.1_darwin_amd64.pkg",
+     "filename": "pat_1.1.0_darwin_amd64.pkg",
      "platform": "macos-arm64",
-     "sha256": "dd057ce6987d2094d81a1a988d0b7c24a059952cdb09a358be26b4f82c2cd5ee",
-     "size": 12540174,
-     "url": "https://github.com/la5nta/pat/releases/download/v1.0.1/pat_1.0.1_darwin_amd64.pkg"
+     "sha256": "2e91cbcbfc307a1a37baa6cfc78d203934a2d16668b141ae70d864f4d142b849",
+     "size": 12609792,
+     "url": "https://github.com/la5nta/pat/releases/download/v1.1.0/pat_1.1.0_darwin_amd64.pkg"
     }
    ],
    "kind": "archive",
@@ -499,17 +499,17 @@
    ],
    "tier": "seed",
    "title": "Pat (Winlink email over radio)",
-   "version": "1.0.1"
+   "version": "1.1.0"
   },
   "reticulum": {
-   "date": "2026-11-18",
+   "date": "2026-12-02",
    "dest": "radio",
    "files": [
     {
-     "filename": "rns-1.6.1-py3-none-any.whl",
-     "sha256": "f276cb7d818df5cfd6ecc59a8a4f3344e47d46acdfdb48e75537400309547959",
-     "size": 695348,
-     "url": "https://github.com/markqvist/Reticulum/releases/download/1.6.1/rns-1.6.1-py3-none-any.whl"
+     "filename": "rns-1.6.2-py3-none-any.whl",
+     "sha256": "37257114f991c6d7717c94a4969dc549e46d1d1635f1c83e9d03065ddb200e16",
+     "size": 696212,
+     "url": "https://github.com/markqvist/Reticulum/releases/download/1.6.2/rns-1.6.2-py3-none-any.whl"
     }
    ],
    "kind": "archive",
@@ -519,7 +519,7 @@
    ],
    "tier": "ark",
    "title": "Reticulum network stack",
-   "version": "1.6.1"
+   "version": "1.6.2"
   },
   "rnode_firmware": {
    "date": "2026-04-24",
@@ -586,13 +586,13 @@
    "version": "25.12"
   },
   "rtl_sdr_blog_drivers": {
-   "date": "2026-08-10",
+   "date": "2026-12-02",
    "dest": "radio",
    "files": [
     {
-     "filename": "rtl-sdr-blog-V1.4.0.tar.gz",
+     "filename": "rtl-sdr-blog-V1.4.1.tar.gz",
      "platform": "source",
-     "url": "https://github.com/rtlsdrblog/rtl-sdr-blog/archive/refs/tags/V1.4.0.tar.gz"
+     "url": "https://github.com/rtlsdrblog/rtl-sdr-blog/archive/refs/tags/V1.4.1.tar.gz"
     }
    ],
    "kind": "archive",
@@ -602,7 +602,7 @@
    ],
    "tier": "ark",
    "title": "RTL-SDR Blog drivers (source)",
-   "version": "1.4.0"
+   "version": "1.4.1"
   },
   "satdump": {
    "date": "2024-11-29",
@@ -638,22 +638,22 @@
    "version": "1.2.2"
   },
   "sdrangel": {
-   "date": "2026-11-13",
+   "date": "2026-12-24",
    "dest": "radio",
    "files": [
     {
-     "filename": "sdrangel_8.2.0_ubuntu-26.04_amd64.deb",
+     "filename": "sdrangel_8.4.0_ubuntu-26.04_amd64.deb",
      "platform": "linux-x64",
-     "sha256": "5d79abf324dcabcb19931f03c46c2c03e41c23b97ad6aa1626ed6387f9e8e590",
-     "size": 170919070,
-     "url": "https://github.com/f4exb/sdrangel/releases/download/v8.2.0/sdrangel_8.2.0_ubuntu-26.04_amd64.deb"
+     "sha256": "2ad2c911b62498dc72d274cb01b68c7f3e91009208d633f1b1538fa15e2647c5",
+     "size": 174120282,
+     "url": "https://github.com/f4exb/sdrangel/releases/download/v8.4.0/sdrangel_8.4.0_ubuntu-26.04_amd64.deb"
     },
     {
-     "filename": "sdrangel-8.2.0-win64.exe",
+     "filename": "sdrangel-8.4.0-win64.exe",
      "platform": "windows-x64",
-     "sha256": "8a552b4f6b93807109747648501d3032d6615f7570233c914f1d9917b1c1e830",
-     "size": 421058936,
-     "url": "https://github.com/f4exb/sdrangel/releases/download/v8.2.0/sdrangel-8.2.0-win64.exe"
+     "sha256": "c33bef7af70e0202bc9c2210606f0977c1900fb63a07458ae1b0a48cde3b0dca",
+     "size": 424361128,
+     "url": "https://github.com/f4exb/sdrangel/releases/download/v8.4.0/sdrangel-8.4.0-win64.exe"
     }
    ],
    "kind": "archive",
@@ -663,7 +663,7 @@
    ],
    "tier": "ark",
    "title": "SDRangel (SDR and signal analyzer)",
-   "version": "8.2.0"
+   "version": "8.4.0"
   },
   "sdrpp": {
    "date": "2026-11-18",
@@ -715,36 +715,36 @@
    "version": "2026-11-18"
   },
   "sdrtrunk": {
-   "date": "2026-11-13",
+   "date": "2026-12-10",
    "dest": "radio",
    "files": [
     {
-     "filename": "sdr-trunk-linux-x86_64-v1.0.0.zip",
+     "filename": "sdr-trunk-linux-x86_64-v1.1.0.zip",
      "platform": "linux-x64",
-     "sha256": "33e4b25cbb6c44d088ef220fc46482c150ef4a91ef18a723d1cf35b977c0c3d5",
-     "size": 86507912,
-     "url": "https://github.com/DSheirer/sdrtrunk/releases/download/v1.0.0/sdr-trunk-linux-x86_64-v1.0.0.zip"
+     "sha256": "e79d184bd6eef53a7cc35b194d88cd4a4d6215d4ea8def63929861bfad74a79b",
+     "size": 85464539,
+     "url": "https://github.com/DSheirer/sdrtrunk/releases/download/v1.1.0/sdr-trunk-linux-x86_64-v1.1.0.zip"
     },
     {
-     "filename": "sdr-trunk-linux-aarch64-v1.0.0.zip",
+     "filename": "sdr-trunk-linux-aarch64-v1.1.0.zip",
      "platform": "linux-arm64",
-     "sha256": "243abf4b2e2da9a37e584fe2f6c91258926be63dc478e663d316bd520e0518f5",
-     "size": 87263181,
-     "url": "https://github.com/DSheirer/sdrtrunk/releases/download/v1.0.0/sdr-trunk-linux-aarch64-v1.0.0.zip"
+     "sha256": "203ce319d79062431b666f82e48e7af8fca80acbb31b2dc706a9c450e8817a8b",
+     "size": 86222330,
+     "url": "https://github.com/DSheirer/sdrtrunk/releases/download/v1.1.0/sdr-trunk-linux-aarch64-v1.1.0.zip"
     },
     {
-     "filename": "sdr-trunk-windows-x86_64-v1.0.0.zip",
+     "filename": "sdr-trunk-windows-x86_64-v1.1.0.zip",
      "platform": "windows-x64",
-     "sha256": "4998a44a31e36e0e7e8dabd697cedafef6ab6d6b54a9215d59944bfafd607440",
-     "size": 76328660,
-     "url": "https://github.com/DSheirer/sdrtrunk/releases/download/v1.0.0/sdr-trunk-windows-x86_64-v1.0.0.zip"
+     "sha256": "d7b9dfc94f9e9d96e5a1149599448b87b97bd16404395bd088422fdee233f3f2",
+     "size": 75289545,
+     "url": "https://github.com/DSheirer/sdrtrunk/releases/download/v1.1.0/sdr-trunk-windows-x86_64-v1.1.0.zip"
     },
     {
-     "filename": "sdr-trunk-osx-aarch64-v1.0.0.zip",
+     "filename": "sdr-trunk-osx-aarch64-v1.1.0.zip",
      "platform": "macos-arm64",
-     "sha256": "fdb4fc46f93db55f5a394732fb424f60bf6dfbcd28aae285a50ebf9661095ba7",
-     "size": 75886244,
-     "url": "https://github.com/DSheirer/sdrtrunk/releases/download/v1.0.0/sdr-trunk-osx-aarch64-v1.0.0.zip"
+     "sha256": "3b2fd6d46685dcf645fcbfffe6b2e461daa3c17c456fc92240431053e605c6ad",
+     "size": 74843960,
+     "url": "https://github.com/DSheirer/sdrtrunk/releases/download/v1.1.0/sdr-trunk-osx-aarch64-v1.1.0.zip"
     }
    ],
    "kind": "archive",
@@ -755,24 +755,24 @@
    ],
    "tier": "ark",
    "title": "SDRTrunk (trunked radio decoding)",
-   "version": "1.0.0"
+   "version": "1.1.0"
   },
   "sideband": {
-   "date": "2026-11-20",
+   "date": "2026-12-02",
    "dest": "radio",
    "files": [
     {
-     "filename": "Sideband_2.3.1.apk",
+     "filename": "Sideband_2.3.2.apk",
      "platform": "android",
-     "sha256": "15c43ef69b81bc3f409b4e62793542e9ebfa25c687246e8cd19448648ab6ffbb",
-     "size": 125462118,
-     "url": "https://github.com/markqvist/Sideband/releases/download/2.3.1/Sideband_2.3.1.apk"
+     "sha256": "b5474ebebe2aab3f9dacc875e2147b79e83fbc991d77fe3900f16bc637c41d86",
+     "size": 125471218,
+     "url": "https://github.com/markqvist/Sideband/releases/download/2.3.2/Sideband_2.3.2.apk"
     },
     {
-     "filename": "sbapp-2.3.1-py3-none-any.whl",
-     "sha256": "b30477d2d9a7a8c40f7eb3c81733989d3ea339e8a9f360dd626e210f65ae7bec",
-     "size": 68850774,
-     "url": "https://github.com/markqvist/Sideband/releases/download/2.3.1/sbapp-2.3.1-py3-none-any.whl"
+     "filename": "sbapp-2.3.2-py3-none-any.whl",
+     "sha256": "cc7e5d9ffaae4f792c959e93d848ca6bfcaf4f3b88d6328cd97555effb2c5a9a",
+     "size": 68853176,
+     "url": "https://github.com/markqvist/Sideband/releases/download/2.3.2/sbapp-2.3.2-py3-none-any.whl"
     }
    ],
    "kind": "archive",
@@ -782,7 +782,7 @@
    ],
    "tier": "ark",
    "title": "Sideband (Reticulum messenger)",
-   "version": "2.3.1"
+   "version": "2.3.2"
   },
   "tle_amateur": {
    "dest": "radio/data",

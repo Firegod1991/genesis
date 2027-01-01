@@ -1,5 +1,43 @@
 {
  "items": {
+  "bible_aab": {
+   "date": "2026-09-30",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "aab_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/aab_html.zip"
+    },
+    {
+     "filename": "aab_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/aab_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "aab",
+   "license": "Copyright © 2025 The Word for the World International",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "Alumu-Tesu",
+    "name": "Arum New Testament",
+    "native": "Alumu-Tesu",
+    "nt": 27,
+    "ot": 0,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "aab"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Alumu-Tesu: Arum NT",
+   "version": "2026-09-30"
+  },
   "bible_aai": {
    "date": "2026-03-09",
    "dest": "scripture",
@@ -380,6 +418,43 @@
    "title": "Saint Lucian Creole French: Saint Lucian Creole French NT",
    "version": "2014-04-30"
   },
+  "bible_ach": {
+   "date": "2026-12-28",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "ach_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/ach_html.zip"
+    },
+    {
+     "filename": "ach_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/ach_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "ach",
+   "license": "Public domain",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "Acholi",
+    "name": "Acoli Bible Revision",
+    "native": "Acoli",
+    "nt": 27,
+    "ot": 39,
+    "public_domain": true,
+    "script": "Latin",
+    "translation": "ach"
+   },
+   "post": "unzip",
+   "rule": "bible_public_domain",
+   "tier": "ark",
+   "title": "Acholi: Acholi Bible 2022",
+   "version": "2026-12-28"
+  },
   "bible_acr-acc": {
    "date": "2013-01-05",
    "dest": "scripture",
@@ -532,6 +607,82 @@
    "title": "Achuar-shiwiar: Achuar-shiwiar Bible",
    "version": "2025-04-25"
   },
+  "bible_ada": {
+   "date": "2026-12-28",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "ada_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/ada_html.zip"
+    },
+    {
+     "filename": "ada_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/ada_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "ada",
+   "license": "Copyright © 2025 Biblica, Inc.",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "Dangme",
+    "name": "Biblica® Open Dangme Living New Testament & Psalms",
+    "native": "Dangme",
+    "nt": 27,
+    "ot": 1,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "ada"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Dangme: Dangme Bible",
+   "version": "2026-12-28"
+  },
+  "bible_ade": {
+   "date": "2026-12-29",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "ade_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/ade_html.zip"
+    },
+    {
+     "filename": "ade_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/ade_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "ade",
+   "license": "Copyright © 2025 Ghana Institute of Linguistics Literacy and Bible Translation",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "Adele",
+    "name": "Adele Old Testament",
+    "native": "Gɩdɩrɛ",
+    "nt": 0,
+    "ot": 10,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "ade"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Adele: Adele OT",
+   "version": "2026-12-29"
+  },
   "bible_adt": {
    "date": "2021-11-23",
    "dest": "scripture",
@@ -571,7 +722,7 @@
    "version": "2021-11-23"
   },
   "bible_adz": {
-   "date": "2026-11-25",
+   "date": "2026-12-22",
    "dest": "scripture",
    "files": [
     {
@@ -606,7 +757,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Adzera: Adzera Bible",
-   "version": "2026-11-25"
+   "version": "2026-12-22"
   },
   "bible_aeb": {
    "date": "2025-04-26",
@@ -759,6 +910,82 @@
    "tier": "eden",
    "title": "Amele: Amele Genesis",
    "version": "1997-01-01"
+  },
+  "bible_afo": {
+   "date": "2026-12-29",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "afo_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/afo_html.zip"
+    },
+    {
+     "filename": "afo_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/afo_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "afo",
+   "license": "Copyright © 2025 The Word for the World International and The Word for the World Nigeria",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "Eloyi",
+    "name": "ELOYI NEW TESTAMENT",
+    "native": "Eloyi",
+    "nt": 27,
+    "ot": 0,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "afo"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Eloyi: Eloyi NT",
+   "version": "2026-12-29"
+  },
+  "bible_afr": {
+   "date": "2026-12-24",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "afr_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/afr_html.zip"
+    },
+    {
+     "filename": "afr_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/afr_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "afr",
+   "license": "Copyright © 2026 Steve Morrison and eBible.org",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "Afrikaans",
+    "name": "Afrikaanse Vryheidsbybel",
+    "native": "Afrikaans",
+    "nt": 1,
+    "ot": 0,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "afr"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Afrikaans: Afrikaans Freedom Bible",
+   "version": "2026-12-24"
   },
   "bible_agd": {
    "date": "2013-01-07",
@@ -1027,7 +1254,7 @@
    "version": "2014-04-21"
   },
   "bible_ahr": {
-   "date": "2025-07-11",
+   "date": "2026-12-28",
    "dest": "scripture",
    "files": [
     {
@@ -1044,15 +1271,15 @@
    "home": "https://ebible.org",
    "kind": "bible",
    "lang": "ahr",
-   "license": "Copyright © 2023 The Word for the World International and Ahirani Christi Iswari Mandli, Sakri, Dhule, Maharashtra",
+   "license": "Copyright © 2023-2025 The Word for the World International and Ahirani Christi Iswari Mandli, Sakri, Dhule, Maharashtra",
    "meta": {
     "dc": 0,
     "direction": "ltr",
     "language": "Ahirani",
-    "name": "प्रेम संदेश",
+    "name": "Ahirani Bible",
     "native": "अहिराणी‎",
     "nt": 27,
-    "ot": 11,
+    "ot": 13,
     "public_domain": false,
     "script": "Latin",
     "translation": "ahr"
@@ -1061,8 +1288,8 @@
    "post": "unzip",
    "rule": "bible_every_language",
    "tier": "eden",
-   "title": "Ahirani: Ahirani Matthew and Mark",
-   "version": "2025-07-11"
+   "title": "Ahirani: Ahirani Bible",
+   "version": "2026-12-28"
   },
   "bible_aia": {
    "date": "2017-11-09",
@@ -1178,6 +1405,82 @@
    "title": "Akawaio: Akawaio NT",
    "version": "2014-04-21"
   },
+  "bible_akpot": {
+   "date": "2026-12-29",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "akpot_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/akpot_html.zip"
+    },
+    {
+     "filename": "akpot_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/akpot_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "akp",
+   "license": "Copyright © 2026 Ghana Institute of Linguistics, Literacy and Bible Translation GILLBT",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "Siwu",
+    "name": "Siwu Old Testament",
+    "native": "Siwu",
+    "nt": 0,
+    "ot": 8,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "akpot"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Siwu: Siwu OT",
+   "version": "2026-12-29"
+  },
+  "bible_ala": {
+   "date": "2026-09-30",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "ala_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/ala_html.zip"
+    },
+    {
+     "filename": "ala_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/ala_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "ala",
+   "license": "Copyright ©  The Word for the World International",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "Alago",
+    "name": "OKOYI PEPE",
+    "native": "Alago",
+    "nt": 27,
+    "ot": 0,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "ala"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Alago: Alago NT",
+   "version": "2026-09-30"
+  },
   "bible_alh": {
    "date": "2021-11-23",
    "dest": "scripture",
@@ -1292,8 +1595,46 @@
    "title": "Algonquin: Algonquin NT",
    "version": "2014-04-21"
   },
+  "bible_alt": {
+   "date": "2026-12-29",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "alt_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/alt_html.zip"
+    },
+    {
+     "filename": "alt_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/alt_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "alt",
+   "license": "Copyright © 2025-2026 Institute for Bible Translation, Russia",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "Altai, Southern",
+    "name": "Библия: Моисейдиҥ беш бичиги, Матфей",
+    "native": "Алтай",
+    "nt": 1,
+    "ot": 5,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "alt"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Altai, Southern: Southern Altai Bible",
+   "version": "2026-12-29"
+  },
   "bible_alw": {
-   "date": "2025-04-26",
+   "date": "2026-12-29",
    "dest": "scripture",
    "files": [
     {
@@ -1328,7 +1669,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Alaba-K'abeena:  Alaba-K’abeena NT",
-   "version": "2025-04-26"
+   "version": "2026-12-29"
   },
   "bible_aly": {
    "date": "2023-11-10",
@@ -1519,6 +1860,44 @@
    "tier": "eden",
    "title": "Ambai: Ambai NT",
    "version": "2015-03-17"
+  },
+  "bible_amktsc": {
+   "date": "2026-12-29",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "amktsc_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/amktsc_html.zip"
+    },
+    {
+     "filename": "amktsc_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/amktsc_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "amk",
+   "license": "Copyright © 2026 Kartidaya Sahabat Indonesia",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "Ambai",
+    "name": "Alkitab Bahasa Ambai",
+    "native": "Ambai",
+    "nt": 0,
+    "ot": 3,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "amktsc"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Ambai: Ambai NT+",
+   "version": "2026-12-29"
   },
   "bible_amm": {
    "date": "2012-11-17",
@@ -1824,6 +2203,44 @@
    "title": "Anmatyerre: Anmatyerr Bible",
    "version": "2020-07-24"
   },
+  "bible_and": {
+   "date": "2026-12-29",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "and_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/and_html.zip"
+    },
+    {
+     "filename": "and_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/and_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "and",
+   "license": "Copyright © 2026 The Seed Company",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "Ansus",
+    "name": "Alkitab Bahasa Ansus",
+    "native": "Ansus",
+    "nt": 8,
+    "ot": 0,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "and"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Ansus: Ansus NT",
+   "version": "2026-12-29"
+  },
   "bible_anh": {
    "date": "2024-02-11",
    "dest": "scripture",
@@ -1861,6 +2278,44 @@
    "tier": "eden",
    "title": "Nend: Mark in Nend",
    "version": "2024-02-11"
+  },
+  "bible_anl": {
+   "date": "2026-12-30",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "anl_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/anl_html.zip"
+    },
+    {
+     "filename": "anl_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/anl_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "anl",
+   "license": "Copyright © 2025 The Word for the World Southeast Asia",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "Chin, Anu-Hkongso",
+    "name": "N’hra Kly Har Anu Ca",
+    "native": "Anu-Hkongso Chin",
+    "nt": 1,
+    "ot": 0,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "anl"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Chin, Anu-Hkongso: Anu Bible",
+   "version": "2026-12-30"
   },
   "bible_anvNT": {
    "date": "2024-02-11",
@@ -2128,6 +2583,44 @@
    "title": "Sa'a: Sa'a New Testament",
    "version": "2023-04-22"
   },
+  "bible_apd": {
+   "date": "2026-12-30",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "apd_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/apd_html.zip"
+    },
+    {
+     "filename": "apd_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/apd_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "apd",
+   "license": "Copyright © 2026 Pioneer Bible Translators",
+   "meta": {
+    "dc": 0,
+    "direction": "rtl",
+    "language": "سوداني",
+    "name": "الكتاب المقدس بالعاميه السودانيه",
+    "native": "سوداني",
+    "nt": 1,
+    "ot": 0,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "apd"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "سوداني: Sudanese Arabic Bible",
+   "version": "2026-12-30"
+  },
   "bible_apeB": {
    "date": "2015-03-17",
    "dest": "scripture",
@@ -2281,7 +2774,7 @@
    "version": "2024-04-27"
   },
   "bible_apr": {
-   "date": "2025-03-20",
+   "date": "2026-12-16",
    "dest": "scripture",
    "files": [
     {
@@ -2316,10 +2809,10 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Arop-Lokep: Arop-Lokep",
-   "version": "2025-03-20"
+   "version": "2026-12-16"
   },
   "bible_apuNT": {
-   "date": "2014-04-21",
+   "date": "2026-12-30",
    "dest": "scripture",
    "files": [
     {
@@ -2341,7 +2834,7 @@
     "dc": 0,
     "direction": "ltr",
     "language": "Apurinã",
-    "name": "Teoso sãkire amaneri",
+    "name": "Apurinã",
     "native": "Apurinã",
     "nt": 27,
     "ot": 0,
@@ -2354,7 +2847,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Apurinã: Apurinã NT",
-   "version": "2014-04-21"
+   "version": "2026-12-30"
   },
   "bible_apwNT": {
    "date": "2014-04-21",
@@ -2471,7 +2964,7 @@
    "version": "2025-07-02"
   },
   "bible_arb-vd": {
-   "date": "2020-08-03",
+   "date": "2026-12-22",
    "dest": "scripture",
    "files": [
     {
@@ -2505,7 +2998,45 @@
    "rule": "bible_ancient_to_today",
    "tier": "seed",
    "title": "Arabic: Arabic Van Dyck Bible",
-   "version": "2020-08-03"
+   "version": "2026-12-22"
+  },
+  "bible_arbgn": {
+   "date": "2026-12-30",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "arbgn_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/arbgn_html.zip"
+    },
+    {
+     "filename": "arbgn_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/arbgn_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "arb",
+   "license": "Copyright © 2026 Bible Society in Lebanon",
+   "meta": {
+    "dc": 0,
+    "direction": "rtl",
+    "language": "Arabic, Standard",
+    "name": "الترجمة العربية المشتركة",
+    "native": "العربية",
+    "nt": 27,
+    "ot": 39,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "arbgn"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Arabic, Standard: Good News Arabic 2025",
+   "version": "2026-12-30"
   },
   "bible_arbnav": {
    "date": "2025-04-25",
@@ -2544,6 +3075,44 @@
    "tier": "eden",
    "title": "Arabic, Standard: New Arabic Version (Book of Life)",
    "version": "2025-04-25"
+  },
+  "bible_arbtm": {
+   "date": "2026-12-30",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "arbtm_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/arbtm_html.zip"
+    },
+    {
+     "filename": "arbtm_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/arbtm_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "arb",
+   "license": "Copyright © 2021 Al Kalima Al Kalima",
+   "meta": {
+    "dc": 0,
+    "direction": "rtl",
+    "language": "العربية",
+    "name": "المعنى الصحيح لإنجيل المسيح",
+    "native": "العربية",
+    "nt": 27,
+    "ot": 28,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "arbtm"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "العربية: Arabic, Standard: المعنى الصحيح لإنجيل المسيح (New Testament+)",
+   "version": "2026-12-30"
   },
   "bible_are": {
    "date": "2019-05-14",
@@ -2697,7 +3266,7 @@
    "version": "2015-05-06"
   },
   "bible_asg": {
-   "date": "2025-07-09",
+   "date": "2026-12-31",
    "dest": "scripture",
    "files": [
     {
@@ -2722,7 +3291,7 @@
     "name": "Cishingini Agwara Kambari [asg]",
     "native": "Cishingini",
     "nt": 0,
-    "ot": 31,
+    "ot": 37,
     "public_domain": false,
     "script": "Latin",
     "translation": "asg"
@@ -2732,7 +3301,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Cishingini: Cishingini Bible",
-   "version": "2025-07-09"
+   "version": "2026-12-31"
   },
   "bible_asj": {
    "date": "2025-04-26",
@@ -3075,6 +3644,44 @@
    "tier": "eden",
    "title": "Waorani: Waorani NT",
    "version": "2014-04-30"
+  },
+  "bible_auh": {
+   "date": "2026-12-31",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "auh_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/auh_html.zip"
+    },
+    {
+     "filename": "auh_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/auh_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "auh",
+   "license": "Copyright © 2025 The Word for the World International",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "Aushi",
+    "name": "Aushi Bible Translation",
+    "native": "Aushi",
+    "nt": 3,
+    "ot": 0,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "auh"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Aushi: Aushi Bible",
+   "version": "2026-12-31"
   },
   "bible_aui": {
    "date": "2014-06-02",
@@ -10246,6 +10853,43 @@
    "title": "German, Standard: German Unrevised Elberfelder Bible",
    "version": "2023-09-19"
   },
+  "bible_deufb": {
+   "date": "2027-01-01",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "deufb_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/deufb_html.zip"
+    },
+    {
+     "filename": "deufb_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/deufb_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "deu",
+   "license": "Public domain",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "German, Standard",
+    "name": "Freiheitsbibel",
+    "native": "Deutsch",
+    "nt": 27,
+    "ot": 5,
+    "public_domain": true,
+    "script": "Latin",
+    "translation": "deufb"
+   },
+   "post": "unzip",
+   "rule": "bible_public_domain",
+   "tier": "ark",
+   "title": "German, Standard: German Freedom Bible",
+   "version": "2027-01-01"
+  },
   "bible_deutkw": {
    "date": "2025-08-30",
    "dest": "scripture",
@@ -11022,7 +11666,7 @@
    "home": "https://ebible.org",
    "kind": "bible",
    "lang": "dwr",
-   "license": "Copyright © 2011 Wycliffe Bible Translators, Inc.",
+   "license": "Copyright © 2011-2024 The Word for the World",
    "meta": {
     "dc": 0,
     "direction": "ltr",
@@ -11575,7 +12219,7 @@
    "version": "2023-04-06"
   },
   "bible_eng-Brenton": {
-   "date": "2026-11-04",
+   "date": "2026-12-02",
    "dest": "scripture",
    "files": [
     {
@@ -11600,7 +12244,7 @@
     "name": "Brenton Septuagint Translation",
     "native": "English",
     "nt": 0,
-    "ot": 37,
+    "ot": 36,
     "public_domain": true,
     "script": "Latin",
     "translation": "eng-Brenton"
@@ -11609,10 +12253,10 @@
    "rule": "bible_ancient_to_today",
    "tier": "seed",
    "title": "English: Brenton English Septuagint",
-   "version": "2026-11-04"
+   "version": "2026-12-02"
   },
   "bible_eng-asv": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -11646,7 +12290,7 @@
    "rule": "bible_ancient_to_today",
    "tier": "seed",
    "title": "English: American Standard Version (1901)",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_eng-glw": {
    "date": "2018-08-24",
@@ -11761,7 +12405,7 @@
    "version": "2026-11-15"
   },
   "bible_eng-lxx2012": {
-   "date": "2026-03-12",
+   "date": "2026-12-02",
    "dest": "scripture",
    "files": [
     {
@@ -11786,7 +12430,7 @@
     "name": "LXX2012: Septuagint in American English 2012",
     "native": "English",
     "nt": 0,
-    "ot": 39,
+    "ot": 38,
     "public_domain": true,
     "script": "Latin",
     "translation": "eng-lxx2012"
@@ -11795,10 +12439,10 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "English: LXX2012 U. S. English",
-   "version": "2026-03-12"
+   "version": "2026-12-02"
   },
   "bible_eng-rv": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -11832,10 +12476,10 @@
    "rule": "bible_ancient_to_today",
    "tier": "seed",
    "title": "English: Revised Version",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_eng-t4t": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -11870,10 +12514,10 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "English: Translation for Translators",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_eng-uk-lxx2012": {
-   "date": "2025-12-19",
+   "date": "2026-12-02",
    "dest": "scripture",
    "files": [
     {
@@ -11898,7 +12542,7 @@
     "name": "LXX2012: Septuagint in British/International English 2012",
     "native": "English",
     "nt": 0,
-    "ot": 39,
+    "ot": 38,
     "public_domain": true,
     "script": "Latin",
     "translation": "eng-uk-lxx2012"
@@ -11907,10 +12551,10 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "English: British English Septuagint 2012",
-   "version": "2025-12-19"
+   "version": "2026-12-02"
   },
   "bible_eng-web": {
-   "date": "2026-11-13",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -11944,10 +12588,10 @@
    "rule": "bible_ancient_to_today",
    "tier": "seed",
    "title": "English: World English Bible Classic",
-   "version": "2026-11-13"
+   "version": "2026-12-25"
   },
   "bible_eng-web-c": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -11981,10 +12625,10 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "English: World English Bible (Catholic)",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_eng-webbe": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -12018,7 +12662,7 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "English: World English Bible British Edition with Deuterocanon",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_engBBE": {
    "date": "2020-04-17",
@@ -12095,7 +12739,7 @@
    "version": "2019-11-15"
   },
   "bible_engDRA": {
-   "date": "2022-11-03",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -12129,10 +12773,10 @@
    "rule": "bible_ancient_to_today",
    "tier": "seed",
    "title": "English: Douay-Rheims 1899",
-   "version": "2022-11-03"
+   "version": "2026-12-25"
   },
   "bible_engPEV": {
-   "date": "2026-10-30",
+   "date": "2026-12-07",
    "dest": "scripture",
    "files": [
     {
@@ -12167,7 +12811,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "English: Plain English Version",
-   "version": "2026-10-30"
+   "version": "2026-12-07"
   },
   "bible_engULB": {
    "date": "2020-12-04",
@@ -12283,7 +12927,7 @@
    "version": "2021-11-23"
   },
   "bible_engasvbt": {
-   "date": "2026-11-13",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -12317,7 +12961,7 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "English: ASV Byzantine Text",
-   "version": "2026-11-13"
+   "version": "2026-12-25"
   },
   "bible_engbarkly": {
    "date": "2026-04-14",
@@ -12358,7 +13002,7 @@
    "version": "2026-04-14"
   },
   "bible_engbsb": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -12392,7 +13036,7 @@
    "rule": "bible_ancient_to_today",
    "tier": "seed",
    "title": "English: English Berean Standard Bible",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_enge2t": {
    "date": "2025-10-24",
@@ -12471,7 +13115,7 @@
    "version": "2020-12-20"
   },
   "bible_engf35": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -12506,10 +13150,10 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "English: Family 35 NT",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_engfbv": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -12544,7 +13188,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "English: Free Bible Version",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_enggnv": {
    "date": "2024-03-16",
@@ -12695,7 +13339,7 @@
    "version": "2020-10-14"
   },
   "bible_englsv": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -12730,7 +13374,44 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "English: English LSV",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
+  },
+  "bible_englxx2026": {
+   "date": "2026-12-25",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "englxx2026_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/englxx2026_html.zip"
+    },
+    {
+     "filename": "englxx2026_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/englxx2026_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "eng",
+   "license": "Public domain",
+   "meta": {
+    "dc": 1,
+    "direction": "ltr",
+    "language": "English",
+    "name": "New Sir Brenton Septuagint",
+    "native": "English",
+    "nt": 0,
+    "ot": 38,
+    "public_domain": true,
+    "script": "Latin",
+    "translation": "englxx2026"
+   },
+   "post": "unzip",
+   "rule": "bible_public_domain",
+   "tier": "ark",
+   "title": "English: New Sir Brenton Septuagint",
+   "version": "2026-12-25"
   },
   "bible_englxxup": {
    "date": "2026-11-23",
@@ -12770,7 +13451,7 @@
    "version": "2026-11-23"
   },
   "bible_engmet": {
-   "date": "2026-11-06",
+   "date": "2026-12-28",
    "dest": "scripture",
    "files": [
     {
@@ -12804,10 +13485,10 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "English: Masoretic English Tanakh",
-   "version": "2026-11-06"
+   "version": "2026-12-28"
   },
   "bible_engmsb": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -12841,10 +13522,10 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "English: Majority Standard BIble",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_engnet": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -12879,7 +13560,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "English: NET Bible",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_engnna": {
    "date": "2026-01-06",
@@ -12957,7 +13638,7 @@
    "version": "2019-10-24"
   },
   "bible_engoebcw": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -12991,10 +13672,10 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "English: Open English Bible (Commonwealth)",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_engoebus": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -13028,10 +13709,10 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "English: Open English Bible (US)",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_engojb": {
-   "date": "2026-01-06",
+   "date": "2026-12-22",
    "dest": "scripture",
    "files": [
     {
@@ -13066,7 +13747,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "English: The Orthodox Jewish Bible -  Tanakh and Orthodox Jewish Brit Chadasha - The Holy Bible",
-   "version": "2026-01-06"
+   "version": "2026-12-22"
   },
   "bible_engoke": {
    "date": "2020-12-20",
@@ -13143,8 +13824,45 @@
    "title": "English: One Unity Resource Bible",
    "version": "2024-12-05"
   },
+  "bible_engset": {
+   "date": "2026-12-29",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "engset_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/engset_html.zip"
+    },
+    {
+     "filename": "engset_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/engset_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "eng",
+   "license": "Public domain",
+   "meta": {
+    "dc": 13,
+    "direction": "ltr",
+    "language": "English",
+    "name": "Septuagint English Tanakh",
+    "native": "English",
+    "nt": 0,
+    "ot": 39,
+    "public_domain": true,
+    "script": "Latin",
+    "translation": "engset"
+   },
+   "post": "unzip",
+   "rule": "bible_public_domain",
+   "tier": "ark",
+   "title": "English: Septuagint English Tanakh",
+   "version": "2026-12-29"
+  },
   "bible_engtcent": {
-   "date": "2026-11-13",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -13179,7 +13897,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "English: Text-Critical English NT",
-   "version": "2026-11-13"
+   "version": "2026-12-25"
   },
   "bible_engtnt": {
    "date": "2020-12-20",
@@ -13219,7 +13937,7 @@
    "version": "2020-12-20"
   },
   "bible_engwebp": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -13241,7 +13959,7 @@
     "dc": 0,
     "direction": "ltr",
     "language": "English",
-    "name": "World English Bible",
+    "name": "World English Bible Updated",
     "native": "English",
     "nt": 27,
     "ot": 39,
@@ -13252,11 +13970,11 @@
    "post": "unzip",
    "rule": "bible_ancient_to_today",
    "tier": "seed",
-   "title": "English: World English Bible",
-   "version": "2026-10-30"
+   "title": "English: World English Bible Updated",
+   "version": "2026-12-25"
   },
   "bible_engwebpb": {
-   "date": "2026-10-17",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -13290,7 +14008,7 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "English: World English Bible British Edition",
-   "version": "2026-10-17"
+   "version": "2026-12-25"
   },
   "bible_engwebster": {
    "date": "2024-08-01",
@@ -13330,7 +14048,7 @@
    "version": "2024-08-01"
   },
   "bible_engwebu": {
-   "date": "2026-11-17",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -13352,7 +14070,7 @@
     "dc": 15,
     "direction": "ltr",
     "language": "English",
-    "name": "World English Bible Updated",
+    "name": "World English Bible Updated with Deuterocanon",
     "native": "English",
     "nt": 27,
     "ot": 39,
@@ -13363,11 +14081,11 @@
    "post": "unzip",
    "rule": "bible_public_domain",
    "tier": "ark",
-   "title": "English: World English Bible Updated",
-   "version": "2026-11-17"
+   "title": "English: World English Bible Updated with Deuterocanon",
+   "version": "2026-12-25"
   },
   "bible_engwmb": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -13401,10 +14119,10 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "English: World Messianic Bible",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_engwmbb": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -13438,7 +14156,7 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "English: World Messianic Bible British Edition",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_engwyc2017": {
    "date": "2019-09-26",
@@ -13743,7 +14461,7 @@
    "version": "2014-04-25"
   },
   "bible_etr": {
-   "date": "2026-12-01",
+   "date": "2026-12-24",
    "dest": "scripture",
    "files": [
     {
@@ -13778,7 +14496,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Edolo: Edolo Bible",
-   "version": "2026-12-01"
+   "version": "2026-12-24"
   },
   "bible_ewe": {
    "date": "2025-05-01",
@@ -14085,7 +14803,7 @@
    "version": "2015-01-02"
   },
   "bible_fraLSG": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -14119,10 +14837,10 @@
    "rule": "bible_ancient_to_today",
    "tier": "seed",
    "title": "French: French Louis Segond 1910 Bible",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_fra_fob": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -14156,7 +14874,7 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "French: French Ostervald Bible",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_frajnd": {
    "date": "2025-05-02",
@@ -14234,7 +14952,7 @@
    "version": "2026-11-20"
   },
   "bible_frasbl": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -14268,7 +14986,7 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "French: French Free Holy Bible for the World",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_fue": {
    "date": "2014-10-16",
@@ -14879,7 +15597,7 @@
    "version": "2025-05-02"
   },
   "bible_gel": {
-   "date": "2025-05-02",
+   "date": "2026-12-23",
    "dest": "scripture",
    "files": [
     {
@@ -14914,7 +15632,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "ut-Ma'in: ut-Ma’in: ut-Mai'n Scripture portions (Bible)",
-   "version": "2025-05-02"
+   "version": "2026-12-23"
   },
   "bible_gfk": {
    "date": "2022-03-02",
@@ -15715,7 +16433,7 @@
    "version": "2023-04-09"
   },
   "bible_goj": {
-   "date": "2025-05-03",
+   "date": "2026-12-22",
    "dest": "scripture",
    "files": [
     {
@@ -15750,7 +16468,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Gowlan: Gowlan NT",
-   "version": "2025-05-03"
+   "version": "2026-12-22"
   },
   "bible_gok": {
    "date": "2025-05-03",
@@ -15789,6 +16507,44 @@
    "tier": "eden",
    "title": "Gowli: Gawli NT",
    "version": "2025-05-03"
+  },
+  "bible_gqa": {
+   "date": "2025-07-02",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "gqa_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/gqa_html.zip"
+    },
+    {
+     "filename": "gqa_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/gqa_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "gqa",
+   "license": "Copyright © 2r025 Luke Initiative for Scripture Translationand The Seed Company",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "Ga'anda",
+    "name": "Ga'anda",
+    "native": "Ga'anda",
+    "nt": 11,
+    "ot": 0,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "gqa"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Ga'anda: Ga'anda NT+",
+   "version": "2025-07-02"
   },
   "bible_grc-tisch": {
    "any_lang": true,
@@ -15830,7 +16586,7 @@
   },
   "bible_grcbrent": {
    "any_lang": true,
-   "date": "2026-11-04",
+   "date": "2026-12-19",
    "dest": "scripture",
    "files": [
     {
@@ -15864,7 +16620,7 @@
    "rule": "bible_ancient_to_today",
    "tier": "seed",
    "title": "Greek, Ancient: Brenton Septuagint",
-   "version": "2026-11-04"
+   "version": "2026-12-19"
   },
   "bible_grcbyz": {
    "any_lang": true,
@@ -16057,7 +16813,7 @@
    "version": "2026-10-30"
   },
   "bible_grcsr": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -16091,11 +16847,11 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "Greek, Ancient: Solid Rock Greek New Testament",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_grctcgnt": {
    "any_lang": true,
-   "date": "2026-11-13",
+   "date": "2026-12-07",
    "dest": "scripture",
    "files": [
     {
@@ -16129,7 +16885,7 @@
    "rule": "bible_ancient_to_today",
    "tier": "seed",
    "title": "Greek, Ancient: Text-Critical Greek NT",
-   "version": "2026-11-13"
+   "version": "2026-12-07"
   },
   "bible_grctr": {
    "any_lang": true,
@@ -16854,7 +17610,7 @@
    "version": "2019-05-14"
   },
   "bible_gvs": {
-   "date": "2026-11-30",
+   "date": "2026-12-31",
    "dest": "scripture",
    "files": [
     {
@@ -16889,7 +17645,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Gumawana: Gumawana Bible",
-   "version": "2026-11-30"
+   "version": "2026-12-31"
   },
   "bible_gwiNT": {
    "date": "2014-04-25",
@@ -17119,7 +17875,7 @@
    "version": "2020-03-10"
   },
   "bible_hatbsa": {
-   "date": "2026-06-11",
+   "date": "2026-12-29",
    "dest": "scripture",
    "files": [
     {
@@ -17154,7 +17910,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Haitian: Haitian Creole Bible 2023",
-   "version": "2026-06-11"
+   "version": "2026-12-29"
   },
   "bible_hausa": {
    "date": "2025-05-03",
@@ -17912,7 +18668,7 @@
    "version": "2026-07-16"
   },
   "bible_hltmcsb": {
-   "date": "2026-10-19",
+   "date": "2026-12-17",
    "dest": "scripture",
    "files": [
     {
@@ -17946,7 +18702,7 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "Chin, Matu: Matupi Chin Standard Bible 2019",
-   "version": "2026-10-19"
+   "version": "2026-12-17"
   },
   "bible_hltthb": {
    "date": "2026-07-26",
@@ -18215,7 +18971,7 @@
    "version": "2025-07-11"
   },
   "bible_hrebt": {
-   "date": "2026-11-11",
+   "date": "2026-12-24",
    "dest": "scripture",
    "files": [
     {
@@ -18240,7 +18996,7 @@
     "name": "Hset Hadròeh",
     "native": "Hre",
     "nt": 27,
-    "ot": 3,
+    "ot": 4,
     "public_domain": false,
     "script": "Latin",
     "translation": "hrebt"
@@ -18250,7 +19006,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Hre: Hre NT (Baq Thi)",
-   "version": "2026-11-11"
+   "version": "2026-12-24"
   },
   "bible_hru": {
    "date": "2025-05-03",
@@ -19656,7 +20412,7 @@
    "version": "2019-12-17"
   },
   "bible_itafb": {
-   "date": "2026-12-01",
+   "date": "2026-12-14",
    "dest": "scripture",
    "files": [
     {
@@ -19675,13 +20431,13 @@
    "lang": "ita",
    "license": "Public domain",
    "meta": {
-    "dc": 0,
+    "dc": 12,
     "direction": "ltr",
     "language": "Italian",
     "name": "Bibbia della libertà italiana",
     "native": "italiano",
     "nt": 27,
-    "ot": 6,
+    "ot": 39,
     "public_domain": true,
     "script": "Latin",
     "translation": "itafb"
@@ -19690,7 +20446,7 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "Italian: Italian Freedom Bible",
-   "version": "2026-12-01"
+   "version": "2026-12-14"
   },
   "bible_iws": {
    "date": "2012-10-23",
@@ -20262,7 +21018,7 @@
    "version": "2023-02-24"
   },
   "bible_jpnm": {
-   "date": "2026-11-25",
+   "date": "2026-12-31",
    "dest": "scripture",
    "files": [
     {
@@ -20296,7 +21052,7 @@
    "rule": "bible_ancient_to_today",
    "tier": "seed",
    "title": "Japanese: Japanese Freedom Bible",
-   "version": "2026-11-25"
+   "version": "2026-12-31"
   },
   "bible_jum": {
    "date": "2025-05-06",
@@ -20413,7 +21169,7 @@
    "version": "2014-04-27"
   },
   "bible_kanirv": {
-   "date": "2023-04-12",
+   "date": "2026-12-22",
    "dest": "scripture",
    "files": [
     {
@@ -20448,7 +21204,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Kannada: Kannada Indian Revised Version Bible",
-   "version": "2023-04-12"
+   "version": "2026-12-22"
   },
   "bible_kanokcv": {
    "date": "2025-05-06",
@@ -22765,7 +23521,7 @@
    "version": "2017-03-15"
   },
   "bible_kqf": {
-   "date": "2026-11-13",
+   "date": "2026-12-18",
    "dest": "scripture",
    "files": [
     {
@@ -22800,7 +23556,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Kakabai: Kakabai Bible portions",
-   "version": "2026-11-13"
+   "version": "2026-12-18"
   },
   "bible_kql": {
    "date": "2025-05-07",
@@ -22955,7 +23711,7 @@
    "version": "2015-01-26"
   },
   "bible_ksj": {
-   "date": "2026-11-08",
+   "date": "2026-12-30",
    "dest": "scripture",
    "files": [
     {
@@ -22990,7 +23746,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Uare: Uare NT",
-   "version": "2026-11-08"
+   "version": "2026-12-30"
   },
   "bible_ksr": {
    "date": "2015-01-26",
@@ -23525,7 +24281,7 @@
    "version": "2015-01-26"
   },
   "bible_kwo": {
-   "date": "2026-11-29",
+   "date": "2026-12-24",
    "dest": "scripture",
    "files": [
     {
@@ -23560,7 +24316,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Kwomtari: Kwomtari (Glefe) Bible",
-   "version": "2026-11-29"
+   "version": "2026-12-24"
   },
   "bible_kxv": {
    "date": "2025-05-07",
@@ -23979,6 +24735,44 @@
    "tier": "seed",
    "title": "Latin: Clementine Vulgate 1598",
    "version": "2014-08-23"
+  },
+  "bible_latbse": {
+   "date": "2026-12-31",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "latbse_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/latbse_html.zip"
+    },
+    {
+     "filename": "latbse_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/latbse_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "lat",
+   "license": "Copyright © 2026 Oratio Press LLC",
+   "meta": {
+    "dc": 14,
+    "direction": "ltr",
+    "language": "Latin",
+    "name": "Biblia Sacra Evangelica",
+    "native": "Latine",
+    "nt": 27,
+    "ot": 39,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "latbse"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Latin: Latin BSE",
+   "version": "2026-12-31"
   },
   "bible_lbb": {
    "date": "2026-06-23",
@@ -26147,7 +26941,7 @@
    "version": "2015-03-17"
   },
   "bible_met": {
-   "date": "2026-11-12",
+   "date": "2026-12-05",
    "dest": "scripture",
    "files": [
     {
@@ -26182,7 +26976,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Mato: Mato Bible",
-   "version": "2026-11-12"
+   "version": "2026-12-05"
   },
   "bible_meu": {
    "date": "2020-10-09",
@@ -27097,7 +27891,7 @@
    "version": "2014-04-30"
   },
   "bible_mkj": {
-   "date": "2026-11-24",
+   "date": "2026-12-31",
    "dest": "scripture",
    "files": [
     {
@@ -27132,7 +27926,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Mokilese: Mokilese Bible",
-   "version": "2026-11-24"
+   "version": "2026-12-31"
   },
   "bible_mkl": {
    "date": "2014-10-02",
@@ -27629,7 +28423,7 @@
    "version": "2014-12-09"
   },
   "bible_mpa": {
-   "date": "2025-05-14",
+   "date": "2026-12-22",
    "dest": "scripture",
    "files": [
     {
@@ -27664,7 +28458,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Mpoto: Mpoto NT",
-   "version": "2025-05-14"
+   "version": "2026-12-22"
   },
   "bible_mph": {
    "date": "2026-11-03",
@@ -29564,7 +30358,7 @@
    "version": "2025-03-12"
   },
   "bible_ncf": {
-   "date": "2026-11-05",
+   "date": "2026-12-19",
    "dest": "scripture",
    "files": [
     {
@@ -29599,7 +30393,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Notsi: Notsi NT",
-   "version": "2026-11-05"
+   "version": "2026-12-19"
   },
   "bible_nchBl": {
    "date": "2014-04-30",
@@ -30703,7 +31497,7 @@
    "version": "2023-01-23"
   },
   "bible_nld1939": {
-   "date": "2024-08-06",
+   "date": "2026-12-18",
    "dest": "scripture",
    "files": [
     {
@@ -30737,7 +31531,7 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "Dutch: Dutch Bible, Petrus Canisius",
-   "version": "2024-08-06"
+   "version": "2026-12-18"
   },
   "bible_nldgbv": {
    "date": "2025-05-17",
@@ -30815,6 +31609,80 @@
    "title": "Dutch: Dutch NBG 1951 Bible",
    "version": "2024-08-13"
   },
+  "bible_nldov": {
+   "date": "2027-01-01",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "nldov_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/nldov_html.zip"
+    },
+    {
+     "filename": "nldov_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/nldov_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "nld",
+   "license": "Public domain",
+   "meta": {
+    "dc": 15,
+    "direction": "ltr",
+    "language": "Dutch",
+    "name": "OpenVertaling",
+    "native": "Nederlandse taal",
+    "nt": 27,
+    "ot": 39,
+    "public_domain": true,
+    "script": "Latin",
+    "translation": "nldov"
+   },
+   "post": "unzip",
+   "rule": "bible_public_domain",
+   "tier": "ark",
+   "title": "Dutch: Dutch OpenVertaling",
+   "version": "2027-01-01"
+  },
+  "bible_nldow": {
+   "date": "2027-01-01",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "nldow_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/nldow_html.zip"
+    },
+    {
+     "filename": "nldow_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/nldow_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "nld",
+   "license": "Public domain",
+   "meta": {
+    "dc": 15,
+    "direction": "ltr",
+    "language": "Dutch",
+    "name": "OpenWoord (een parafrase van de Statenvertaling)",
+    "native": "Nederlandse taal",
+    "nt": 27,
+    "ot": 39,
+    "public_domain": true,
+    "script": "Latin",
+    "translation": "nldow"
+   },
+   "post": "unzip",
+   "rule": "bible_public_domain",
+   "tier": "ark",
+   "title": "Dutch: Dutch OpenWoord",
+   "version": "2027-01-01"
+  },
   "bible_nlg": {
    "date": "2021-11-30",
    "dest": "scripture",
@@ -30852,6 +31720,44 @@
    "tier": "eden",
    "title": "Gela: Gela Bible",
    "version": "2021-11-30"
+  },
+  "bible_nlx": {
+   "date": "2024-02-11",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "nlx_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/nlx_html.zip"
+    },
+    {
+     "filename": "nlx_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/nlx_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "nlx",
+   "license": "Copyright © 2020 The Word for the World International",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "Nahali",
+    "name": "खेरलो वचन",
+    "native": "Nahali",
+    "nt": 27,
+    "ot": 0,
+    "public_domain": false,
+    "script": "Devanagari",
+    "translation": "nlx"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Nahali: Nahali: खेरलो वचन (Bible)",
+   "version": "2024-02-11"
   },
   "bible_nmws": {
    "date": "2023-08-25",
@@ -31348,7 +32254,7 @@
    "version": "2014-04-30"
   },
   "bible_nrz": {
-   "date": "2026-11-19",
+   "date": "2026-12-15",
    "dest": "scripture",
    "files": [
     {
@@ -31383,7 +32289,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Lala: Nara NT",
-   "version": "2026-11-19"
+   "version": "2026-12-15"
   },
   "bible_nsn": {
    "date": "2012-01-19",
@@ -31424,7 +32330,7 @@
    "version": "2012-01-19"
   },
   "bible_nss": {
-   "date": "2026-12-01",
+   "date": "2026-12-30",
    "dest": "scripture",
    "files": [
     {
@@ -31459,7 +32365,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Nali: Nali Bible",
-   "version": "2026-12-01"
+   "version": "2026-12-30"
   },
   "bible_ntj": {
    "date": "2021-11-12",
@@ -34992,7 +35898,7 @@
    "version": "2014-04-30"
   },
   "bible_rai": {
-   "date": "2025-08-30",
+   "date": "2026-12-19",
    "dest": "scripture",
    "files": [
     {
@@ -35027,7 +35933,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Ramoaaina: Ramoaaina NT+",
-   "version": "2025-08-30"
+   "version": "2026-12-19"
   },
   "bible_reg": {
    "date": "2020-10-06",
@@ -35600,7 +36506,7 @@
    "version": "2025-06-27"
   },
   "bible_rmyArli": {
-   "date": "2026-11-25",
+   "date": "2026-12-30",
    "dest": "scripture",
    "files": [
     {
@@ -35635,7 +36541,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Romani, Vlax: Arli Luke",
-   "version": "2026-11-25"
+   "version": "2026-12-30"
   },
   "bible_rmyChergash": {
    "date": "2025-06-28",
@@ -35828,7 +36734,7 @@
    "version": "2025-06-28"
   },
   "bible_ron1924": {
-   "date": "2022-01-13",
+   "date": "2026-12-16",
    "dest": "scripture",
    "files": [
     {
@@ -35862,48 +36768,10 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "Romanian: Romanian Bible (Cyrillic)",
-   "version": "2022-01-13"
-  },
-  "bible_ronBayash": {
-   "date": "2026-12-01",
-   "dest": "scripture",
-   "files": [
-    {
-     "filename": "ronBayash_html.zip",
-     "role": "html",
-     "url": "https://ebible.org/Scriptures/ronBayash_html.zip"
-    },
-    {
-     "filename": "ronBayash_usfm.zip",
-     "role": "usfm",
-     "url": "https://ebible.org/Scriptures/ronBayash_usfm.zip"
-    }
-   ],
-   "home": "https://ebible.org",
-   "kind": "bible",
-   "lang": "ron",
-   "license": "Copyright ©  ",
-   "meta": {
-    "dc": 0,
-    "direction": "ltr",
-    "language": "Romanian",
-    "name": "Sfanta Biblie",
-    "native": "Bayash",
-    "nt": 1,
-    "ot": 0,
-    "public_domain": false,
-    "script": "Latin",
-    "translation": "ronBayash"
-   },
-   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
-   "post": "unzip",
-   "rule": "bible_every_language",
-   "tier": "eden",
-   "title": "Romanian: Bayash Bible",
-   "version": "2026-12-01"
+   "version": "2026-12-16"
   },
   "bible_ronbl": {
-   "date": "2026-10-28",
+   "date": "2026-12-08",
    "dest": "scripture",
    "files": [
     {
@@ -35937,7 +36805,7 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "Romanian: Romanian Free Holy Bible",
-   "version": "2026-10-28"
+   "version": "2026-12-08"
   },
   "bible_ronludari": {
    "date": "2026-07-15",
@@ -36282,7 +37150,7 @@
    "version": "2025-07-02"
   },
   "bible_rusfb": {
-   "date": "2026-11-16",
+   "date": "2026-12-16",
    "dest": "scripture",
    "files": [
     {
@@ -36301,7 +37169,7 @@
    "lang": "rus",
    "license": "Public domain",
    "meta": {
-    "dc": 0,
+    "dc": 14,
     "direction": "ltr",
     "language": "Russian",
     "name": "Библия свободы",
@@ -36316,7 +37184,7 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "Russian: Russian Freedom Bible",
-   "version": "2026-11-16"
+   "version": "2026-12-16"
   },
   "bible_russyn": {
    "date": "2022-11-25",
@@ -38521,7 +39389,7 @@
    "version": "2013-12-13"
   },
   "bible_spabes": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -38555,10 +39423,10 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "Spanish: La Biblia en Español Sencillo",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_spabll": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -38592,10 +39460,10 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "Spanish: Spanish BLL",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_spablm": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -38629,7 +39497,7 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "Spanish: Spanish Free Bible for the World",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_spaonbv": {
    "date": "2025-05-21",
@@ -38670,7 +39538,7 @@
    "version": "2025-05-21"
   },
   "bible_spapddpt": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -38705,10 +39573,10 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Spanish: Spanish Bible (God's Word for You)",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_sparvg": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -38743,10 +39611,10 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Spanish: RVG Spanish Bible",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_spav1602p": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -38781,10 +39649,10 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Spanish: Spanish Valera Purificada",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_spavbl": {
-   "date": "2026-10-30",
+   "date": "2026-12-25",
    "dest": "scripture",
    "files": [
     {
@@ -38819,7 +39687,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Spanish: Spanish Free Bible Version",
-   "version": "2026-10-30"
+   "version": "2026-12-25"
   },
   "bible_spl": {
    "date": "2012-10-23",
@@ -40718,46 +41586,8 @@
    "title": "Torres Strait Creole: Yumplatok Bible",
    "version": "2024-04-12"
   },
-  "bible_tczchongthu": {
-   "date": "2026-11-26",
-   "dest": "scripture",
-   "files": [
-    {
-     "filename": "tczchongthu_html.zip",
-     "role": "html",
-     "url": "https://ebible.org/Scriptures/tczchongthu_html.zip"
-    },
-    {
-     "filename": "tczchongthu_usfm.zip",
-     "role": "usfm",
-     "url": "https://ebible.org/Scriptures/tczchongthu_usfm.zip"
-    }
-   ],
-   "home": "https://ebible.org",
-   "kind": "bible",
-   "lang": "tcz",
-   "license": "Copyright © 2020 Chongthu Bible Translation Team",
-   "meta": {
-    "dc": 0,
-    "direction": "ltr",
-    "language": "Chin, Thado",
-    "name": "PATHEN LEKHABU THENG",
-    "native": "Chongthu",
-    "nt": 27,
-    "ot": 39,
-    "public_domain": false,
-    "script": "Latin",
-    "translation": "tczchongthu"
-   },
-   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
-   "post": "unzip",
-   "rule": "bible_every_language",
-   "tier": "eden",
-   "title": "Chin, Thado: Chongthu Bible",
-   "version": "2026-11-26"
-  },
   "bible_tdt": {
-   "date": "2026-11-30",
+   "date": "2026-12-21",
    "dest": "scripture",
    "files": [
     {
@@ -40792,7 +41622,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Tetun Dili: Tetun Dili NT",
-   "version": "2026-11-30"
+   "version": "2026-12-21"
   },
   "bible_tdx": {
    "date": "2024-12-05",
@@ -42616,7 +43446,7 @@
    "version": "2026-11-19"
   },
   "bible_tsnsa": {
-   "date": "2026-11-24",
+   "date": "2026-12-21",
    "dest": "scripture",
    "files": [
     {
@@ -42640,7 +43470,7 @@
     "language": "Tswana",
     "name": "Baebele ya Setswana sa Aforika Borwa",
     "native": "Setswana",
-    "nt": 1,
+    "nt": 5,
     "ot": 0,
     "public_domain": true,
     "script": "Latin",
@@ -42650,7 +43480,7 @@
    "rule": "bible_public_domain",
    "tier": "ark",
    "title": "Tswana: South African Tswana Bible",
-   "version": "2026-11-24"
+   "version": "2026-12-21"
   },
   "bible_tsw": {
    "date": "2025-07-09",
@@ -43071,7 +43901,7 @@
    "version": "2025-05-21"
   },
   "bible_turytc": {
-   "date": "2026-11-27",
+   "date": "2026-12-30",
    "dest": "scripture",
    "files": [
     {
@@ -43106,7 +43936,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Turkish: Turkish WEB",
-   "version": "2026-11-27"
+   "version": "2026-12-30"
   },
   "bible_tvk": {
    "date": "2016-09-06",
@@ -44473,6 +45303,44 @@
    "title": "Urdu: Urdu IRV Bible",
    "version": "2023-01-03"
   },
+  "bible_urdgvb": {
+   "date": "2026-01-21",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "urdgvb_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/urdgvb_html.zip"
+    },
+    {
+     "filename": "urdgvb_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/urdgvb_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "urd",
+   "license": "Copyright © 2019 Urdu Geo Version",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "Urdu",
+    "name": "কিতাবে-মুকদ্দস",
+    "native": "উর্দু",
+    "nt": 27,
+    "ot": 39,
+    "public_domain": false,
+    "script": "Devanagari",
+    "translation": "urdgvb"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Urdu: Urdu Geo Version Bangla Script",
+   "version": "2026-01-21"
+  },
   "bible_urdgvh": {
    "date": "2024-09-20",
    "dest": "scripture",
@@ -44501,7 +45369,7 @@
     "nt": 27,
     "ot": 39,
     "public_domain": false,
-    "script": "Latin",
+    "script": "Hindi",
     "translation": "urdgvh"
    },
    "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
@@ -44511,8 +45379,46 @@
    "title": "Urdu: Urdu Geo Bible, Hindi Script",
    "version": "2024-09-20"
   },
+  "bible_urdgvhmu": {
+   "date": "2026-12-09",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "urdgvhmu_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/urdgvhmu_html.zip"
+    },
+    {
+     "filename": "urdgvhmu_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/urdgvhmu_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "urd",
+   "license": "Copyright © 2026 Urdu Geo Version",
+   "meta": {
+    "dc": 0,
+    "direction": "rtl",
+    "language": "Urdu",
+    "name": "اردو جیو ورژن",
+    "native": "اردو",
+    "nt": 27,
+    "ot": 39,
+    "public_domain": false,
+    "script": "Arabic",
+    "translation": "urdgvhmu"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Urdu: Urdu Geo Bible, Humwatan Edition (Urdu Script)",
+   "version": "2026-12-09"
+  },
   "bible_urdgvr": {
-   "date": "2025-08-30",
+   "date": "2026-12-07",
    "dest": "scripture",
    "files": [
     {
@@ -44547,10 +45453,10 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Urdu: The Holy Bible in Urdu, Urdu Geo Version, Roman Script",
-   "version": "2025-08-30"
+   "version": "2026-12-07"
   },
   "bible_urdgvu": {
-   "date": "2025-08-30",
+   "date": "2026-12-08",
    "dest": "scripture",
    "files": [
     {
@@ -44577,7 +45483,7 @@
     "nt": 27,
     "ot": 39,
     "public_domain": false,
-    "script": "Latin",
+    "script": "Arabic",
     "translation": "urdgvu"
    },
    "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
@@ -44585,7 +45491,7 @@
    "rule": "bible_every_language",
    "tier": "eden",
    "title": "Urdu: Urdu Geo Bible (Urdu Script)",
-   "version": "2025-08-30"
+   "version": "2026-12-08"
   },
   "bible_urdoucv": {
    "date": "2025-05-22",
@@ -48727,6 +49633,44 @@
    "title": "Malay: Contextualized Malay NT",
    "version": "2014-04-01"
   },
+  "bible_zne": {
+   "date": "2026-12-29",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "zne_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/zne_html.zip"
+    },
+    {
+     "filename": "zne_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/zne_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "zne",
+   "license": "Copyright © 2025 The Seed Company",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "Pa-Zande",
+    "name": "Pazande Bible",
+    "native": "Pazande",
+    "nt": 1,
+    "ot": 0,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "zne"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Pa-Zande: Pazande Bible",
+   "version": "2026-12-29"
+  },
   "bible_zosNT": {
    "date": "2014-04-30",
    "dest": "scripture",
@@ -49221,6 +50165,44 @@
    "title": "Zapotec, Yatee: Yatee Zapotec NT & Psalms",
    "version": "2014-04-30"
   },
+  "bible_zul": {
+   "date": "2026-12-24",
+   "dest": "scripture",
+   "files": [
+    {
+     "filename": "zul_html.zip",
+     "role": "html",
+     "url": "https://ebible.org/Scriptures/zul_html.zip"
+    },
+    {
+     "filename": "zul_usfm.zip",
+     "role": "usfm",
+     "url": "https://ebible.org/Scriptures/zul_usfm.zip"
+    }
+   ],
+   "home": "https://ebible.org",
+   "kind": "bible",
+   "lang": "zul",
+   "license": "Copyright © 2024 City Bible Foundation",
+   "meta": {
+    "dc": 0,
+    "direction": "ltr",
+    "language": "Zulu",
+    "name": "Contemporary Zulu Bible 2024",
+    "native": "isiZulu",
+    "nt": 27,
+    "ot": 39,
+    "public_domain": false,
+    "script": "Latin",
+    "translation": "zul"
+   },
+   "note": "More than a thousand languages. Each translation keeps its own copyright notice inside the download.",
+   "post": "unzip",
+   "rule": "bible_every_language",
+   "tier": "eden",
+   "title": "Zulu: isiZulu Bible 2024",
+   "version": "2026-12-24"
+  },
   "bible_zypNT": {
    "date": "2014-04-22",
    "dest": "scripture",
@@ -49266,7 +50248,7 @@
     {
      "filename": "christianity.stackexchange.com_en_all_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/stack_exchange/christianity.stackexchange.com_en_all_2026-10.zim.sha256",
-     "size": 193592320,
+     "size": 193592092,
      "url": "https://download.kiwix.org/zim/stack_exchange/christianity.stackexchange.com_en_all_2026-10.zim"
     }
    ],
@@ -49287,7 +50269,7 @@
     {
      "filename": "gotquestions.org_en_all_2026-07.zim",
      "sha256_url": "https://download.kiwix.org/zim/zimit/gotquestions.org_en_all_2026-07.zim.sha256",
-     "size": 15182660608,
+     "size": 15182660361,
      "url": "https://download.kiwix.org/zim/zimit/gotquestions.org_en_all_2026-07.zim"
     }
    ],
@@ -49308,7 +50290,7 @@
     {
      "filename": "hermeneutics.stackexchange.com_en_all_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/stack_exchange/hermeneutics.stackexchange.com_en_all_2026-10.zim.sha256",
-     "size": 199856128,
+     "size": 199855163,
      "url": "https://download.kiwix.org/zim/stack_exchange/hermeneutics.stackexchange.com_en_all_2026-10.zim"
     }
    ],
@@ -49329,7 +50311,7 @@
     {
      "filename": "judaism.stackexchange.com_en_all_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/stack_exchange/judaism.stackexchange.com_en_all_2026-10.zim.sha256",
-     "size": 304364544,
+     "size": 304364031,
      "url": "https://download.kiwix.org/zim/stack_exchange/judaism.stackexchange.com_en_all_2026-10.zim"
     }
    ],
@@ -49344,12 +50326,12 @@
    "version": "2026-10"
   },
   "theographic": {
-   "date": "2026-11-28",
+   "date": "2026-12-30",
    "dest": "study/theographic",
    "files": [
     {
-     "filename": "theographic-bible-metadata-4886c5a.tar.gz",
-     "url": "https://github.com/robertrouse/theographic-bible-metadata/archive/4886c5adb73e2237463cc35d3e97cb4a8614fabd.tar.gz"
+     "filename": "theographic-bible-metadata-cf54031.tar.gz",
+     "url": "https://github.com/robertrouse/theographic-bible-metadata/archive/cf54031abc9df0bdba6607d219fb4518b62f5b36.tar.gz"
     }
    ],
    "home": "https://github.com/robertrouse/theographic-bible-metadata",
@@ -49363,7 +50345,7 @@
    ],
    "tier": "seed",
    "title": "Theographic Bible Metadata: the people, places and events of the Bible, linked verse by verse",
-   "version": "4886c5a"
+   "version": "cf54031"
   }
  },
  "pack": "scripture"

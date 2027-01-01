@@ -7,7 +7,7 @@
     {
      "filename": "100r.co_en_all_2026-11.zim",
      "sha256_url": "https://download.kiwix.org/zim/zimit/100r.co_en_all_2026-11.zim.sha256",
-     "size": 177613824,
+     "size": 177612817,
      "url": "https://download.kiwix.org/zim/zimit/100r.co_en_all_2026-11.zim"
     }
    ],
@@ -34,6 +34,7 @@
    "kind": "document",
    "license": "US government work",
    "note": "Coastal Alaska. Pocket guide to common flowers and berries of the Tongass and Chugach forests. Several entries are marked edible or poisonous.",
+   "stale": true,
    "tags": [
     "fieldcraft",
     "plants",
@@ -50,7 +51,7 @@
     {
      "filename": "appropedia_en_all_maxi_2026-02.zim",
      "sha256_url": "https://download.kiwix.org/zim/other/appropedia_en_all_maxi_2026-02.zim.sha256",
-     "size": 581642240,
+     "size": 581641351,
      "url": "https://download.kiwix.org/zim/other/appropedia_en_all_maxi_2026-02.zim"
     }
    ],
@@ -93,7 +94,7 @@
     {
      "filename": "armypubs_en_all_2024-12.zim",
      "sha256_url": "https://download.kiwix.org/zim/zimit/armypubs_en_all_2024-12.zim.sha256",
-     "size": 8232397824,
+     "size": 8232396997,
      "url": "https://download.kiwix.org/zim/zimit/armypubs_en_all_2024-12.zim"
     }
    ],
@@ -116,7 +117,7 @@
     {
      "filename": "based.cooking_en_all_2026-11.zim",
      "sha256_url": "https://download.kiwix.org/zim/zimit/based.cooking_en_all_2026-11.zim.sha256",
-     "size": 23023616,
+     "size": 23023253,
      "url": "https://download.kiwix.org/zim/zimit/based.cooking_en_all_2026-11.zim"
     }
    ],
@@ -199,7 +200,7 @@
     {
      "filename": "canadian-prepper_en_bugoutconcepts_2026-11.zim",
      "sha256_url": "https://download.kiwix.org/zim/videos/canadian-prepper_en_bugoutconcepts_2026-11.zim.sha256",
-     "size": 2886228992,
+     "size": 2886228050,
      "url": "https://download.kiwix.org/zim/videos/canadian-prepper_en_bugoutconcepts_2026-11.zim"
     }
    ],
@@ -221,7 +222,7 @@
     {
      "filename": "canadian-prepper_en_bugoutroll_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/videos/canadian-prepper_en_bugoutroll_2026-10.zim.sha256",
-     "size": 879090688,
+     "size": 879089689,
      "url": "https://download.kiwix.org/zim/videos/canadian-prepper_en_bugoutroll_2026-10.zim"
     }
    ],
@@ -243,7 +244,7 @@
     {
      "filename": "canadian-prepper_en_preppingfood_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/videos/canadian-prepper_en_preppingfood_2026-10.zim.sha256",
-     "size": 2194586624,
+     "size": 2194586332,
      "url": "https://download.kiwix.org/zim/videos/canadian-prepper_en_preppingfood_2026-10.zim"
     }
    ],
@@ -265,7 +266,7 @@
     {
      "filename": "canadian-prepper_en_winterprepping_2026-08.zim",
      "sha256_url": "https://download.kiwix.org/zim/videos/canadian-prepper_en_winterprepping_2026-08.zim.sha256",
-     "size": 1341548544,
+     "size": 1341548037,
      "url": "https://download.kiwix.org/zim/videos/canadian-prepper_en_winterprepping_2026-08.zim"
     }
    ],
@@ -308,7 +309,7 @@
     {
      "filename": "cd3wdproject.org_en_all_2026-11.zim",
      "sha256_url": "https://download.kiwix.org/zim/zimit/cd3wdproject.org_en_all_2026-11.zim.sha256",
-     "size": 572638208,
+     "size": 572637480,
      "url": "https://download.kiwix.org/zim/zimit/cd3wdproject.org_en_all_2026-11.zim"
     }
    ],
@@ -379,6 +380,7 @@
    "kind": "document",
    "license": "US government work, photos credited inside",
    "note": "Great Plains and the eastern states. About 80 plants, one to a page, with a photo and the food, medicine and craft uses of each. It says which ones are poisonous unless prepared.",
+   "stale": true,
    "tags": [
     "fieldcraft",
     "plants",
@@ -505,7 +507,7 @@
     {
      "filename": "energypedia_en_all_maxi_2026-06.zim",
      "sha256_url": "https://download.kiwix.org/zim/other/energypedia_en_all_maxi_2026-06.zim.sha256",
-     "size": 799713280,
+     "size": 799712780,
      "url": "https://download.kiwix.org/zim/other/energypedia_en_all_maxi_2026-06.zim"
     }
    ],
@@ -586,7 +588,7 @@
     {
      "filename": "foss.cooking_en_all_2026-11.zim",
      "sha256_url": "https://download.kiwix.org/zim/zimit/foss.cooking_en_all_2026-11.zim.sha256",
-     "size": 30425088,
+     "size": 30424458,
      "url": "https://download.kiwix.org/zim/zimit/foss.cooking_en_all_2026-11.zim"
     }
    ],
@@ -612,6 +614,7 @@
    ],
    "kind": "zim",
    "lang": "eng",
+   "stale": true,
    "tags": [
     "food",
     "growing"
@@ -627,7 +630,7 @@
     {
      "filename": "grimgrains_en_all_2026-11.zim",
      "sha256_url": "https://download.kiwix.org/zim/zimit/grimgrains_en_all_2026-11.zim.sha256",
-     "size": 26584064,
+     "size": 26583114,
      "url": "https://download.kiwix.org/zim/zimit/grimgrains_en_all_2026-11.zim"
     }
    ],
@@ -647,7 +650,7 @@
     {
      "filename": "ifixit_de_all_2026-03.zim",
      "sha256_url": "https://download.kiwix.org/zim/ifixit/ifixit_de_all_2026-03.zim.sha256",
-     "size": 3592670208,
+     "size": 3592670002,
      "url": "https://download.kiwix.org/zim/ifixit/ifixit_de_all_2026-03.zim"
     }
    ],
@@ -662,14 +665,14 @@
    "version": "2026-03"
   },
   "ifixit_en_all": {
-   "date": "2025-12-21",
+   "date": "2026-12-10",
    "dest": "zim",
    "files": [
     {
-     "filename": "ifixit_en_all_2025-12.zim",
-     "sha256_url": "https://download.kiwix.org/zim/ifixit/ifixit_en_all_2025-12.zim.sha256",
-     "size": 3570696192,
-     "url": "https://download.kiwix.org/zim/ifixit/ifixit_en_all_2025-12.zim"
+     "filename": "ifixit_en_all_2026-12.zim",
+     "sha256_url": "https://download.kiwix.org/zim/ifixit/ifixit_en_all_2026-12.zim.sha256",
+     "size": 4261438116,
+     "url": "https://download.kiwix.org/zim/ifixit/ifixit_en_all_2026-12.zim"
     }
    ],
    "kind": "zim",
@@ -679,7 +682,7 @@
    ],
    "tier": "ark",
    "title": "iFixit in English",
-   "version": "2025-12"
+   "version": "2026-12"
   },
   "ifixit_es_all": {
    "date": "2026-03-06",
@@ -688,7 +691,7 @@
     {
      "filename": "ifixit_es_all_2026-03.zim",
      "sha256_url": "https://download.kiwix.org/zim/ifixit/ifixit_es_all_2026-03.zim.sha256",
-     "size": 3680870400,
+     "size": 3680870250,
      "url": "https://download.kiwix.org/zim/ifixit/ifixit_es_all_2026-03.zim"
     }
    ],
@@ -709,7 +712,7 @@
     {
      "filename": "ifixit_fr_all_2026-03.zim",
      "sha256_url": "https://download.kiwix.org/zim/ifixit/ifixit_fr_all_2026-03.zim.sha256",
-     "size": 3652281344,
+     "size": 3652280723,
      "url": "https://download.kiwix.org/zim/ifixit/ifixit_fr_all_2026-03.zim"
     }
    ],
@@ -730,7 +733,7 @@
     {
      "filename": "ifixit_it_all_2026-03.zim",
      "sha256_url": "https://download.kiwix.org/zim/ifixit/ifixit_it_all_2026-03.zim.sha256",
-     "size": 3640310784,
+     "size": 3640309951,
      "url": "https://download.kiwix.org/zim/ifixit/ifixit_it_all_2026-03.zim"
     }
    ],
@@ -751,7 +754,7 @@
     {
      "filename": "ifixit_ja_all_2026-02.zim",
      "sha256_url": "https://download.kiwix.org/zim/ifixit/ifixit_ja_all_2026-02.zim.sha256",
-     "size": 3437526016,
+     "size": 3437525209,
      "url": "https://download.kiwix.org/zim/ifixit/ifixit_ja_all_2026-02.zim"
     }
    ],
@@ -772,7 +775,7 @@
     {
      "filename": "ifixit_ko_all_2025-12.zim",
      "sha256_url": "https://download.kiwix.org/zim/ifixit/ifixit_ko_all_2025-12.zim.sha256",
-     "size": 3544698880,
+     "size": 3544698327,
      "url": "https://download.kiwix.org/zim/ifixit/ifixit_ko_all_2025-12.zim"
     }
    ],
@@ -793,7 +796,7 @@
     {
      "filename": "ifixit_nl_all_2025-12.zim",
      "sha256_url": "https://download.kiwix.org/zim/ifixit/ifixit_nl_all_2025-12.zim.sha256",
-     "size": 3606337536,
+     "size": 3606337388,
      "url": "https://download.kiwix.org/zim/ifixit/ifixit_nl_all_2025-12.zim"
     }
    ],
@@ -814,7 +817,7 @@
     {
      "filename": "ifixit_pt_all_2026-03.zim",
      "sha256_url": "https://download.kiwix.org/zim/ifixit/ifixit_pt_all_2026-03.zim.sha256",
-     "size": 3632912384,
+     "size": 3632911745,
      "url": "https://download.kiwix.org/zim/ifixit/ifixit_pt_all_2026-03.zim"
     }
    ],
@@ -835,7 +838,7 @@
     {
      "filename": "ifixit_ru_all_2026-03.zim",
      "sha256_url": "https://download.kiwix.org/zim/ifixit/ifixit_ru_all_2026-03.zim.sha256",
-     "size": 3629973504,
+     "size": 3629972566,
      "url": "https://download.kiwix.org/zim/ifixit/ifixit_ru_all_2026-03.zim"
     }
    ],
@@ -856,7 +859,7 @@
     {
      "filename": "ifixit_tr_all_2026-03.zim",
      "sha256_url": "https://download.kiwix.org/zim/ifixit/ifixit_tr_all_2026-03.zim.sha256",
-     "size": 3633666048,
+     "size": 3633665919,
      "url": "https://download.kiwix.org/zim/ifixit/ifixit_tr_all_2026-03.zim"
     }
    ],
@@ -877,7 +880,7 @@
     {
      "filename": "ifixit_zh_all_2024-06.zim",
      "sha256_url": "https://download.kiwix.org/zim/ifixit/ifixit_zh_all_2024-06.zim.sha256",
-     "size": 3104607232,
+     "size": 3104606881,
      "url": "https://download.kiwix.org/zim/ifixit/ifixit_zh_all_2024-06.zim"
     }
    ],
@@ -914,14 +917,14 @@
    "version": "2023-11-13"
   },
   "lrnselfreliance_en_all": {
-   "date": "2026-09-26",
+   "date": "2026-12-25",
    "dest": "zim",
    "files": [
     {
-     "filename": "lrnselfreliance_en_all_2026-09.zim",
-     "sha256_url": "https://download.kiwix.org/zim/videos/lrnselfreliance_en_all_2026-09.zim.sha256",
-     "size": 3974044672,
-     "url": "https://download.kiwix.org/zim/videos/lrnselfreliance_en_all_2026-09.zim"
+     "filename": "lrnselfreliance_en_all_2026-12.zim",
+     "sha256_url": "https://download.kiwix.org/zim/videos/lrnselfreliance_en_all_2026-12.zim.sha256",
+     "size": 3974048702,
+     "url": "https://download.kiwix.org/zim/videos/lrnselfreliance_en_all_2026-12.zim"
     }
    ],
    "kind": "zim",
@@ -932,7 +935,7 @@
    ],
    "tier": "ark",
    "title": "Learning Self-Reliance",
-   "version": "2026-09"
+   "version": "2026-12"
   },
   "northwest_forest_plants": {
    "date": "2025-12-31",
@@ -982,7 +985,7 @@
     {
      "filename": "outdoors.stackexchange.com_en_all_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/stack_exchange/outdoors.stackexchange.com_en_all_2026-10.zim.sha256",
-     "size": 141820928,
+     "size": 141820374,
      "url": "https://download.kiwix.org/zim/stack_exchange/outdoors.stackexchange.com_en_all_2026-10.zim"
     }
    ],
@@ -997,14 +1000,14 @@
    "version": "2026-10"
   },
   "permacomputing.net_en_all": {
-   "date": "2026-09-13",
+   "date": "2026-12-12",
    "dest": "zim",
    "files": [
     {
-     "filename": "permacomputing.net_en_all_2026-09.zim",
-     "sha256_url": "https://download.kiwix.org/zim/zimit/permacomputing.net_en_all_2026-09.zim.sha256",
-     "size": 1038336,
-     "url": "https://download.kiwix.org/zim/zimit/permacomputing.net_en_all_2026-09.zim"
+     "filename": "permacomputing.net_en_all_2026-12.zim",
+     "sha256_url": "https://download.kiwix.org/zim/zimit/permacomputing.net_en_all_2026-12.zim.sha256",
+     "size": 1249491,
+     "url": "https://download.kiwix.org/zim/zimit/permacomputing.net_en_all_2026-12.zim"
     }
    ],
    "kind": "zim",
@@ -1014,7 +1017,7 @@
    ],
    "tier": "ark",
    "title": "Permacomputing",
-   "version": "2026-09"
+   "version": "2026-12"
   },
   "planisphere_20n": {
    "date": "2026-11-26",
@@ -1236,7 +1239,7 @@
     {
      "filename": "publicdomainrecipes.com_en_all_2026-11.zim",
      "sha256_url": "https://download.kiwix.org/zim/zimit/publicdomainrecipes.com_en_all_2026-11.zim.sha256",
-     "size": 17144832,
+     "size": 17143913,
      "url": "https://download.kiwix.org/zim/zimit/publicdomainrecipes.com_en_all_2026-11.zim"
     }
    ],
@@ -1256,7 +1259,7 @@
     {
      "filename": "ready.gov_en_all_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/zimit/ready.gov_en_all_2026-10.zim.sha256",
-     "size": 2063895552,
+     "size": 2063895408,
      "url": "https://download.kiwix.org/zim/zimit/ready.gov_en_all_2026-10.zim"
     }
    ],
@@ -1299,7 +1302,7 @@
     {
      "filename": "s2underground_en_all_2026-10.zim",
      "sha256_url": "https://download.kiwix.org/zim/videos/s2underground_en_all_2026-10.zim.sha256",
-     "size": 5492854784,
+     "size": 5492854206,
      "url": "https://download.kiwix.org/zim/videos/s2underground_en_all_2026-10.zim"
     }
    ],
@@ -1314,14 +1317,14 @@
    "version": "2026-10"
   },
   "scoutwiki.org_en_all.maxi": {
-   "date": "2026-10-01",
+   "date": "2026-12-30",
    "dest": "zim",
    "files": [
     {
-     "filename": "scoutwiki.org_en_all_maxi_2026-10.zim",
-     "sha256_url": "https://download.kiwix.org/zim/other/scoutwiki.org_en_all_maxi_2026-10.zim.sha256",
-     "size": 25332736,
-     "url": "https://download.kiwix.org/zim/other/scoutwiki.org_en_all_maxi_2026-10.zim"
+     "filename": "scoutwiki.org_en_all_maxi_2026-12.zim",
+     "sha256_url": "https://download.kiwix.org/zim/other/scoutwiki.org_en_all_maxi_2026-12.zim.sha256",
+     "size": 25449726,
+     "url": "https://download.kiwix.org/zim/other/scoutwiki.org_en_all_maxi_2026-12.zim"
     }
    ],
    "kind": "zim",
@@ -1332,7 +1335,7 @@
    ],
    "tier": "seed",
    "title": "ScoutWiki",
-   "version": "2026-10"
+   "version": "2026-12"
   },
   "solar.lowtechmagazine.com_mul_all": {
    "date": "2025-01-02",
@@ -1341,7 +1344,7 @@
     {
      "filename": "solar.lowtechmagazine.com_mul_all_2025-01.zim",
      "sha256_url": "https://download.kiwix.org/zim/zimit/solar.lowtechmagazine.com_mul_all_2025-01.zim.sha256",
-     "size": 700556288,
+     "size": 700555670,
      "url": "https://download.kiwix.org/zim/zimit/solar.lowtechmagazine.com_mul_all_2025-01.zim"
     }
    ],
@@ -1362,7 +1365,7 @@
     {
      "filename": "survivorlibrary.com_en_all_2026-09.zim",
      "sha256_url": "https://download.kiwix.org/zim/zimit/survivorlibrary.com_en_all_2026-09.zim.sha256",
-     "size": 220347600896,
+     "size": 220347600505,
      "url": "https://download.kiwix.org/zim/zimit/survivorlibrary.com_en_all_2026-09.zim"
     }
    ],
@@ -1405,7 +1408,7 @@
     {
      "filename": "trueprepper.com_en_all_2026-05.zim",
      "sha256_url": "https://download.kiwix.org/zim/other/trueprepper.com_en_all_2026-05.zim.sha256",
-     "size": 1423585280,
+     "size": 1423584895,
      "url": "https://download.kiwix.org/zim/other/trueprepper.com_en_all_2026-05.zim"
     }
    ],
@@ -1425,7 +1428,7 @@
     {
      "filename": "urban-prepper_en_all_2026-11a.zim",
      "sha256_url": "https://download.kiwix.org/zim/videos/urban-prepper_en_all_2026-11a.zim.sha256",
-     "size": 2183638016,
+     "size": 2183637845,
      "url": "https://download.kiwix.org/zim/videos/urban-prepper_en_all_2026-11a.zim"
     }
    ],
@@ -1446,7 +1449,7 @@
     {
      "filename": "usda-2015_en_2025-04.zim",
      "sha256_url": "https://download.kiwix.org/zim/other/usda-2015_en_2025-04.zim.sha256",
-     "size": 19787776,
+     "size": 19787133,
      "url": "https://download.kiwix.org/zim/other/usda-2015_en_2025-04.zim"
     }
    ],
@@ -1496,6 +1499,7 @@
    "kind": "document",
    "license": "Copyright WHO, free to download",
    "note": "Note 5 covers making water safe where you use it. Others cover cleaning wells and tanks, how much water people need, and latrines.",
+   "stale": true,
    "tags": [
     "fieldcraft",
     "water",
@@ -1556,7 +1560,7 @@
     {
      "filename": "zimgit-food-preparation_en_2025-04.zim",
      "sha256_url": "https://download.kiwix.org/zim/other/zimgit-food-preparation_en_2025-04.zim.sha256",
-     "size": 97822720,
+     "size": 97822565,
      "url": "https://download.kiwix.org/zim/other/zimgit-food-preparation_en_2025-04.zim"
     }
    ],
@@ -1576,7 +1580,7 @@
     {
      "filename": "zimgit-knots_en_2024-08.zim",
      "sha256_url": "https://download.kiwix.org/zim/other/zimgit-knots_en_2024-08.zim.sha256",
-     "size": 27945984,
+     "size": 27945133,
      "url": "https://download.kiwix.org/zim/other/zimgit-knots_en_2024-08.zim"
     }
    ],
@@ -1596,7 +1600,7 @@
     {
      "filename": "zimgit-post-disaster_en_2024-05.zim",
      "sha256_url": "https://download.kiwix.org/zim/other/zimgit-post-disaster_en_2024-05.zim.sha256",
-     "size": 644666368,
+     "size": 644665513,
      "url": "https://download.kiwix.org/zim/other/zimgit-post-disaster_en_2024-05.zim"
     }
    ],
@@ -1616,7 +1620,7 @@
     {
      "filename": "zimgit-water_en_2024-08.zim",
      "sha256_url": "https://download.kiwix.org/zim/other/zimgit-water_en_2024-08.zim.sha256",
-     "size": 20925440,
+     "size": 20924451,
      "url": "https://download.kiwix.org/zim/other/zimgit-water_en_2024-08.zim"
     }
    ],

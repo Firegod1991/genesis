@@ -1,67 +1,67 @@
 {
  "items": {
   "alpine": {
-   "date": "2026-11-05",
+   "date": "2026-12-15",
    "dest": "isos",
    "files": [
     {
-     "filename": "alpine-standard-3.24.4-x86_64.iso",
-     "sha256": "92e3e4e4c6b8e265a889278de2a633c0f1456ca52820952666ecb395c3d23582",
-     "size": 370147328,
-     "url": "https://dl-cdn.alpinelinux.org/alpine/latest-stable/releases/x86_64/alpine-standard-3.24.4-x86_64.iso"
+     "filename": "alpine-standard-3.25.1-x86_64.iso",
+     "sha256": "13057c3b790989a1a37a7543818545152a78d6eb7e90c8cbe7b48e98fc19fbc9",
+     "size": 396361728,
+     "url": "https://dl-cdn.alpinelinux.org/alpine/latest-stable/releases/x86_64/alpine-standard-3.25.1-x86_64.iso"
     }
    ],
    "kind": "iso",
    "tier": "seed",
    "title": "Alpine Linux (standard)",
-   "version": "3.24.4"
+   "version": "3.25.1"
   },
   "alpine_extended": {
-   "date": "2026-11-05",
+   "date": "2026-12-15",
    "dest": "isos",
    "files": [
     {
-     "filename": "alpine-extended-3.24.4-x86_64.iso",
-     "sha256": "e14670256c008398f06e985ffa5f2844f4ecc1944b4a004f9dfc1b87265586ce",
-     "size": 1458192384,
-     "url": "https://dl-cdn.alpinelinux.org/alpine/latest-stable/releases/x86_64/alpine-extended-3.24.4-x86_64.iso"
+     "filename": "alpine-extended-3.25.1-x86_64.iso",
+     "sha256": "13aafcc944ad8d6a57c1ebc1b1c732f898cf7a32a093109e06c58b665d110a08",
+     "size": 1575518208,
+     "url": "https://dl-cdn.alpinelinux.org/alpine/latest-stable/releases/x86_64/alpine-extended-3.25.1-x86_64.iso"
     }
    ],
    "kind": "iso",
    "tier": "eden",
    "title": "Alpine Linux (extended)",
-   "version": "3.24.4"
+   "version": "3.25.1"
   },
   "arch": {
    "dest": "isos",
    "files": [
     {
-     "filename": "archlinux-2026.12.01-x86_64.iso",
-     "sha256": "f8afaefe7db7f33017f6b510526f565867b4482977c68e8b2d3b6471f274f468",
-     "size": 1333084160,
-     "url": "https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2026.12.01-x86_64.iso"
+     "filename": "archlinux-2027.01.01-x86_64.iso",
+     "sha256": "547b948ae235907e03254296f60d44e6f5ffc06ce029b0f902d688c4828d9496",
+     "size": 1285193728,
+     "url": "https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2027.01.01-x86_64.iso"
     }
    ],
    "kind": "iso",
    "tier": "ark",
    "title": "Arch Linux",
-   "version": "2026.12.01"
+   "version": "2027.01.01"
   },
   "clonezilla": {
-   "date": "2026-11-26",
+   "date": "2026-12-19",
    "dest": "isos",
    "files": [
     {
-     "filename": "clonezilla-live-3.3.5-3-amd64.iso",
-     "md5": "5e72947d95fb0e7106c5b1067fb65e9b",
-     "size": 523239424,
-     "url": "https://downloads.sourceforge.net/project/clonezilla/clonezilla_live_stable/3.3.5-3/clonezilla-live-3.3.5-3-amd64.iso"
+     "filename": "clonezilla-live-3.3.5-12-amd64.iso",
+     "md5": "14c388d83c70473d67753c651d63d8d4",
+     "size": 527433728,
+     "url": "https://downloads.sourceforge.net/project/clonezilla/clonezilla_live_stable/3.3.5-12/clonezilla-live-3.3.5-12-amd64.iso"
     }
    ],
    "kind": "iso",
    "tier": "ark",
    "title": "Clonezilla Live (disk imaging)",
-   "version": "3.3.5-3"
+   "version": "3.3.5-12"
   },
   "collapseos": {
    "date": "2025-12-03",
@@ -183,44 +183,44 @@
    "version": "1.8.1-3"
   },
   "home_assistant_os": {
-   "date": "2026-11-06",
+   "date": "2026-12-30",
    "dest": "isos",
    "files": [
     {
-     "filename": "haos_generic-x86-64-18.4.img.xz",
+     "filename": "haos_generic-x86-64-19.0.img.xz",
      "platform": "linux-x64",
-     "sha256": "6923ed7407511dc37119a00199575411d93f144fe83f276e7b595fe04acb561c",
-     "size": 538830908,
-     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_generic-x86-64-18.4.img.xz"
+     "sha256": "0254677ac5db9d2822d06b8f5036d2aa559d9a65a51306aa7377cb5794ae63fd",
+     "size": 567070544,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/19.0/haos_generic-x86-64-19.0.img.xz"
     },
     {
-     "filename": "haos_rpi5-64-18.5.img.xz",
+     "filename": "haos_rpi5-64-19.0.img.xz",
      "platform": "linux-arm64",
-     "sha256": "79004a2fda343f7cb9e6c510bfc56acac25f684d2ad20b7b116ef17c4c4b0136",
-     "size": 342243184,
-     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5/haos_rpi5-64-18.5.img.xz"
+     "sha256": "d45573733e75b37011232d17cdf67fe581b6adcf7ac962be9e6b44bcc6f28303",
+     "size": 345749332,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/19.0/haos_rpi5-64-19.0.img.xz"
     }
    ],
    "kind": "iso",
    "tier": "eden",
    "title": "Home Assistant OS (power and sensor monitoring)",
-   "version": "18.5"
+   "version": "19.0"
   },
   "kali_installer": {
    "dest": "isos",
    "files": [
     {
-     "filename": "kali-linux-2026.3-installer-amd64.iso",
-     "sha256": "db9cbed33edb45727d16911813c2434fcd1419585007884153be22a03b30ec2f",
-     "size": 5047031808,
-     "url": "https://cdimage.kali.org/current/kali-linux-2026.3-installer-amd64.iso"
+     "filename": "kali-linux-2026.4-installer-amd64.iso",
+     "sha256": "d5adef136e9d94ab207dd4d12418907b839692ceb759516cd2eeb65bef7da56e",
+     "size": 4912717824,
+     "url": "https://cdimage.kali.org/current/kali-linux-2026.4-installer-amd64.iso"
     }
    ],
    "kind": "iso",
    "note": "The installer, since Kali hands out its live image by torrent only.",
    "tier": "ark",
    "title": "Kali Linux installer",
-   "version": "2026.3"
+   "version": "2026.4"
   },
   "linux_mint": {
    "dest": "isos",
@@ -242,17 +242,17 @@
    "dest": "isos",
    "files": [
     {
-     "filename": "openwrt-25.12.6-x86-64-generic-ext4-combined-efi.img.gz",
-     "sha256": "1ef06b324d04490a90de26d6f2a292111854f05e3c946648fad70c339b52f739",
-     "size": 13813344,
-     "url": "https://downloads.openwrt.org/releases/25.12.6/targets/x86/64/openwrt-25.12.6-x86-64-generic-ext4-combined-efi.img.gz"
+     "filename": "openwrt-25.12.7-x86-64-generic-ext4-combined-efi.img.gz",
+     "sha256": "774ebdb6b35f7fc3e02f2ad6a5461854e90175c94ce896ac7ab5a960819f20a1",
+     "size": 13867448,
+     "url": "https://downloads.openwrt.org/releases/25.12.7/targets/x86/64/openwrt-25.12.7-x86-64-generic-ext4-combined-efi.img.gz"
     }
    ],
    "kind": "iso",
    "note": "Turn any spare PC into a router or mesh node.",
    "tier": "ark",
    "title": "OpenWrt (x86 64 router image)",
-   "version": "25.12.6"
+   "version": "25.12.7"
   },
   "proxmox_ve": {
    "dest": "isos",
@@ -285,36 +285,36 @@
    "version": "9.3-1"
   },
   "raspios_desktop": {
-   "date": "2026-12-01",
+   "date": "2026-12-31",
    "dest": "isos",
    "files": [
     {
-     "filename": "2026-12-01-raspios-trixie-arm64.img.xz",
-     "sha256_url": "https://downloads.raspberrypi.com/raspios_arm64/images/raspios_arm64-2026-12-01/2026-12-01-raspios-trixie-arm64.img.xz.sha256",
-     "size": 1167933192,
-     "url": "https://downloads.raspberrypi.com/raspios_arm64/images/raspios_arm64-2026-12-01/2026-12-01-raspios-trixie-arm64.img.xz"
+     "filename": "2026-12-31-raspios-trixie-arm64.img.xz",
+     "sha256_url": "https://downloads.raspberrypi.com/raspios_arm64/images/raspios_arm64-2026-12-31/2026-12-31-raspios-trixie-arm64.img.xz.sha256",
+     "size": 1162956884,
+     "url": "https://downloads.raspberrypi.com/raspios_arm64/images/raspios_arm64-2026-12-31/2026-12-31-raspios-trixie-arm64.img.xz"
     }
    ],
    "kind": "iso",
    "tier": "ark",
    "title": "Raspberry Pi OS with desktop (64 bit)",
-   "version": "2026-12-01"
+   "version": "2026-12-31"
   },
   "raspios_lite": {
-   "date": "2026-12-01",
+   "date": "2026-12-24",
    "dest": "isos",
    "files": [
     {
-     "filename": "2026-12-01-raspios-trixie-arm64-lite.img.xz",
-     "sha256_url": "https://downloads.raspberrypi.com/raspios_lite_arm64/images/raspios_lite_arm64-2026-12-01/2026-12-01-raspios-trixie-arm64-lite.img.xz.sha256",
-     "size": 546985344,
-     "url": "https://downloads.raspberrypi.com/raspios_lite_arm64/images/raspios_lite_arm64-2026-12-01/2026-12-01-raspios-trixie-arm64-lite.img.xz"
+     "filename": "2026-12-24-raspios-trixie-arm64-lite.img.xz",
+     "sha256_url": "https://downloads.raspberrypi.com/raspios_lite_arm64/images/raspios_lite_arm64-2026-12-24/2026-12-24-raspios-trixie-arm64-lite.img.xz.sha256",
+     "size": 555581064,
+     "url": "https://downloads.raspberrypi.com/raspios_lite_arm64/images/raspios_lite_arm64-2026-12-24/2026-12-24-raspios-trixie-arm64-lite.img.xz"
     }
    ],
    "kind": "iso",
    "tier": "seed",
    "title": "Raspberry Pi OS Lite (64 bit)",
-   "version": "2026-12-01"
+   "version": "2026-12-24"
   },
   "rescuezilla": {
    "date": "2026-05-16",
@@ -336,16 +336,16 @@
    "dest": "isos",
    "files": [
     {
-     "filename": "tails-amd64-7.18.img",
-     "sha256": "643155832bee9748f4179ebecb5db4407ab4f9ce6b29c6ab5af1305009d4ddf5",
-     "size": 1904214016,
-     "url": "https://download.tails.net/tails/stable/tails-amd64-7.18/tails-amd64-7.18.img"
+     "filename": "tails-amd64-7.19.1.img",
+     "sha256": "6275fd18fa2184b5decfd176d28d21e001619f9efe99bd18119f1f332fbc7970",
+     "size": 1907359744,
+     "url": "https://download.tails.net/tails/stable/tails-amd64-7.19.1/tails-amd64-7.19.1.img"
     }
    ],
    "kind": "iso",
    "tier": "ark",
    "title": "Tails (amnesic live system, USB image)",
-   "version": "7.18"
+   "version": "7.19.1"
   },
   "ubuntu_desktop": {
    "dest": "isos",

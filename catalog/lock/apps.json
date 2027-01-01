@@ -109,10 +109,10 @@
    "dest": "apps",
    "files": [
     {
-     "filename": "app.comaps.fdroid_26110716.apk",
+     "filename": "app.comaps.fdroid_26122709.apk",
      "platform": "android",
-     "size": 72105446,
-     "url": "https://f-droid.org/repo/app.comaps.fdroid_26110716.apk"
+     "size": 77143394,
+     "url": "https://f-droid.org/repo/app.comaps.fdroid_26122709.apk"
     }
    ],
    "kind": "app",
@@ -122,7 +122,7 @@
    ],
    "tier": "ark",
    "title": "CoMaps (community offline maps)",
-   "version": "2026.11.07-16-FDroid"
+   "version": "2026.12.27-9-FDroid"
   },
   "fdroid": {
    "date": "2026-11-06",
@@ -145,10 +145,10 @@
    "dest": "apps",
    "files": [
     {
-     "filename": "com.kunzisoft.keepass.libre_45900.apk",
+     "filename": "com.kunzisoft.keepass.libre_46300.apk",
      "platform": "android",
-     "size": 16823721,
-     "url": "https://f-droid.org/repo/com.kunzisoft.keepass.libre_45900.apk"
+     "size": 16365626,
+     "url": "https://f-droid.org/repo/com.kunzisoft.keepass.libre_46300.apk"
     }
    ],
    "kind": "app",
@@ -158,18 +158,18 @@
    ],
    "tier": "seed",
    "title": "KeePassDX (password vault)",
-   "version": "4.5.9"
+   "version": "4.6.3"
   },
   "kiwix_android": {
-   "date": "2026-11-18",
+   "date": "2026-12-25",
    "dest": "apps",
    "files": [
     {
      "filename": "app-arm64-v8a-standalone.apk",
      "platform": "android",
-     "sha256": "aaf9ed22d7f57fb71c38d12ed22ae5bad43ca8f70c50f68a1a7764feac4635c2",
-     "size": 33112485,
-     "url": "https://github.com/kiwix/kiwix-android/releases/download/4.0.1/app-arm64-v8a-standalone.apk"
+     "sha256": "df5fd1b82636731589d6d16cea3e96d5f87b88e5302a1d26dc0dd4805344b661",
+     "size": 33411194,
+     "url": "https://github.com/kiwix/kiwix-android/releases/download/4.1.0/app-arm64-v8a-standalone.apk"
     }
    ],
    "kind": "app",
@@ -180,7 +180,7 @@
    ],
    "tier": "seed",
    "title": "Kiwix (offline Wikipedia reader)",
-   "version": "4.0.1"
+   "version": "4.1.0"
   },
   "koreader": {
    "dest": "apps",
@@ -205,10 +205,10 @@
    "dest": "apps",
    "files": [
     {
-     "filename": "org.localsend.localsend_app_652.apk",
+     "filename": "org.localsend.localsend_app_663.apk",
      "platform": "android",
-     "size": 39516499,
-     "url": "https://f-droid.org/repo/org.localsend.localsend_app_652.apk"
+     "size": 46890169,
+     "url": "https://f-droid.org/repo/org.localsend.localsend_app_663.apk"
     }
    ],
    "kind": "app",
@@ -218,7 +218,7 @@
    ],
    "tier": "seed",
    "title": "LocalSend (send files between nearby devices)",
-   "version": "1.19.0"
+   "version": "1.19.1"
   },
   "meshenger": {
    "dest": "apps",
@@ -281,10 +281,10 @@
    "dest": "apps",
    "files": [
     {
-     "filename": "app.organicmaps_26111139.apk",
+     "filename": "app.organicmaps_26122602.apk",
      "platform": "android",
-     "size": 65658285,
-     "url": "https://f-droid.org/repo/app.organicmaps_26111139.apk"
+     "size": 66051698,
+     "url": "https://f-droid.org/repo/app.organicmaps_26122602.apk"
     }
    ],
    "kind": "app",
@@ -294,7 +294,7 @@
    ],
    "tier": "seed",
    "title": "Organic Maps (offline maps and navigation)",
-   "version": "2026.11.11-39-FDroid"
+   "version": "2026.12.26-2-FDroid"
   },
   "osmand": {
    "dest": "apps",
@@ -316,15 +316,15 @@
    "version": "5.4.11"
   },
   "rattlegram": {
-   "date": "2026-09-15",
+   "date": "2026-12-11",
    "dest": "apps",
    "files": [
     {
      "filename": "app-release.apk",
      "platform": "android",
-     "sha256": "3098114e035aec1df480f6fc2220a415cfee50f604f17c4374cb4b46d2fe9928",
-     "size": 7740362,
-     "url": "https://github.com/aicodix/rattlegram/releases/download/v1.19/app-release.apk"
+     "sha256": "081f79e5f86485b24d029aa98bbce848c7fe87f1d63b54c2672214fe7f9df1f0",
+     "size": 7713952,
+     "url": "https://github.com/aicodix/rattlegram/releases/download/v1.20/app-release.apk"
     }
    ],
    "kind": "app",
@@ -335,16 +335,16 @@
    ],
    "tier": "ark",
    "title": "Rattlegram (text over any voice radio)",
-   "version": "1.19"
+   "version": "1.20"
   },
   "sky_map": {
    "dest": "apps",
    "files": [
     {
-     "filename": "com.google.android.stardroid_1794.apk",
+     "filename": "com.google.android.stardroid_1816.apk",
      "platform": "android",
-     "size": 23506689,
-     "url": "https://f-droid.org/repo/com.google.android.stardroid_1794.apk"
+     "size": 24819054,
+     "url": "https://f-droid.org/repo/com.google.android.stardroid_1816.apk"
     }
    ],
    "kind": "app",
@@ -356,7 +356,7 @@
    ],
    "tier": "seed",
    "title": "Sky Map (point the phone at the sky to name stars and constellations)",
-   "version": "2.3.2:Cassini"
+   "version": "2.5.0:Curiosity"
   },
   "survival_manual": {
    "dest": "apps",
@@ -400,10 +400,10 @@
    "dest": "apps",
    "files": [
     {
-     "filename": "com.kylecorry.trail_sense_149.apk",
+     "filename": "com.kylecorry.trail_sense_150.apk",
      "platform": "android",
      "size": 13592744,
-     "url": "https://f-droid.org/repo/com.kylecorry.trail_sense_149.apk"
+     "url": "https://f-droid.org/repo/com.kylecorry.trail_sense_150.apk"
     }
    ],
    "kind": "app",
@@ -413,7 +413,7 @@
    ],
    "tier": "seed",
    "title": "Trail Sense (offline navigation and survival tools)",
-   "version": "8.3.0"
+   "version": "8.3.1"
   },
   "vlc_android": {
    "dest": "apps",

@@ -9,25 +9,25 @@
   "maps": 6,
   "medical": 45,
   "radio": 33,
-  "scripture": 1304,
+  "scripture": 1330,
   "services": 25,
   "survival": 77,
   "tools": 30
  },
- "refreshed": "2026-12-02",
+ "refreshed": "2027-01-01",
  "tiers": {
   "ark": {
-   "bytes": 492643468999,
-   "items": 661,
-   "unsized": 88
+   "bytes": 496020316515,
+   "items": 663,
+   "unsized": 90
   },
   "eden": {
-   "bytes": 1774070650538,
-   "items": 853,
-   "unsized": 107
+   "bytes": 1778912214310,
+   "items": 855,
+   "unsized": 109
   },
   "seed": {
-   "bytes": 24107236029,
+   "bytes": 24158944144,
    "items": 402,
    "unsized": 44
   }

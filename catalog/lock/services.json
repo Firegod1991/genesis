@@ -2,12 +2,12 @@
  "items": {
   "img_adsb": {
    "dest": "images",
-   "digest": "sha256:180a86e59300dc69071cb19a9ab3a07a9979966e68121021a3fe50310a755cee",
+   "digest": "sha256:6a00e41d1970e565c763647c105d47244277ea064e064b54cf49d6e3396b1203",
    "image": "ghcr.io/sdr-enthusiasts/docker-adsb-ultrafeeder:latest",
    "kind": "image",
    "tier": "ark",
    "title": "ADS-B aircraft tracker (readsb and tar1090)",
-   "version": "180a86e59300"
+   "version": "6a00e41d1970"
   },
   "img_ais": {
    "dest": "images",
@@ -20,57 +20,57 @@
   },
   "img_calibre": {
    "dest": "images",
-   "digest": "sha256:4045c08f77e78e6c7f65ce5326186818af39ee54c9f339f71882920f20a92387",
+   "digest": "sha256:60711b15da963d6eba6484bff4cf5fc8a651b18ed57a88164567768b5aa815e5",
    "image": "linuxserver/calibre-web:latest",
    "kind": "image",
    "tier": "ark",
    "title": "Calibre Web (ebook library)",
-   "version": "4045c08f77e7"
+   "version": "60711b15da96"
   },
   "img_chat": {
    "dest": "images",
-   "digest": "sha256:4a714b5bca62b19ab79468efb8cdd1b260fa7e82eb96de03d85a422fd2873522",
+   "digest": "sha256:0b662d30dfe918314c1b98ec46e5867fa7c99a9d9f3efb48ad0387654eb9cdb6",
    "image": "ghcr.io/thelounge/thelounge:latest",
    "kind": "image",
    "tier": "ark",
    "title": "The Lounge (web chat client)",
-   "version": "4a714b5bca62"
+   "version": "0b662d30dfe9"
   },
   "img_code": {
    "dest": "images",
-   "digest": "sha256:fc708b18f6c613b5a9d00f1d1801e58376d3df9c5b5de77f5c02d67b711f99c9",
+   "digest": "sha256:b38b1610d4571f3d63ef45ee6382ec5737fc333224f3e2e5a10e53bcead028ea",
    "image": "codercom/code-server:latest",
    "kind": "image",
    "tier": "ark",
    "title": "code-server (VS Code in the browser)",
-   "version": "fc708b18f6c6"
+   "version": "b38b1610d457"
   },
   "img_cyberchef": {
    "dest": "images",
-   "digest": "sha256:847b3a20804815014babe9cfa628a1fd1980d92f98240f48cfc6c8e2f5ff7a14",
+   "digest": "sha256:a9a35401a497fa2319d920e06b9e9bfeecb19b99fc9331ce21a5eefc61256c87",
    "image": "ghcr.io/gchq/cyberchef:latest",
    "kind": "image",
    "tier": "seed",
    "title": "CyberChef",
-   "version": "847b3a208048"
+   "version": "a9a35401a497"
   },
   "img_dashboard": {
    "dest": "images",
-   "digest": "sha256:9ef1a599f863231c3d91e941389bfdc4a2d6070557243d54df1a4e57015b960e",
+   "digest": "sha256:2dafa4c95926379dcc636436837cce19e084c7c42cf65f141e011529febca06e",
    "image": "python:3.13-alpine",
    "kind": "image",
    "tier": "seed",
    "title": "Python (runs the Genesis dashboard)",
-   "version": "9ef1a599f863"
+   "version": "2dafa4c95926"
   },
   "img_devdocs": {
    "dest": "images",
-   "digest": "sha256:8860e42cf11671185d868be790f8a1a02894489398a6af73023f53d8dcb0b3b0",
+   "digest": "sha256:1caf0c73726887f961e20e37b3739ef42d3a89b1f8a10c3b360fa873c527f733",
    "image": "ghcr.io/freecodecamp/devdocs:latest",
    "kind": "image",
    "tier": "ark",
    "title": "DevDocs (developer documentation)",
-   "version": "8860e42cf116"
+   "version": "1caf0c737268"
   },
   "img_files": {
    "dest": "images",
@@ -83,12 +83,12 @@
   },
   "img_git": {
    "dest": "images",
-   "digest": "sha256:aa90e8f00b755b0d665214ab9c14447ea44d3190dbe6b6d0cb46cd9c4f55d309",
+   "digest": "sha256:33bc0c980fc8e4b4760f14b4c0beeed6c0539127f8c14d7b1a474091b54b2605",
    "image": "gitea/gitea:latest",
    "kind": "image",
    "tier": "ark",
    "title": "Gitea (local Git hosting)",
-   "version": "aa90e8f00b75"
+   "version": "33bc0c980fc8"
   },
   "img_inventory": {
    "dest": "images",
@@ -101,12 +101,12 @@
   },
   "img_irc": {
    "dest": "images",
-   "digest": "sha256:72db5b93b437ea0512fb79d9d4d035f0916ccba07ed736dec19e8d5b5a73f972",
+   "digest": "sha256:3a4d3761d8a087b8befc71a80ec184fa4633c73d7f195c7dc9b38fe869938be5",
    "image": "ghcr.io/ergochat/ergo:stable",
    "kind": "image",
    "tier": "ark",
    "title": "Ergo (local chat server)",
-   "version": "72db5b93b437"
+   "version": "3a4d3761d8a0"
   },
   "img_ittools": {
    "dest": "images",
@@ -128,12 +128,12 @@
   },
   "img_kiwix": {
    "dest": "images",
-   "digest": "sha256:e478554a9920412eeb5ce1d73f24e4b28445ebed233187cdd03c623c32be46a5",
+   "digest": "sha256:7fb50a2b81e5806c63393c51d5777c71f18611b099ce90695e5cb973447a4ee3",
    "image": "ghcr.io/kiwix/kiwix-serve:latest",
    "kind": "image",
    "tier": "seed",
    "title": "Kiwix server",
-   "version": "e478554a9920"
+   "version": "7fb50a2b81e5"
   },
   "img_kolibri": {
    "dest": "images",
@@ -146,12 +146,12 @@
   },
   "img_meshtastic": {
    "dest": "images",
-   "digest": "sha256:303abdfa417526fd50e95726828716a21b488ba4bb1484e64b4373463dcd6cb4",
+   "digest": "sha256:acb3b1c5b39ea22f89cda5dd5b3cd01001869f9565efc041d941df312c5918e4",
    "image": "ghcr.io/meshtastic/web:latest",
    "kind": "image",
    "tier": "seed",
    "title": "Meshtastic web client",
-   "version": "303abdfa4175"
+   "version": "acb3b1c5b39e"
   },
   "img_notes": {
    "dest": "images",
@@ -164,66 +164,66 @@
   },
   "img_ollama": {
    "dest": "images",
-   "digest": "sha256:7e8c7ba387b11b09dcce1eff1118b1ab433564ed263434a7730c209f2ee346f4",
+   "digest": "sha256:668c3d617fb5909328accbb74eb435e2fde5573a6b8227636c6d90fa0abf52b5",
    "image": "ollama/ollama:latest",
    "kind": "image",
    "tier": "seed",
    "title": "Ollama",
-   "version": "7e8c7ba387b1"
+   "version": "668c3d617fb5"
   },
   "img_openwebrx": {
    "dest": "images",
-   "digest": "sha256:a0b0c6b916930ad5a3c3d7ba3676059668f55f7082470b556f656c269abe534c",
+   "digest": "sha256:0e0b32ea1dfbe36cba58e11c941f1775ceb6abf6ee5a90f92e77c60a0166df3c",
    "image": "slechev/openwebrxplus:latest",
    "kind": "image",
    "tier": "seed",
    "title": "OpenWebRX+ (web SDR receiver)",
-   "version": "a0b0c6b91693"
+   "version": "0e0b32ea1dfb"
   },
   "img_openwebui": {
    "dest": "images",
-   "digest": "sha256:ff7f7cbb4545aacec2c22d085b2bc406b299c119bd98747421124a1a6c03795f",
+   "digest": "sha256:f910de1a833329094ae470cf4dafadebd11dbc597e18a40023e6dc1ae551edd6",
    "image": "ghcr.io/open-webui/open-webui:main",
    "kind": "image",
    "tier": "seed",
    "title": "Open WebUI (chat with documents)",
-   "version": "ff7f7cbb4545"
+   "version": "f910de1a8333"
   },
   "img_pdf": {
    "dest": "images",
-   "digest": "sha256:f5a38801f2dd551c26d0089ee3ea48d86a565e3adb414cb31e974bc9562cb48a",
+   "digest": "sha256:140fb187a1a4d6b3fc2d10713c24c52eced6f0898743ce277a77d14ca57d8667",
    "image": "ghcr.io/stirling-tools/s-pdf:latest",
    "kind": "image",
    "tier": "ark",
    "title": "Stirling PDF",
-   "version": "f5a38801f2dd"
+   "version": "140fb187a1a4"
   },
   "img_routing": {
    "dest": "images",
-   "digest": "sha256:dc1af2bbb61dbc9b8fda66a10cd32eaa85cbf473d19506ff73c542053c479fbc",
+   "digest": "sha256:dfe6344da290a2a4157f67e024185a189166b7aaf795d35b517694f699068a59",
    "image": "ghcr.io/valhalla/valhalla-scripted:latest",
    "kind": "image",
    "tier": "ark",
    "title": "Valhalla (offline turn by turn routing)",
-   "version": "dc1af2bbb61d"
+   "version": "dfe6344da290"
   },
   "img_translate": {
    "dest": "images",
-   "digest": "sha256:ebb53bc483dba812ada3544e64ed47a3ead042cd48bd50f00c10dd079a7e0401",
+   "digest": "sha256:5c6668ebcb06f7f9427ce6c0545b33e36e283a971173740ea10f17f84e78c9be",
    "image": "libretranslate/libretranslate:latest",
    "kind": "image",
    "tier": "ark",
    "title": "LibreTranslate (offline translation)",
-   "version": "ebb53bc483db"
+   "version": "5c6668ebcb06"
   },
   "img_voice": {
    "dest": "images",
-   "digest": "sha256:018ad3515932e513d8fdc970df918373a2664c4da32b09a89a4aaee28eb7507a",
+   "digest": "sha256:57ba5de7c25697ecec9b8adce72e0bce90e27b0bac1e9702a6aec15266f26101",
    "image": "mumblevoip/mumble-server:latest",
    "kind": "image",
    "tier": "ark",
    "title": "Mumble server (voice on the local network)",
-   "version": "018ad3515932"
+   "version": "57ba5de7c256"
   }
  },
  "pack": "services"

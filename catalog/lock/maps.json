@@ -32,14 +32,14 @@
    "version": "current"
   },
   "planet_basemap": {
-   "date": "2026-12-01",
+   "date": "2027-01-01",
    "dest": "maps",
    "files": [
     {
      "filename": "planet.pmtiles",
-     "md5": "f7dd483bce5302a7a1663dd0cba18f9a",
-     "size": 139983903117,
-     "url": "https://build.protomaps.com/20261201.pmtiles"
+     "md5": "32df21e406094677a873a7ad39c2df88",
+     "size": 140699912715,
+     "url": "https://build.protomaps.com/20270101.pmtiles"
     }
    ],
    "kind": "map",
@@ -50,16 +50,16 @@
    "note": "Every street on Earth in one file. You do not need it to map your own region: `genesis maps region` cuts any area straight from this build.",
    "tier": "eden",
    "title": "Planet basemap, full detail (Protomaps daily build)",
-   "version": "20261201"
+   "version": "20270101"
   },
   "planet_osm": {
-   "date": "2026-11-26",
+   "date": "2026-12-31",
    "dest": "osm",
    "files": [
     {
      "filename": "planet-latest.osm.pbf",
      "md5_url": "https://planet.openstreetmap.org/pbf/planet-latest.osm.pbf.md5",
-     "size": 96072105092,
+     "size": 96674982752,
      "url": "https://planet.openstreetmap.org/pbf/planet-latest.osm.pbf"
     }
    ],
@@ -68,17 +68,17 @@
    "note": "Input for building survival layers and routing for the entire world yourself.",
    "tier": "eden",
    "title": "OpenStreetMap planet (raw data)",
-   "version": "2026-11-26"
+   "version": "2026-12-31"
   },
   "survival_layers_world": {
-   "date": "2026-11-15",
+   "date": "2026-12-27",
    "dest": "poi",
    "files": [
     {
      "filename": "survival.sqlite.gz",
-     "sha256": "9d40d5f00a6b05d7cd1f927f365568369de080acbbcb8cf00caae67e6760c611",
-     "size": 758685024,
-     "url": "https://github.com/Firegod1991/genesis-vault/releases/download/2026.11/survival.sqlite.gz"
+     "sha256": "16b3f561bb2f63bdfdceb6eb1263006c6bd595cd0d9ff6395b9c4324217b5cbf",
+     "size": 766187818,
+     "url": "https://github.com/Firegod1991/genesis-vault/releases/download/2026.12/survival.sqlite.gz"
     }
    ],
    "kind": "poi",
@@ -87,17 +87,17 @@
    "post": "gunzip",
    "tier": "seed",
    "title": "Survival layers for the whole world (water, medical, fuel, power, shelter and more)",
-   "version": "2026.11"
+   "version": "2026.12"
   },
   "world_overview": {
-   "date": "2026-11-15",
+   "date": "2026-12-27",
    "dest": "maps",
    "files": [
     {
      "filename": "world_overview.pmtiles",
-     "sha256": "911188cf5d72f13f3b6199cc9ba035c423904c4412216d98beadbe94736302e2",
-     "size": 45140271,
-     "url": "https://github.com/Firegod1991/genesis-vault/releases/download/2026.11/world_overview.pmtiles"
+     "sha256": "ff6e2089cd8b86d2031cfe9a90ea7aa65dc6de33c60736ec03d765ed90b4081e",
+     "size": 45227088,
+     "url": "https://github.com/Firegod1991/genesis-vault/releases/download/2026.12/world_overview.pmtiles"
     }
    ],
    "kind": "map",
@@ -105,7 +105,7 @@
    "note": "Cut monthly by genesis-vault so a first install has a map of the whole planet within seconds.",
    "tier": "seed",
    "title": "World overview map (every country, zoom 0 to 6)",
-   "version": "2026.11"
+   "version": "2026.12"
   }
  },
  "pack": "maps"
